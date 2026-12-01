@@ -1,0 +1,6 @@
+﻿kaynak,hedef,hedef_mahalle,hizli_sure_dk,hizli_acik_kalma,guvenli_sure_dk,guvenli_acik_kalma,hizli_sim_ort_dk,hizli_sim_p90_dk,hizli_sim_ulasilamaz,hizli_sim_esik_ici,guvenli_sim_ort_dk,guvenli_sim_p90_dk,guvenli_sim_ulasilamaz,guvenli_sim_esik_ici
+Kadıköy İtfaiye İstasyonu,Fikirtepe Tepe Camii Avlusu ve Önü,Fikirtepe,3.0,0.126,3.0,0.517,4.0,4.5,0.005,0.995,3.8,5.0,0.005,0.995
+Kadıköy İtfaiye İstasyonu,23 Nisan Parkı (1. Bölge),Zühtüpaşa,2.6,0.016,3.7,0.313,4.9,inf,0.116,0.884,4.8,inf,0.116,0.884
+Kadıköy İtfaiye İstasyonu,Ahmet Sani Gezici Çok Programlı Anadolu Lisesi Bahçesi,Dumlupınar,3.9,0.056,4.3,0.561,5.3,5.9,0.001,0.999,5.2,7.1,0.001,0.997
+Kadıköy İtfaiye İstasyonu,Kadıköy Anadolu İmam Hatip Lisesi Bahçesi,Hasanpaşa,3.7,0.077,4.1,0.45,4.9,5.3,0.003,0.997,4.9,6.1,0.003,0.997
+Kadıköy İtfaiye İstasyonu,Marmara Üniversitesi Bahçesi,Eğitim,3.2,0.604,3.2,0.618,3.8,5.3,0.001,0.999,3.8,5.3,0.001,0.999

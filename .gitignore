@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.egg-info/
+
+# Calisma sirasinda uretilen buyuk/gecici dosyalar
+mahalle_geojson.json
+mahalle_fixed.json
+*.pyo
+
+# OSMnx / Overpass onbellegi (yeniden olusturulur)
+cache/
+
+# Buyuk veya ucuncu taraf ham dosyalar: src/00_veri_indir.py ile yeniden indirilir
+data/raw/ibb/kentsel_acik_yesil_alanlar.geojson
+data/raw/ibb/kadikoy_tsunami_raporu_2020.pdf
+
+# Streamlit yerel ayarlari
+.streamlit/secrets.toml

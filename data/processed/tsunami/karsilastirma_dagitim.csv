@@ -1,0 +1,37 @@
+﻿varyant,kapasite,politika,cok_agir_24s,cok_agir_72s,cok_agir_medyan_saat,tum_72s,tsunami_cok_agir_72s,deprem_cok_agir_72s
+tsunami yok,nobetci,en_agir_once,0.1487,0.4148,87.3161,0.248,,
+tsunami yok,izinli_cagrisi,en_agir_once,0.2691,0.8378,44.4466,0.5017,,
+tsunami yok,dis_takviye,en_agir_once,0.2691,0.9976,36.3263,0.6748,,
+tsunami yok,deniz_takviye,en_agir_once,0.2695,0.9956,36.6035,0.6801,,
+PIN yol,nobetci,en_agir_once,0.1486,0.415,87.337,0.2482,,
+PIN yol,izinli_cagrisi,en_agir_once,0.269,0.8406,44.5729,0.5035,,
+PIN yol,dis_takviye,en_agir_once,0.269,0.9974,36.2708,0.6749,,
+PIN yol,deniz_takviye,en_agir_once,0.2692,0.9976,36.1613,0.6756,,
+PIN yol+bina,nobetci,en_agir_once,0.1333,0.3723,97.0618,0.2096,0.0491,0.4092
+PIN yol+bina,izinli_cagrisi,en_agir_once,0.2414,0.759,49.4585,0.4275,0.2125,0.8213
+PIN yol+bina,dis_takviye,en_agir_once,0.2414,0.9828,39.5814,0.5801,0.894,0.9923
+PIN yol+bina,deniz_takviye,en_agir_once,0.2416,0.9812,39.4744,0.5798,0.8959,0.9902
+LSBC yol,nobetci,en_agir_once,0.1501,0.4154,87.7733,0.2484,,
+LSBC yol,izinli_cagrisi,en_agir_once,0.2695,0.8397,44.9173,0.5028,,
+LSBC yol,dis_takviye,en_agir_once,0.2695,0.9979,36.3835,0.6745,,
+LSBC yol,deniz_takviye,en_agir_once,0.2696,0.998,36.2558,0.6748,,
+LSBC yol+bina,nobetci,en_agir_once,0.11,0.3049,117.3067,0.1691,0.084,0.385
+LSBC yol+bina,izinli_cagrisi,en_agir_once,0.1979,0.6212,59.7913,0.3448,0.2028,0.7722
+LSBC yol+bina,dis_takviye,en_agir_once,0.1979,0.8719,46.3102,0.4841,0.6311,0.9578
+LSBC yol+bina,deniz_takviye,en_agir_once,0.1981,0.8686,46.3048,0.4823,0.6282,0.9546
+LSY yol,nobetci,en_agir_once,0.1498,0.415,88.0905,0.2482,,
+LSY yol,izinli_cagrisi,en_agir_once,0.2694,0.8397,44.8751,0.5029,,
+LSY yol,dis_takviye,en_agir_once,0.2694,0.9976,36.4016,0.674,,
+LSY yol,deniz_takviye,en_agir_once,0.2694,0.9976,36.2986,0.6746,,
+LSY yol+bina,nobetci,en_agir_once,0.0834,0.232,150.3547,0.1374,0.044,0.3798
+LSY yol+bina,izinli_cagrisi,en_agir_once,0.1499,0.4738,76.0676,0.2808,0.1264,0.7463
+LSY yol+bina,dis_takviye,en_agir_once,0.1499,0.6675,57.2626,0.3956,0.3372,0.9263
+LSY yol+bina,deniz_takviye,en_agir_once,0.1503,0.6667,57.285,0.3951,0.339,0.9236
+LSY yol+bina (düşük kırılg.),nobetci,en_agir_once,0.1161,0.3202,112.1417,0.1783,0.0532,0.3984
+LSY yol+bina (düşük kırılg.),izinli_cagrisi,en_agir_once,0.2081,0.6545,57.0502,0.3646,0.1776,0.7939
+LSY yol+bina (düşük kırılg.),dis_takviye,en_agir_once,0.2081,0.9075,44.4923,0.5072,0.6703,0.9761
+LSY yol+bina (düşük kırılg.),deniz_takviye,en_agir_once,0.2084,0.9069,44.3937,0.5068,0.6718,0.9749
+LSY yol+bina (yüksek kırılg.),nobetci,en_agir_once,0.0571,0.16,inf,0.105,0.0415,0.3496
+LSY yol+bina (yüksek kırılg.),izinli_cagrisi,en_agir_once,0.1034,0.3261,106.4692,0.2141,0.1019,0.684
+LSY yol+bina (yüksek kırılg.),dis_takviye,en_agir_once,0.1034,0.4604,77.4373,0.3022,0.1998,0.8751
+LSY yol+bina (yüksek kırılg.),deniz_takviye,en_agir_once,0.1039,0.4607,77.4392,0.3024,0.2064,0.8651

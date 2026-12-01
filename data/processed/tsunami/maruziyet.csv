@@ -1,0 +1,27 @@
+﻿senaryo,tur,ad,derinlik_m,taskina_mesafe_m,dogrulandi,hasar_olasiligi
+PIN,itfaiye,Kadıköy İtfaiye İstasyonu,0.0,33.0,,
+PIN,polis,Kadıköy İskele Polis Merkez Amirliği,0.0,12.0,,
+PIN,polis,Kadıköy İlçe Milli Emniyet Müdürlüğü Çocuk Büro Amirliği,0.0,21.0,,
+PIN,polis,Kadıköy İskele Zabıta,0.34,0.0,,
+PIN,toplanma_alani,Kuşdili İspark Otoparkı (Osmanağa),0.56,0.0,True,
+PIN,iskele,Kadıköy İskelesi,2.03,,,0.51
+PIN,iskele,Bostancı İskelesi,4.16,,,0.889
+LSBC,itfaiye,Kadıköy İtfaiye İstasyonu,0.0,22.0,,
+LSBC,polis,Kadıköy İskele Polis Merkez Amirliği,1.28,0.0,,
+LSBC,polis,Kadıköy İlçe Milli Emniyet Müdürlüğü Çocuk Büro Amirliği,0.0,4.0,,
+LSBC,polis,Kadıköy İskele Zabıta,1.79,0.0,,
+LSBC,toplanma_alani,Mat Otomotiv ve Yıkama San. Tic. Ltd. Şti Bahçesi (Bostancı),0.0,36.0,True,
+LSBC,toplanma_alani,Kuşdili İspark Otoparkı (Osmanağa),1.67,0.0,True,
+LSBC,iskele,Kadıköy İskelesi,3.13,,,0.773
+LSBC,iskele,Bostancı İskelesi,4.43,,,0.907
+LSY,itfaiye,Kadıköy İtfaiye İstasyonu,0.0,22.0,,
+LSY,polis,Kadıköy İskele Polis Merkez Amirliği,2.25,0.0,,
+LSY,polis,Kadıköy İlçe Milli Emniyet Müdürlüğü Çocuk Büro Amirliği,0.0,21.0,,
+LSY,polis,Kadıköy İskele Zabıta,2.97,0.0,,
+LSY,toplanma_alani,23 Nisan Zehra Hanım İmam Hatip Ortaokulu Bahçesi (Bostancı),0.0,49.0,True,
+LSY,toplanma_alani,Hayrullah Kefoğlu Anadolu Lisesi Bahçesi (Bostancı),0.0,48.0,True,
+LSY,toplanma_alani,Mat Otomotiv ve Yıkama San. Tic. Ltd. Şti Bahçesi (Bostancı),0.0,7.0,True,
+LSY,toplanma_alani,50. Yıl Tahran Anadolu Lisesi Bahçesi (Caddebostan),0.98,0.0,True,
+LSY,toplanma_alani,Kuşdili İspark Otoparkı (Osmanağa),1.46,0.0,True,
+LSY,iskele,Kadıköy İskelesi,4.83,,,0.929
+LSY,iskele,Bostancı İskelesi,5.41,,,0.951

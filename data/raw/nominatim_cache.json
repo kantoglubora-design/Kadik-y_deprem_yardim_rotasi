@@ -1,0 +1,2319 @@
+{
+ "Akasya Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Akasya Parkı, Kadıköy, İstanbul": [],
+ "Ekin Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Ekin Parkı, Kadıköy, İstanbul": [],
+ "Hürriyet Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Hürriyet Parkı, Kadıköy, İstanbul": [],
+ "Toktaş Sokak Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Toktaş Sokak Parkı, Kadıköy, İstanbul": [],
+ "Kriton Curi Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Kriton Curi Parkı, Kadıköy, İstanbul": [],
+ "Zübeyde Hanım Parkı, 19 Mayıs, Kadıköy, İstanbul": [
+  {
+   "place_id": 59341078,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 187796026,
+   "lat": "40.9716979",
+   "lon": "29.0904219",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Zübeyde Hanım Parkı",
+   "display_name": "Zübeyde Hanım Parkı, Kazasker, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9713089",
+    "40.9720851",
+    "29.0897405",
+    "29.0910214"
+   ]
+  }
+ ],
+ "Kuşluk Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Kuşluk Parkı, Kadıköy, İstanbul": [],
+ "19 Mayıs Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "19 Mayıs Parkı, Kadıköy, İstanbul": [],
+ "Ormen Sitesi Parkı, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Ormen Sitesi Parkı, Kadıköy, İstanbul": [],
+ "Mustafa Nazmi Ersin Cami Bahçesi, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Mustafa Nazmi Ersin Cami, Kadıköy, İstanbul": [
+  {
+   "place_id": 59455903,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 235557865,
+   "lat": "40.9727528",
+   "lon": "29.0857236",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Mustafa Nazmi Ersin Camii",
+   "display_name": "Mustafa Nazmi Ersin Camii, FMV Işık OkullarıErenköy Güneş Kampüsü, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9725789",
+    "40.9729375",
+    "29.0855000",
+    "29.0859296"
+   ]
+  }
+ ],
+ "Şöhret Kurşunoğlu Özel Eğitim Meslek Okulu Bahçesi, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Şöhret Kurşunoğlu Özel Eğitim Meslek Okulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59930774,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1067989053,
+   "lat": "40.9774156",
+   "lon": "29.0838391",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Şöhret Kurşunoğlu Özel Eğitim Meslek Okulu",
+   "display_name": "Şöhret Kurşunoğlu Özel Eğitim Meslek Okulu, Tüccarbaşı Sokağı, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9771625",
+    "40.9776566",
+    "29.0835196",
+    "29.0841634"
+   ]
+  }
+ ],
+ "Işık Okulları Bahçesi, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Işık Okulları, Kadıköy, İstanbul": [
+  {
+   "place_id": 59490152,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 188203321,
+   "lat": "40.9733487",
+   "lon": "29.0863013",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "FMV Işık Okulları Erenköy Güneş Kampüsü",
+   "display_name": "FMV Işık Okulları Erenköy Güneş Kampüsü, Sinan Ercan Caddesi, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9717635",
+    "40.9749318",
+    "29.0847885",
+    "29.0878576"
+   ]
+  },
+  {
+   "place_id": 428843625,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 657589176,
+   "lat": "40.9734937",
+   "lon": "29.0856845",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "FMV Işık Okulları Erenköy Güneş Kampüsü İlköğretim Binası",
+   "display_name": "FMV Işık Okulları Erenköy Güneş Kampüsü İlköğretim Binası, FMV Işık OkullarıErenköy Güneş Kampüsü, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9728533",
+    "40.9740698",
+    "29.0854130",
+    "29.0865813"
+   ]
+  },
+  {
+   "place_id": 428843624,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 657589175,
+   "lat": "40.9731311",
+   "lon": "29.0870451",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "FMV Işık Okulları Erenköy Güneş Kampüsü Lise Binası",
+   "display_name": "FMV Işık Okulları Erenköy Güneş Kampüsü Lise Binası, FMV Işık OkullarıErenköy Güneş Kampüsü, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9728277",
+    "40.9734450",
+    "29.0867094",
+    "29.0873706"
+   ]
+  },
+  {
+   "place_id": 428843634,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1561008934,
+   "lat": "40.9739343",
+   "lon": "29.0863285",
+   "category": "building",
+   "type": "yes",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "FMV Işık Okulları Erenköy Güneş Kampüsü Anaokulu Binası",
+   "display_name": "FMV Işık Okulları Erenköy Güneş Kampüsü Anaokulu Binası, FMV Işık OkullarıErenköy Güneş Kampüsü, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9737591",
+    "40.9741678",
+    "29.0860098",
+    "29.0865479"
+   ]
+  }
+ ],
+ "Kazasker Shell Karşısı Yeşi Alan, 19 Mayıs, Kadıköy, İstanbul": [],
+ "Kazasker Shell Karşısı Yeşi Alan, Kadıköy, İstanbul": [],
+ "Acıbadem Parkı, Acıbadem, Kadıköy, İstanbul": [
+  {
+   "place_id": 59518342,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 421055280,
+   "lat": "40.9988295",
+   "lon": "29.0362287",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Acıbadem Parkı",
+   "display_name": "Acıbadem Parkı, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9986454",
+    "40.9992422",
+    "29.0360945",
+    "29.0365132"
+   ]
+  }
+ ],
+ "Şehit Cemal Tüfekçioğlu Parkı, Acıbadem, Kadıköy, İstanbul": [],
+ "Şehit Cemal Tüfekçioğlu Parkı, Kadıköy, İstanbul": [],
+ "Sokullu Parkı, Acıbadem, Kadıköy, İstanbul": [
+  {
+   "place_id": 59300824,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 795424107,
+   "lat": "40.9998564",
+   "lon": "29.0333589",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Sokullu Parkı",
+   "display_name": "Sokullu Parkı, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9991099",
+    "41.0006411",
+    "29.0330985",
+    "29.0338015"
+   ]
+  }
+ ],
+ "Üçgen Parkı, Acıbadem, Kadıköy, İstanbul": [],
+ "Üçgen Parkı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59367754,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 376038815,
+   "lat": "40.9776904",
+   "lon": "29.0943498",
+   "category": "leisure",
+   "type": "dog_park",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "leisure",
+   "name": "Üçgen Köpek Parkı",
+   "display_name": "Üçgen Köpek Parkı, Mercan Sokağı, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34736, Türkiye",
+   "boundingbox": [
+    "40.9776215",
+    "40.9778433",
+    "29.0940695",
+    "29.0945471"
+   ]
+  }
+ ],
+ "Acıbadem Muhtarlık Parkı, Acıbadem, Kadıköy, İstanbul": [],
+ "Acıbadem Muhtarlık Parkı, Kadıköy, İstanbul": [],
+ "Kuruçeşme Parkı, Acıbadem, Kadıköy, İstanbul": [],
+ "Kuruçeşme Parkı, Kadıköy, İstanbul": [],
+ "Ahmet Süt Camii, Acıbadem, Kadıköy, İstanbul": [
+  {
+   "place_id": 60200714,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 361878635,
+   "lat": "41.0050181",
+   "lon": "29.0401823",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Ahmet Süt Camii",
+   "display_name": "Ahmet Süt Camii, Gömeç Sokağı, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34718, Türkiye",
+   "boundingbox": [
+    "41.0049146",
+    "41.0051216",
+    "29.0400486",
+    "29.0403159"
+   ]
+  }
+ ],
+ "Ahmet Sani Gezici Kız İmam Hatip Lisesi Bahçesi, Acıbadem, Kadıköy, İstanbul": [],
+ "Ahmet Sani Gezici Kız İmam Hatip Lisesi, Kadıköy, İstanbul": [],
+ "Marmara Üniversitesi Güzel Sanatlar Fakültesi Bahçesi, Acıbadem, Kadıköy, İstanbul": [],
+ "Marmara Üniversitesi Güzel Sanatlar Fakültesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59299776,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 237946577,
+   "lat": "41.0063202",
+   "lon": "29.0459822",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Marmara Üniversitesi Güzel Sanatlar Fakültesi",
+   "display_name": "Marmara Üniversitesi Güzel Sanatlar Fakültesi, Acıbadem Caddesi, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34718, Türkiye",
+   "boundingbox": [
+    "41.0055470",
+    "41.0072073",
+    "29.0451326",
+    "29.0467644"
+   ]
+  },
+  {
+   "place_id": 59290155,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 165401525,
+   "lat": "41.0063286",
+   "lon": "29.0462698",
+   "category": "building",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "Marmara Üniversitesi Güzel Sanatlar Fakültesi",
+   "display_name": "Marmara Üniversitesi Güzel Sanatlar Fakültesi, Acıbadem Caddesi, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34660, Türkiye",
+   "boundingbox": [
+    "41.0059795",
+    "41.0066306",
+    "29.0454976",
+    "29.0464844"
+   ]
+  },
+  {
+   "place_id": 59672368,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 11664767061,
+   "lat": "41.0060340",
+   "lon": "29.0463700",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Marmara Üniversitesi Güzel Sanatlar Fakültesi",
+   "display_name": "Marmara Üniversitesi Güzel Sanatlar Fakültesi, Acıbadem Caddesi, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34718, Türkiye",
+   "boundingbox": [
+    "41.0059840",
+    "41.0060840",
+    "29.0463200",
+    "29.0464200"
+   ]
+  }
+ ],
+ "Özdemiroğlu İmam Hatip Orta Okulu Bahçesi, Acıbadem, Kadıköy, İstanbul": [],
+ "Özdemiroğlu İmam Hatip Orta Okulu, Kadıköy, İstanbul": [],
+ "Natilius Karşısı Otopark Alanı , Acıbadem, Kadıköy, İstanbul": [],
+ "Natilius Karşısı Otopark Alanı, Kadıköy, İstanbul": [],
+ "Ayrılık Çeşmesi Karşısı Yeşil Alan, Acıbadem, Kadıköy, İstanbul": [],
+ "Ayrılık Çeşmesi Karşısı Yeşil Alan, Kadıköy, İstanbul": [],
+ "Hukukçular Sitesi Orta Bahçe, Acıbadem, Kadıköy, İstanbul": [],
+ "Hukukçular Sitesi Orta Bahçe, Kadıköy, İstanbul": [],
+ "Natilius AVM Bahçesi, Acıbadem, Kadıköy, İstanbul": [],
+ "Natilius AVM, Kadıköy, İstanbul": [],
+ "Menekşe Parkı, Bostancı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59590229,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1430292141,
+   "lat": "40.9606206",
+   "lon": "29.1039028",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Menekşe Parkı",
+   "display_name": "Menekşe Parkı, Otosanayi, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9604783",
+    "40.9607507",
+    "29.1036744",
+    "29.1041566"
+   ]
+  }
+ ],
+ "Kuloğlu Cami Avlusu, Bostancı, Kadıköy, İstanbul": [],
+ "Kuloğlu Cami, Kadıköy, İstanbul": [
+  {
+   "place_id": 59604219,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 375933331,
+   "lat": "40.9550778",
+   "lon": "29.0938618",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 0.2432038182346074,
+   "addresstype": "amenity",
+   "name": "Bostancı Kuloğlu Cami",
+   "display_name": "Bostancı Kuloğlu Cami, Bostancı Cami Sokağı, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9549277",
+    "40.9552279",
+    "29.0936962",
+    "29.0940274"
+   ]
+  }
+ ],
+ "Tatarağası Cami Avlusu, Bostancı, Kadıköy, İstanbul": [],
+ "Tatarağası Cami, Kadıköy, İstanbul": [],
+ "23 Nisan Zehra Hanım İmam Hatip Ortaokulu Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "23 Nisan Zehra Hanım İmam Hatip Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59454611,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 154337497,
+   "lat": "40.9555510",
+   "lon": "29.0967620",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "23 Nisan Zehra Hanım İmam Hatip Ortaokulu",
+   "display_name": "23 Nisan Zehra Hanım İmam Hatip Ortaokulu, Gümüşçü Sokağı, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9552880",
+    "40.9558061",
+    "29.0964372",
+    "29.0970949"
+   ]
+  }
+ ],
+ "Atatürk Ortaokulu Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Atatürk Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59698478,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1088223480,
+   "lat": "40.9575538",
+   "lon": "29.0980338",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Bostancı Atatürk Ortaokulu",
+   "display_name": "Bostancı Atatürk Ortaokulu, 40, Prof. Dr. Ali Nihat Tarlan Caddesi, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9572485",
+    "40.9579163",
+    "29.0975684",
+    "29.0984723"
+   ]
+  },
+  {
+   "place_id": 59378567,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 7875173742,
+   "lat": "40.9580390",
+   "lon": "29.0980224",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Bostancı Atatürk Ortaokulu",
+   "display_name": "Bostancı Atatürk Ortaokulu, Prof. Dr. Ali Nihat Tarlan Caddesi, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9579890",
+    "40.9580890",
+    "29.0979724",
+    "29.0980724"
+   ]
+  }
+ ],
+ "Hayrullah Kefoğlu Anadolu Lisesi Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Hayrullah Kefoğlu Anadolu Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59528727,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 154337478,
+   "lat": "40.9555282",
+   "lon": "29.0962804",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Hayrullah Kefoğlu Anadolu Lisesi",
+   "display_name": "Hayrullah Kefoğlu Anadolu Lisesi, Gümüşçü Sokağı, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9548907",
+    "40.9561303",
+    "29.0960886",
+    "29.0968125"
+   ]
+  },
+  {
+   "place_id": 59498035,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 179447773,
+   "lat": "40.9556696",
+   "lon": "29.0964339",
+   "category": "building",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "Hayrullah Kefoğlu Anadolu Lisesi",
+   "display_name": "Hayrullah Kefoğlu Anadolu Lisesi, Gümüşçü Sokağı, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9555029",
+    "40.9559131",
+    "29.0962342",
+    "29.0966328"
+   ]
+  },
+  {
+   "place_id": 59603964,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6539131376,
+   "lat": "40.9559120",
+   "lon": "29.0957779",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Hayrullah Kefoğlu Anadolu Lisesi",
+   "display_name": "Hayrullah Kefoğlu Anadolu Lisesi, Prof. Dr. Ali Nihat Tarlan Caddesi, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9558620",
+    "40.9559620",
+    "29.0957279",
+    "29.0958279"
+   ]
+  }
+ ],
+ "Leman Kaya İlkokulu Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Leman Kaya İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59566015,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 720165187,
+   "lat": "40.9589944",
+   "lon": "29.1091899",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Leman Kaya İlkokulu",
+   "display_name": "Leman Kaya İlkokulu, Bostanlararası Sokağı, Otosanayi, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9586208",
+    "40.9593751",
+    "29.1087568",
+    "29.1097569"
+   ]
+  }
+ ],
+ "Melih İsfendiyar İlkokulu Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Melih İsfendiyar İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59698970,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 474218574,
+   "lat": "40.9630066",
+   "lon": "29.0987560",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "İstanbul Anadolu Lisesi",
+   "display_name": "İstanbul Anadolu Lisesi, 32, Kocayol Caddesi, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9626492",
+    "40.9634591",
+    "29.0981779",
+    "29.0994195"
+   ]
+  }
+ ],
+ "Mualla Selcanoğlu Mesleki ve Teknik Anadolu Lisesi Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Mualla Selcanoğlu Mesleki ve Teknik Anadolu Lisesi, Kadıköy, İstanbul": [],
+ "Mat Otomotiv ve Yıkama San. Tic. Ltd. Şti Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Mat Otomotiv ve Yıkama San. Tic. Ltd. Şti, Kadıköy, İstanbul": [],
+ "Eski Bostancı Pazar Yeri, Bostancı, Kadıköy, İstanbul": [],
+ "Eski Bostancı Pazar Yeri, Kadıköy, İstanbul": [],
+ "Club Sporium, Bostancı, Kadıköy, İstanbul": [],
+ "Club Sporium, Kadıköy, İstanbul": [],
+ "Kılıç Spor Tesisleri, Bostancı, Kadıköy, İstanbul": [],
+ "Kılıç Spor Tesisleri, Kadıköy, İstanbul": [],
+ "Miltaş Spor Tesisleri, Bostancı, Kadıköy, İstanbul": [],
+ "Miltaş Spor Tesisleri, Kadıköy, İstanbul": [],
+ "Bostancı Gösteri Merkezi Bahçesi, Bostancı, Kadıköy, İstanbul": [],
+ "Bostancı Gösteri Merkezi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59939798,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 499316052,
+   "lat": "40.9567026",
+   "lon": "29.1023561",
+   "category": "amenity",
+   "type": "arts_centre",
+   "place_rank": 30,
+   "importance": 0.2772938966131108,
+   "addresstype": "amenity",
+   "name": "Bostancı Gösteri Merkezi",
+   "display_name": "Bostancı Gösteri Merkezi, Bostanlararası Sokağı, Otosanayi, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9564755",
+    "40.9570011",
+    "29.1018592",
+    "29.1028625"
+   ]
+  },
+  {
+   "place_id": 59876298,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 7875173744,
+   "lat": "40.9564825",
+   "lon": "29.0990977",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Bostancı Gösteri Merkezi",
+   "display_name": "Bostancı Gösteri Merkezi, Emin Ali Paşa Caddesi, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9564325",
+    "40.9565325",
+    "29.0990477",
+    "29.0991477"
+   ]
+  },
+  {
+   "place_id": 59499340,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13074740281,
+   "lat": "40.9564179",
+   "lon": "29.1005275",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Bostancı Gösteri Merkezi",
+   "display_name": "Bostancı Gösteri Merkezi, Mehmet Şevki Paşa Caddesi, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9563679",
+    "40.9564679",
+    "29.1004775",
+    "29.1005775"
+   ]
+  },
+  {
+   "place_id": 59490765,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13163144479,
+   "lat": "40.9573350",
+   "lon": "29.1010710",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Bostanci Gösteri Merkezi",
+   "display_name": "Bostanci Gösteri Merkezi, Morsalkım Sokağı, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34744, Türkiye",
+   "boundingbox": [
+    "40.9572850",
+    "40.9573850",
+    "29.1010210",
+    "29.1011210"
+   ]
+  }
+ ],
+ "50. Yıl Tahran Anadolu Lisesi Bahçesi, Caddebostan, Kadıköy, İstanbul": [],
+ "50. Yıl Tahran Anadolu Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59582742,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 236941403,
+   "lat": "40.9687151",
+   "lon": "29.0551434",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "50. Yıl Tahran Anadolu Lisesi",
+   "display_name": "50. Yıl Tahran Anadolu Lisesi, 63, Operatör Cemil Topuzlu Caddesi, Kalamış, Caddebostan Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34728, Türkiye",
+   "boundingbox": [
+    "40.9680972",
+    "40.9692661",
+    "29.0545640",
+    "29.0557641"
+   ]
+  },
+  {
+   "place_id": 59928383,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6177044439,
+   "lat": "40.9688748",
+   "lon": "29.0540972",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "50.Yıl Tahran Anadolu Lisesi",
+   "display_name": "50.Yıl Tahran Anadolu Lisesi, Operatör Cemil Topuzlu Caddesi, Kalamış, Caddebostan Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34726, Türkiye",
+   "boundingbox": [
+    "40.9688248",
+    "40.9689248",
+    "29.0540472",
+    "29.0541472"
+   ]
+  }
+ ],
+ "Şehit Orhun Göytan İlkokulu Bahçesi, Caddebostan, Kadıköy, İstanbul": [],
+ "Şehit Orhun Göytan İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59342122,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1091376411,
+   "lat": "40.9657685",
+   "lon": "29.0753055",
+   "category": "landuse",
+   "type": "construction",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "construction",
+   "name": "Erenköy Şehit Orhun Göytan İlkokulu",
+   "display_name": "Erenköy Şehit Orhun Göytan İlkokulu, 24, Şaşkınbakkal, İstanbul, Marmara Bölgesi, 34728, Türkiye",
+   "boundingbox": [
+    "40.9654670",
+    "40.9660685",
+    "29.0748337",
+    "29.0757094"
+   ]
+  }
+ ],
+ "Tarım İl Müdürlüğü Ön Bahçesi, Caddebostan, Kadıköy, İstanbul": [],
+ "Tarım İl Müdürlüğü Ön, Kadıköy, İstanbul": [],
+ "Moda Cami Yanı Parkı, Caferağa, Kadıköy, İstanbul": [],
+ "Moda Cami Parkı, Kadıköy, İstanbul": [],
+ "Kadıköy Anadalu Lisesi Bahçesi ve Boş Arazi, Caferağa, Kadıköy, İstanbul": [],
+ "Kadıköy Anadalu Lisesi, Kadıköy, İstanbul": [],
+ "Fransız Lisesi Bahçesi, Caferağa, Kadıköy, İstanbul": [],
+ "Fransız Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59464919,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 235395224,
+   "lat": "40.9825706",
+   "lon": "29.0282838",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 0.3367302927095036,
+   "addresstype": "amenity",
+   "name": "Özel Saint-Joseph Fransız Lisesi",
+   "display_name": "Özel Saint-Joseph Fransız Lisesi, Acar Sokağı, Moda, Caferağa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34710, Türkiye",
+   "boundingbox": [
+    "40.9817647",
+    "40.9837813",
+    "29.0268060",
+    "29.0296041"
+   ]
+  }
+ ],
+ "Ahmet Sani Gezici Çok Programlı Anadolu Lisesi Bahçesi, Dumlupınar, Kadıköy, İstanbul": [],
+ "Ahmet Sani Gezici Çok Programlı Anadolu Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59499188,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 884239711,
+   "lat": "40.9956440",
+   "lon": "29.0583592",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Ahmet Sani Gezici Çok Programlı Anadolu Lisesi",
+   "display_name": "Ahmet Sani Gezici Çok Programlı Anadolu Lisesi, 24, Yumurtacı Abdibey Caddesi, Gözcübaba, Dumlupınar Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34720, Türkiye",
+   "boundingbox": [
+    "40.9951876",
+    "40.9959759",
+    "29.0577053",
+    "29.0590129"
+   ]
+  }
+ ],
+ "Mehmet Bayazıd Anadolu Lisesi Bahçesi, Dumlupınar, Kadıköy, İstanbul": [],
+ "Mehmet Bayazıd Anadolu Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59246612,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 716616355,
+   "lat": "40.9869578",
+   "lon": "29.0594787",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Mehmet Bayazıd Anadolu Lisesi",
+   "display_name": "Mehmet Bayazıd Anadolu Lisesi, Dr. Erkin Caddesi, Gözcübaba, Dumlupınar Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34720, Türkiye",
+   "boundingbox": [
+    "40.9865085",
+    "40.9875040",
+    "29.0587668",
+    "29.0604311"
+   ]
+  }
+ ],
+ "Medeniyet Üniversitesi Bahçesi, Dumlupınar, Kadıköy, İstanbul": [],
+ "Medeniyet Üniversitesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59354508,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 696863547,
+   "lat": "40.9956838",
+   "lon": "29.0622449",
+   "category": "amenity",
+   "type": "university",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "İstanbul Medeniyet Üniversitesi Güney Yerleşkesi",
+   "display_name": "İstanbul Medeniyet Üniversitesi Güney Yerleşkesi, Koşu Yolu, Gözcübaba, Dumlupınar Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34720, Türkiye",
+   "boundingbox": [
+    "40.9944108",
+    "40.9970247",
+    "29.0585234",
+    "29.0654971"
+   ]
+  },
+  {
+   "place_id": 59236721,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 544499207,
+   "lat": "40.9851840",
+   "lon": "29.0581540",
+   "category": "building",
+   "type": "hospital",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "Göztepe Medeniyet Üniversitesi Hastanesi",
+   "display_name": "Göztepe Medeniyet Üniversitesi Hastanesi, Dr. Erkin Caddesi, Eğitim Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9850448",
+    "40.9853232",
+    "29.0579118",
+    "29.0583962"
+   ]
+  },
+  {
+   "place_id": 59467931,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 6177209166,
+   "lat": "40.9950904",
+   "lon": "29.0655446",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "İstanbul Medeniyet Üniversitesi",
+   "display_name": "İstanbul Medeniyet Üniversitesi, D100 Karayolu, Dumlupınar Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34732, Türkiye",
+   "boundingbox": [
+    "40.9950404",
+    "40.9951404",
+    "29.0654946",
+    "29.0655946"
+   ]
+  }
+ ],
+ "Fenerbahçe Spor Tesisler ve Yanı Parkı, Dumlupınar, Kadıköy, İstanbul": [],
+ "Fenerbahçe Spor Tesisler, Kadıköy, İstanbul": [],
+ "Dayanışma Parkı, Eğitim, Kadıköy, İstanbul": [],
+ "Dayanışma Parkı, Kadıköy, İstanbul": [],
+ "Şehit Hakan Baylan Parkı, Eğitim, Kadıköy, İstanbul": [],
+ "Şehit Hakan Baylan Parkı, Kadıköy, İstanbul": [],
+ "Kemal Sunal Parkı, Eğitim, Kadıköy, İstanbul": [
+  {
+   "place_id": 59772472,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 867279628,
+   "lat": "40.9899258",
+   "lon": "29.0432452",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Kemal Sunal Parkı",
+   "display_name": "Kemal Sunal Parkı, Eğitim Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9895845",
+    "40.9902659",
+    "29.0425870",
+    "29.0438980"
+   ]
+  }
+ ],
+ "SSK Arkası Park, Eğitim, Kadıköy, İstanbul": [],
+ "SSK Arkası Park, Kadıköy, İstanbul": [],
+ "Atatürk Fen Lisesi Bahçesi, Eğitim, Kadıköy, İstanbul": [],
+ "Atatürk Fen Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59487797,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 24533574,
+   "lat": "40.9888283",
+   "lon": "29.0522574",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 0.28187552194901133,
+   "addresstype": "amenity",
+   "name": "İstanbul Atatürk Fen Lisesi",
+   "display_name": "İstanbul Atatürk Fen Lisesi, Sarayönü Caddesi, Eğitim Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9874713",
+    "40.9899311",
+    "29.0512364",
+    "29.0537249"
+   ]
+  }
+ ],
+ "Marmara Üniversitesi Bahçesi, Eğitim, Kadıköy, İstanbul": [],
+ "Marmara Üniversitesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59328384,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 164102614,
+   "lat": "40.9872142",
+   "lon": "29.0529560",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Marmara Üniversitesi",
+   "display_name": "Marmara Üniversitesi, Hızırbey Caddesi, Eğitim Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9847317",
+    "40.9897849",
+    "29.0493497",
+    "29.0551556"
+   ]
+  }
+ ],
+ "Gardenya Çıkmazı Parkı, Erenköy, Kadıköy, İstanbul": [],
+ "Gardenya Çıkmazı Parkı, Kadıköy, İstanbul": [],
+ "Zihni Paşa Camii Avlusu, Erenköy, Kadıköy, İstanbul": [],
+ "Zihni Paşa Camii, Kadıköy, İstanbul": [
+  {
+   "place_id": 59361491,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 252180113,
+   "lat": "40.9718994",
+   "lon": "29.0769752",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 0.22697289548003588,
+   "addresstype": "amenity",
+   "name": "Zihnipaşa Camii",
+   "display_name": "Zihnipaşa Camii, Hatboyu Sokağı, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34738, Türkiye",
+   "boundingbox": [
+    "40.9717781",
+    "40.9720281",
+    "29.0767524",
+    "29.0772006"
+   ]
+  }
+ ],
+ "Erenköy Kız Anadolu Lisesi Bahçesi, Erenköy, Kadıköy, İstanbul": [],
+ "Erenköy Kız Anadolu Lisesi, Kadıköy, İstanbul": [],
+ "Erenköy Gönüllü Evi Arkası Park, Erenköy, Kadıköy, İstanbul": [],
+ "Erenköy Gönüllü Evi Arkası Park, Kadıköy, İstanbul": [],
+ "Behice Yazgan Parkı, Fenerbahçe, Kadıköy, İstanbul": [
+  {
+   "place_id": 59867831,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 549546815,
+   "lat": "40.9752697",
+   "lon": "29.0428612",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Behice Yazgan Parkı",
+   "display_name": "Behice Yazgan Parkı, Kalamış, Fenerbahçe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9749286",
+    "40.9754805",
+    "29.0426122",
+    "29.0431295"
+   ]
+  }
+ ],
+ "Çamlık  Parkı, Fenerbahçe, Kadıköy, İstanbul": [
+  {
+   "place_id": 59562549,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 156956799,
+   "lat": "40.9735417",
+   "lon": "29.0516367",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Çamlık Parkı",
+   "display_name": "Çamlık Parkı, Kalamış, Fenerbahçe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9729827",
+    "40.9741918",
+    "29.0505798",
+    "29.0519957"
+   ]
+  }
+ ],
+ "Nurettin Teksan Ortaokulu Bahçesi, Fenerbahçe, Kadıköy, İstanbul": [],
+ "Nurettin Teksan Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59560894,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1079033509,
+   "lat": "40.9733429",
+   "lon": "29.0428622",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Nurettin Teksan Ortaokulu",
+   "display_name": "Nurettin Teksan Ortaokulu, 2, Gazi Mehmetçik Sokağı, Kalamış, Fenerbahçe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34726, Türkiye",
+   "boundingbox": [
+    "40.9728740",
+    "40.9738229",
+    "29.0420224",
+    "29.0436875"
+   ]
+  }
+ ],
+ "Feneryolu Halk Eğitim Merkezi Bahçesi, Fenerbahçe, Kadıköy, İstanbul": [],
+ "Feneryolu Halk Eğitim Merkezi, Kadıköy, İstanbul": [],
+ "26 Mart Parkı, Feneryolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59594646,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 548230065,
+   "lat": "40.9829029",
+   "lon": "29.0458460",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "26 Mart Parkı",
+   "display_name": "26 Mart Parkı, Feneryolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9825840",
+    "40.9831925",
+    "29.0454804",
+    "29.0461849"
+   ]
+  }
+ ],
+ "Feneryolu Muhtarlık Parkı, Feneryolu, Kadıköy, İstanbul": [],
+ "Feneryolu Muhtarlık Parkı, Kadıköy, İstanbul": [],
+ "Kuyubaşı Parkı, Feneryolu, Kadıköy, İstanbul": [],
+ "Kuyubaşı Parkı, Kadıköy, İstanbul": [],
+ "Melahat Şefizade İlkokulu Bahçesi, Feneryolu, Kadıköy, İstanbul": [],
+ "Melahat Şefizade İlkokulu, Kadıköy, İstanbul": [],
+ "Mustafa Aykın İlkokulu Bahçesi, Feneryolu, Kadıköy, İstanbul": [],
+ "Mustafa Aykın İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59472022,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 763102505,
+   "lat": "40.9815689",
+   "lon": "29.0525524",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Mustafa Aykın İlkokulu",
+   "display_name": "Mustafa Aykın İlkokulu, 25, Gazi Muhtarpaşa Sokağı, Feneryolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34724, Türkiye",
+   "boundingbox": [
+    "40.9812584",
+    "40.9819075",
+    "29.0520271",
+    "29.0531004"
+   ]
+  }
+ ],
+ "Aden Tenis Akademisi ve Yanı Basket Sahaları, Feneryolu, Kadıköy, İstanbul": [],
+ "Aden Tenis Akademisi ve Basket Sahaları, Kadıköy, İstanbul": [],
+ "Teras Cafe Çevresi, Feneryolu, Kadıköy, İstanbul": [],
+ "Teras Cafe Çevresi, Kadıköy, İstanbul": [],
+ "Sanat Parkı, Feneryolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59301381,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1130748413,
+   "lat": "40.9874633",
+   "lon": "29.0434874",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Sanat Parkı",
+   "display_name": "Sanat Parkı, Feneryolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9871043",
+    "40.9880043",
+    "29.0431637",
+    "29.0441710"
+   ]
+  }
+ ],
+ "Fikirtepe Tepe Camii Avlusu ve Önü, Fikirtepe, Kadıköy, İstanbul": [],
+ "Fikirtepe Tepe Camii ve, Kadıköy, İstanbul": [],
+ "Özgürlük Parkı, Göztepe, Kadıköy, İstanbul": [
+  {
+   "place_id": 59444504,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 177436492,
+   "lat": "40.9793057",
+   "lon": "29.0564017",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.04539457909600718,
+   "addresstype": "park",
+   "name": "Özgürlük Parkı",
+   "display_name": "Özgürlük Parkı, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9779187",
+    "40.9806285",
+    "29.0526205",
+    "29.0602213"
+   ]
+  },
+  {
+   "place_id": 59511759,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 10949301680,
+   "lat": "40.9796110",
+   "lon": "29.0531204",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Özgürlük Parkı",
+   "display_name": "Özgürlük Parkı, Mustafa Mazhar Bey Caddesi, Selamiçeşme, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34730, Türkiye",
+   "boundingbox": [
+    "40.9795610",
+    "40.9796610",
+    "29.0530704",
+    "29.0531704"
+   ]
+  }
+ ],
+ "Demokrasi Parkı, Göztepe, Kadıköy, İstanbul": [
+  {
+   "place_id": 59489503,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 421073614,
+   "lat": "40.9777182",
+   "lon": "29.0571882",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Çetin Emeç ve Demokrasi Parkı",
+   "display_name": "Çetin Emeç ve Demokrasi Parkı, Çiftehavuzlar, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9772514",
+    "40.9782532",
+    "29.0564584",
+    "29.0579031"
+   ]
+  }
+ ],
+ "Yeşilçeşme Sokak Parkı, Göztepe, Kadıköy, İstanbul": [],
+ "Yeşilçeşme Sokak Parkı, Kadıköy, İstanbul": [],
+ "Karanfil Sokak Parkları ve Futbol Sahaları, Göztepe, Kadıköy, İstanbul": [],
+ "Karanfil Sokak Parkları ve Futbol Sahaları, Kadıköy, İstanbul": [],
+ "Nadirağa Parkı, Göztepe, Kadıköy, İstanbul": [
+  {
+   "place_id": 59254614,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1086007902,
+   "lat": "40.9806856",
+   "lon": "29.0647788",
+   "category": "leisure",
+   "type": "playground",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "leisure",
+   "name": "Nadirağa Parkı",
+   "display_name": "Nadirağa Parkı, Ege Sokağı, Çiftehavuzlar, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34730, Türkiye",
+   "boundingbox": [
+    "40.9806420",
+    "40.9807908",
+    "29.0645478",
+    "29.0648917"
+   ]
+  }
+ ],
+ "Ali Haydar Ersoy Orta Okulu Bahçesi, Göztepe, Kadıköy, İstanbul": [],
+ "Ali Haydar Ersoy Orta Okulu, Kadıköy, İstanbul": [],
+ "Avni Akyol Güzel Sanatlar Lisesi Bahçesi, Göztepe, Kadıköy, İstanbul": [],
+ "Avni Akyol Güzel Sanatlar Lisesi, Kadıköy, İstanbul": [],
+ "İhsan Kurşunoğlu Anadolu Lisesi Bahçesi, Göztepe, Kadıköy, İstanbul": [],
+ "İhsan Kurşunoğlu Anadolu Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59376341,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 237176275,
+   "lat": "40.9754774",
+   "lon": "29.0663864",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Göztepe İhsan Kurşunoğlu Anadolu Lisesi",
+   "display_name": "Göztepe İhsan Kurşunoğlu Anadolu Lisesi, 55, Tanzimat Sokağı, Çiftehavuzlar, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34730, Türkiye",
+   "boundingbox": [
+    "40.9750596",
+    "40.9759006",
+    "29.0657135",
+    "29.0670603"
+   ]
+  },
+  {
+   "place_id": 59044606,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13163211600,
+   "lat": "40.9764790",
+   "lon": "29.0647910",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Göztepe İhsan Kurşunoğlu Anadolu Lisesi",
+   "display_name": "Göztepe İhsan Kurşunoğlu Anadolu Lisesi, Tütüncü Mehmet Efendi Caddesi, Çiftehavuzlar, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34730, Türkiye",
+   "boundingbox": [
+    "40.9764290",
+    "40.9765290",
+    "29.0647410",
+    "29.0648410"
+   ]
+  }
+ ],
+ "İlhami Ahmed Örnekal İlkokulu Bahçesi, Göztepe, Kadıköy, İstanbul": [],
+ "İlhami Ahmed Örnekal İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59500853,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 235477251,
+   "lat": "40.9728350",
+   "lon": "29.0583526",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "İlhami Ahmed Örnekal İlkokulu",
+   "display_name": "İlhami Ahmed Örnekal İlkokulu, 219, Bağdat Caddesi, Çiftehavuzlar, Göztepe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34730, Türkiye",
+   "boundingbox": [
+    "40.9724232",
+    "40.9732615",
+    "29.0578531",
+    "29.0587541"
+   ]
+  }
+ ],
+ "Mehmet Aydoslu İşitme Engelliler Orta Okulu Bahçesi, Göztepe, Kadıköy, İstanbul": [],
+ "Mehmet Aydoslu İşitme Engelliler Orta Okulu, Kadıköy, İstanbul": [],
+ "Yeşilçeşme Sokak Spor Alanı, Göztepe, Kadıköy, İstanbul": [],
+ "Yeşilçeşme Sokak Spor Alanı, Kadıköy, İstanbul": [],
+ "Yeni Salı Pazarı, Hasanpaşa, Kadıköy, İstanbul": [],
+ "Yeni Salı Pazarı, Kadıköy, İstanbul": [],
+ "Gazhane, Hasanpaşa, Kadıköy, İstanbul": [
+  {
+   "place_id": 59410191,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 286321642,
+   "lat": "40.9967582",
+   "lon": "29.0429015",
+   "category": "tourism",
+   "type": "museum",
+   "place_rank": 30,
+   "importance": 0.3575511715318858,
+   "addresstype": "tourism",
+   "name": "Müze Gazhane",
+   "display_name": "Müze Gazhane, Kurbağalıdere Caddesi, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9952271",
+    "40.9982225",
+    "29.0415160",
+    "29.0443018"
+   ]
+  },
+  {
+   "place_id": 59415665,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 618705612,
+   "lat": "40.9969420",
+   "lon": "29.0438528",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05341481116960399,
+   "addresstype": "residential",
+   "name": "Gazhane Deresi Sokağı",
+   "display_name": "Gazhane Deresi Sokağı, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9955118",
+    "40.9983098",
+    "29.0433423",
+    "29.0446117"
+   ]
+  },
+  {
+   "place_id": 59336933,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 880807810,
+   "lat": "40.9961577",
+   "lon": "29.0425747",
+   "category": "building",
+   "type": "industrial",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "building",
+   "name": "Gallery Gazhane",
+   "display_name": "Gallery Gazhane, İkbaliye Sokağı, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9959798",
+    "40.9964347",
+    "29.0422678",
+    "29.0429915"
+   ]
+  },
+  {
+   "place_id": 59459073,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 963182762,
+   "lat": "40.9977503",
+   "lon": "29.0438295",
+   "category": "amenity",
+   "type": "theatre",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Sevda Şener Sahnesi - Gazometre",
+   "display_name": "Sevda Şener Sahnesi - Gazometre, Gazhane Deresi Sokağı, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9975648",
+    "40.9979840",
+    "29.0435504",
+    "29.0441092"
+   ]
+  }
+ ],
+ "Söğütlüçeşme Marmaray İstasyonu Belediye Arası Yeşil Alan, Hasanpaşa, Kadıköy, İstanbul": [],
+ "Söğütlüçeşme Marmaray İstasyonu Belediye Arası Yeşil Alan, Kadıköy, İstanbul": [],
+ "Kadıköy Anadolu İmam Hatip Lisesi Bahçesi, Hasanpaşa, Kadıköy, İstanbul": [],
+ "Kadıköy Anadolu İmam Hatip Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59366192,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 286321641,
+   "lat": "40.9986217",
+   "lon": "29.0530568",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Kadıköy Anadolu İmam Hatip Lisesi",
+   "display_name": "Kadıköy Anadolu İmam Hatip Lisesi, Uzunçayır Köprülü Kavşağı, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9982209",
+    "40.9993031",
+    "29.0507476",
+    "29.0548320"
+   ]
+  },
+  {
+   "place_id": 59621895,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 286323048,
+   "lat": "41.0049329",
+   "lon": "29.0460248",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Kadıköy Anadolu İmam Hatip Lisesi",
+   "display_name": "Kadıköy Anadolu İmam Hatip Lisesi, Acıbadem Caddesi, Acıbadem Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34718, Türkiye",
+   "boundingbox": [
+    "41.0043476",
+    "41.0055041",
+    "29.0452139",
+    "29.0467516"
+   ]
+  }
+ ],
+ "Kadıköy İmam Hatip Ortaokulu Bahçesi, Hasanpaşa, Kadıköy, İstanbul": [],
+ "Kadıköy İmam Hatip Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59526869,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 710999925,
+   "lat": "40.9960643",
+   "lon": "29.0468543",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Kadıköy İmam Hatip Ortaokulu",
+   "display_name": "Kadıköy İmam Hatip Ortaokulu, Uzunçayır Caddesi, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9957132",
+    "40.9965164",
+    "29.0463324",
+    "29.0473778"
+   ]
+  }
+ ],
+ "Doğa Koleji Bahçesi ve Cami Avlusu, Hasanpaşa, Kadıköy, İstanbul": [],
+ "Doğa Koleji ve Cami, Kadıköy, İstanbul": [],
+ "Söğütlüçeşme Marmaray İstasyonu Fenerbahçe Stadı Tarafı Yeşil Alan, Hasanpaşa, Kadıköy, İstanbul": [],
+ "Söğütlüçeşme Marmaray İstasyonu Fenerbahçe Stadı Tarafı Yeşil Alan, Kadıköy, İstanbul": [],
+ "Öğretmenler Parkı, Koşuyolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59556971,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 707608859,
+   "lat": "41.0032190",
+   "lon": "29.0300014",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Öğretmenler Parkı",
+   "display_name": "Öğretmenler Parkı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "41.0029470",
+    "41.0035016",
+    "29.0295170",
+    "29.0304973"
+   ]
+  }
+ ],
+ "Koşuyolu Parkı, Koşuyolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59981799,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 248012830,
+   "lat": "41.0087753",
+   "lon": "29.0397998",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Koşuyolu Parkı",
+   "display_name": "Koşuyolu Parkı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "41.0075789",
+    "41.0099723",
+    "29.0384925",
+    "29.0415226"
+   ]
+  },
+  {
+   "place_id": 60240347,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 547690706,
+   "lat": "41.0077649",
+   "lon": "29.0353952",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "koşuyolu parkı",
+   "display_name": "koşuyolu parkı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "41.0072676",
+    "41.0081357",
+    "29.0347530",
+    "29.0358713"
+   ]
+  }
+ ],
+ "Manolya Parkı, Koşuyolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59780187,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 237949327,
+   "lat": "41.0060848",
+   "lon": "29.0349691",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Manolya Parkı",
+   "display_name": "Manolya Parkı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "41.0057587",
+    "41.0064187",
+    "29.0344732",
+    "29.0354658"
+   ]
+  }
+ ],
+ "Mimoza Parkı, Koşuyolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59573018,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 967691127,
+   "lat": "41.0119772",
+   "lon": "29.0371687",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Mimoza Parkı",
+   "display_name": "Mimoza Parkı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "41.0117546",
+    "41.0122161",
+    "29.0369367",
+    "29.0374203"
+   ]
+  }
+ ],
+ "Şeker Parkı, Koşuyolu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59608552,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 931813893,
+   "lat": "41.0083779",
+   "lon": "29.0332689",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Şeker Parkı",
+   "display_name": "Şeker Parkı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34433, Türkiye",
+   "boundingbox": [
+    "41.0079774",
+    "41.0086933",
+    "29.0329777",
+    "29.0335402"
+   ]
+  }
+ ],
+ "Yaşam Parkı, Koşuyolu, Kadıköy, İstanbul": [],
+ "Yaşam Parkı, Kadıköy, İstanbul": [],
+ "Cenap Şehabettin İlkokulu Bahçesi, Koşuyolu, Kadıköy, İstanbul": [],
+ "Cenap Şehabettin İlkokulu, Kadıköy, İstanbul": [],
+ "Halil Türkkan Ortaokulu Bahçesi, Koşuyolu, Kadıköy, İstanbul": [],
+ "Halil Türkkan Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59651072,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 709613375,
+   "lat": "41.0030449",
+   "lon": "29.0289720",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Halil Türkkan Ortaokulu",
+   "display_name": "Halil Türkkan Ortaokulu, Halil Ethem Eldem Sokağı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34718, Türkiye",
+   "boundingbox": [
+    "41.0026077",
+    "41.0033843",
+    "29.0285438",
+    "29.0294281"
+   ]
+  }
+ ],
+ "Reşat Nuri Güntekin Ortaokulu Bahçesi, Koşuyolu, Kadıköy, İstanbul": [],
+ "Reşat Nuri Güntekin Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59822617,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 237949322,
+   "lat": "41.0091489",
+   "lon": "29.0381470",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Reşat Nuri Güntekin Ortaokulu",
+   "display_name": "Reşat Nuri Güntekin Ortaokulu, 53, Salih Omurtak Sokağı, Koşuyolu Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34718, Türkiye",
+   "boundingbox": [
+    "41.0088550",
+    "41.0095190",
+    "29.0375925",
+    "29.0387607"
+   ]
+  }
+ ],
+ "Samyeli Futbol Sahası, Koşuyolu, Kadıköy, İstanbul": [],
+ "Samyeli Futbol Sahası, Kadıköy, İstanbul": [],
+ "Eski Koşuyolu Kalp Hastanesi Bahçesi, Koşuyolu, Kadıköy, İstanbul": [],
+ "Eski Koşuyolu Kalp Hastanesi, Kadıköy, İstanbul": [],
+ "Barış-1 Parkı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Barış-1 Parkı, Kadıköy, İstanbul": [],
+ "Barış-2 Parkı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Barış-2 Parkı, Kadıköy, İstanbul": [],
+ "Firuzan Toprak Parkı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Firuzan Toprak Parkı, Kadıköy, İstanbul": [],
+ "Sarı Kanarya Parkı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Sarı Kanarya Parkı, Kadıköy, İstanbul": [],
+ "Ahmet Taner Kışlalı Parkı, Kozyatağı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59887434,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 469996525,
+   "lat": "40.9713075",
+   "lon": "29.0921702",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Ahmet Taner Kışlalı Parkı",
+   "display_name": "Ahmet Taner Kışlalı Parkı, Ayşekadın, İstanbul, Marmara Bölgesi, 34742, Türkiye",
+   "boundingbox": [
+    "40.9708353",
+    "40.9720554",
+    "29.0919739",
+    "29.0927640"
+   ]
+  },
+  {
+   "place_id": 59741399,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 13724139159,
+   "lat": "40.9714894",
+   "lon": "29.0922841",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Ahmet Taner Kışlalı Parkı",
+   "display_name": "Ahmet Taner Kışlalı Parkı, Ayşekadın, İstanbul, Marmara Bölgesi, 34742, Türkiye",
+   "boundingbox": [
+    "40.9714394",
+    "40.9715394",
+    "29.0922341",
+    "29.0923341"
+   ]
+  }
+ ],
+ "Ilgın Parkı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Ilgın Parkı, Kadıköy, İstanbul": [],
+ "Afet Eğitim Parkı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Afet Eğitim Parkı, Kadıköy, İstanbul": [],
+ "Mehmet Çavuş Cami Bahçesi, Kozyatağı, Kadıköy, İstanbul": [],
+ "Mehmet Çavuş Cami, Kadıköy, İstanbul": [
+  {
+   "place_id": 59496633,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 307998548,
+   "lat": "40.9718225",
+   "lon": "29.0956588",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Kozyatağı Modern Mehmet Çavuş Cami",
+   "display_name": "Kozyatağı Modern Mehmet Çavuş Cami, Şakacı Sokağı, Ayşekadın, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34742, Türkiye",
+   "boundingbox": [
+    "40.9716131",
+    "40.9719939",
+    "29.0954139",
+    "29.0959136"
+   ]
+  }
+ ],
+ "Hakkı Değer Ortaokulu Bahçesi, Kozyatağı, Kadıköy, İstanbul": [],
+ "Hakkı Değer Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59529411,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 474218556,
+   "lat": "40.9637447",
+   "lon": "29.0954654",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Hakkı Değer Ortaokulu",
+   "display_name": "Hakkı Değer Ortaokulu, 14, Gazi Ethempaşa Sokağı, Şenesenevler, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34742, Türkiye",
+   "boundingbox": [
+    "40.9633823",
+    "40.9639942",
+    "29.0951144",
+    "29.0958785"
+   ]
+  }
+ ],
+ "İlhami Ertem Ortaokulu Bahçesi, Kozyatağı, Kadıköy, İstanbul": [],
+ "İlhami Ertem Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59617887,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 376041392,
+   "lat": "40.9739104",
+   "lon": "29.0966390",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "İlhami Ertem Ortaokulu",
+   "display_name": "İlhami Ertem Ortaokulu, Değirmen Sokağı, Ayşekadın, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34742, Türkiye",
+   "boundingbox": [
+    "40.9732087",
+    "40.9742802",
+    "29.0963655",
+    "29.0971205"
+   ]
+  }
+ ],
+ "Şükran Karabelli İlkokulu Bahçesi, Kozyatağı, Kadıköy, İstanbul": [],
+ "Şükran Karabelli İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59748723,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 364954383,
+   "lat": "40.9683305",
+   "lon": "29.0930728",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Kozyatağı Şükran Karabelli İlkokulu",
+   "display_name": "Kozyatağı Şükran Karabelli İlkokulu, Okul Sokağı, Ayşekadın, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34742, Türkiye",
+   "boundingbox": [
+    "40.9679561",
+    "40.9686709",
+    "29.0927152",
+    "29.0935442"
+   ]
+  }
+ ],
+ "Kozyatağı Metro Girişi Alanı, Kozyatağı, Kadıköy, İstanbul": [],
+ "Kozyatağı Metro Girişi Alanı, Kadıköy, İstanbul": [],
+ "Çınar Parkı, Merdivenköy, Kadıköy, İstanbul": [
+  {
+   "place_id": 59476643,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 544499206,
+   "lat": "40.9848712",
+   "lon": "29.0601395",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Çınar Parkı",
+   "display_name": "Çınar Parkı, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9844824",
+    "40.9853567",
+    "29.0591514",
+    "29.0610071"
+   ]
+  }
+ ],
+ "Leylak Parkı, Merdivenköy, Kadıköy, İstanbul": [
+  {
+   "place_id": 59889647,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1068285296,
+   "lat": "40.9841404",
+   "lon": "29.0636340",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Leylak Parkı",
+   "display_name": "Leylak Parkı, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34732, Türkiye",
+   "boundingbox": [
+    "40.9840069",
+    "40.9844460",
+    "29.0632970",
+    "29.0638289"
+   ]
+  }
+ ],
+ "Eylül Parkı, Merdivenköy, Kadıköy, İstanbul": [],
+ "Eylül Parkı, Kadıköy, İstanbul": [],
+ "Özlem Sokak Parkı, Merdivenköy, Kadıköy, İstanbul": [],
+ "Özlem Sokak Parkı, Kadıköy, İstanbul": [],
+ "Dumlupınar Parkı, Merdivenköy, Kadıköy, İstanbul": [
+  {
+   "place_id": 59688846,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 590191285,
+   "lat": "40.9882987",
+   "lon": "29.0612178",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Dumlupınar Parkı",
+   "display_name": "Dumlupınar Parkı, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9875999",
+    "40.9890168",
+    "29.0606600",
+    "29.0617816"
+   ]
+  },
+  {
+   "place_id": 59476629,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 584229728,
+   "lat": "40.9880917",
+   "lon": "29.0610507",
+   "category": "leisure",
+   "type": "playground",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "leisure",
+   "name": "Dumlupınar Parkı",
+   "display_name": "Dumlupınar Parkı, Dr. Erkin Caddesi, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34732, Türkiye",
+   "boundingbox": [
+    "40.9879881",
+    "40.9881953",
+    "29.0609494",
+    "29.0611520"
+   ]
+  }
+ ],
+ "Onay Sitesi Parkı, Merdivenköy, Kadıköy, İstanbul": [],
+ "Onay Sitesi Parkı, Kadıköy, İstanbul": [],
+ "Çamlık Parkı, Merdivenköy, Kadıköy, İstanbul": [
+  {
+   "place_id": 59155569,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 590191308,
+   "lat": "40.9897581",
+   "lon": "29.0679409",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Çamlık Parkı",
+   "display_name": "Çamlık Parkı, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9891275",
+    "40.9901843",
+    "29.0671220",
+    "29.0688626"
+   ]
+  }
+ ],
+ "Şahkulu Dergahı Bahçesi, Merdivenköy, Kadıköy, İstanbul": [],
+ "Şahkulu Dergahı, Kadıköy, İstanbul": [],
+ "Halil Türkan Ortaokulu Bahçesi, Merdivenköy, Kadıköy, İstanbul": [],
+ "Halil Türkan Ortaokulu, Kadıköy, İstanbul": [],
+ "Mustafa Saffet Anadolu Lisesi Bahçesi, Merdivenköy, Kadıköy, İstanbul": [],
+ "Mustafa Saffet Anadolu Lisesi, Kadıköy, İstanbul": [
+  {
+   "place_id": 59477739,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 717876338,
+   "lat": "40.9890580",
+   "lon": "29.0689210",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Mustafa Saffet Anadolu Lisesi",
+   "display_name": "Mustafa Saffet Anadolu Lisesi, Muhtar Kadir Kuruçay Sokağı, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34732, Türkiye",
+   "boundingbox": [
+    "40.9887112",
+    "40.9892820",
+    "29.0683722",
+    "29.0693886"
+   ]
+  },
+  {
+   "place_id": 59693605,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 11670085144,
+   "lat": "40.9875170",
+   "lon": "29.0659990",
+   "category": "highway",
+   "type": "bus_stop",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "highway",
+   "name": "Mustafa Saffet Anadolu Lisesi",
+   "display_name": "Mustafa Saffet Anadolu Lisesi, Mandıra Caddesi, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34732, Türkiye",
+   "boundingbox": [
+    "40.9874670",
+    "40.9875670",
+    "29.0659490",
+    "29.0660490"
+   ]
+  }
+ ],
+ "Eski  Kurban Pazar Alanı, Merdivenköy, Kadıköy, İstanbul": [],
+ "Eski Kurban Pazar Alanı, Kadıköy, İstanbul": [],
+ "Salı Pazarı, Merdivenköy, Kadıköy, İstanbul": [],
+ "Salı Pazarı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59453805,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 286318732,
+   "lat": "40.9976006",
+   "lon": "29.0502847",
+   "category": "amenity",
+   "type": "marketplace",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Salı Pazarı",
+   "display_name": "Salı Pazarı, Balsuyu Sokağı, Hasanpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34722, Türkiye",
+   "boundingbox": [
+    "40.9965487",
+    "40.9986309",
+    "29.0482699",
+    "29.0520843"
+   ]
+  },
+  {
+   "place_id": 59546123,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 9286064718,
+   "lat": "40.9949816",
+   "lon": "29.0295209",
+   "category": "shop",
+   "type": "supermarket",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "shop",
+   "name": "Sali Pazari",
+   "display_name": "Sali Pazari, Karakolhane Caddesi, Yeldeğirmeni, Rasimpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34716, Türkiye",
+   "boundingbox": [
+    "40.9949316",
+    "40.9950316",
+    "29.0294709",
+    "29.0295709"
+   ]
+  }
+ ],
+ "Gazi Mustafa Kemal Paşa Ortaokulu Bahçesi, Osmanağa, Kadıköy, İstanbul": [],
+ "Gazi Mustafa Kemal Paşa Ortaokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59681116,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 200222088,
+   "lat": "40.9930607",
+   "lon": "29.0295622",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Gazi Mustafa Kemal Paşa Ortaokulu",
+   "display_name": "Gazi Mustafa Kemal Paşa Ortaokulu, 41, Halitağa Caddesi, Yeldeğirmeni, Osmanağa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, 34714, Türkiye",
+   "boundingbox": [
+    "40.9927378",
+    "40.9932907",
+    "29.0290911",
+    "29.0302793"
+   ]
+  }
+ ],
+ "Kuşdili İspark Otoparkı, Osmanağa, Kadıköy, İstanbul": [],
+ "Kuşdili İspark Otoparkı, Kadıköy, İstanbul": [],
+ "Bahariye Altıyol Boğa Karşısı Park, Osmanağa, Kadıköy, İstanbul": [],
+ "Bahariye Altıyol Boğa Karşısı Park, Kadıköy, İstanbul": [],
+ "Gazi Mustafa Kemal Paşa Ortaokulu Bahçesi, Rasimpaşa, Kadıköy, İstanbul": [],
+ "Söğütlüçeşme Kapalı Otoparkı, Rasimpaşa, Kadıköy, İstanbul": [],
+ "Söğütlüçeşme Kapalı Otoparkı, Kadıköy, İstanbul": [],
+ "Eski İstasyon Binası Önü Otopark, Rasimpaşa, Kadıköy, İstanbul": [],
+ "Eski İstasyon Binası Otopark, Kadıköy, İstanbul": [],
+ "23 Nisan Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "23 Nisan Parkı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59417227,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 900043245,
+   "lat": "40.9890597",
+   "lon": "29.0384757",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "23 nisan çocuk parkı",
+   "display_name": "23 nisan çocuk parkı, Ziverbey, Zühtüpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9887991",
+    "40.9893844",
+    "29.0380936",
+    "29.0389247"
+   ]
+  }
+ ],
+ "Defne Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Defne Parkı, Kadıköy, İstanbul": [],
+ "Dostluk Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Dostluk Parkı, Kadıköy, İstanbul": [],
+ "Milli Hakimiyet Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Milli Hakimiyet Parkı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59732036,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 548913536,
+   "lat": "40.9791787",
+   "lon": "29.0799568",
+   "category": "highway",
+   "type": "pedestrian",
+   "place_rank": 26,
+   "importance": 0.05341481116960399,
+   "addresstype": "pedestrian",
+   "name": "Millî Hakimiyet Parkı Oturma Alanı",
+   "display_name": "Millî Hakimiyet Parkı Oturma Alanı, Intaş Çamlık Park Sitesi, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34734, Türkiye",
+   "boundingbox": [
+    "40.9790393",
+    "40.9793299",
+    "29.0798436",
+    "29.0800793"
+   ]
+  },
+  {
+   "place_id": 59731985,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 546901327,
+   "lat": "40.9790807",
+   "lon": "29.0799765",
+   "category": "highway",
+   "type": "footway",
+   "place_rank": 27,
+   "importance": 0.04008147783627068,
+   "addresstype": "road",
+   "name": "Millî Hakimiyet Parkı Yürüyüş Parkuru",
+   "display_name": "Millî Hakimiyet Parkı Yürüyüş Parkuru, Intaş Çamlık Park Sitesi, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34734, Türkiye",
+   "boundingbox": [
+    "40.9786104",
+    "40.9795776",
+    "29.0795194",
+    "29.0804898"
+   ]
+  },
+  {
+   "place_id": 59523078,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 548468715,
+   "lat": "40.9792168",
+   "lon": "29.0802543",
+   "category": "amenity",
+   "type": "cafe",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Millî Hakimiyet Parkı Kafe",
+   "display_name": "Millî Hakimiyet Parkı Kafe, Millî Hakimiyet Parkı Yürüyüş Parkuru, Intaş Çamlık Park Sitesi, Kazasker, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34734, Türkiye",
+   "boundingbox": [
+    "40.9791181",
+    "40.9793153",
+    "29.0801300",
+    "29.0803789"
+   ]
+  }
+ ],
+ "Doğa Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Doğa Parkı, Kadıköy, İstanbul": [],
+ "Halk Sokak Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Halk Sokak Parkı, Kadıköy, İstanbul": [],
+ "Merdivenköy Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Merdivenköy Parkı, Kadıköy, İstanbul": [],
+ "Erguvan Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Erguvan Parkı, Kadıköy, İstanbul": [],
+ "Hilton Otel Yanı Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Hilton Otel Parkı, Kadıköy, İstanbul": [],
+ "Merdivenköy Koru Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Merdivenköy Koru Parkı, Kadıköy, İstanbul": [],
+ "Arapgirli Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Arapgirli Parkı, Kadıköy, İstanbul": [],
+ "Mengi Parkı, Sahrayı Cedit, Kadıköy, İstanbul": [],
+ "Mengi Parkı, Kadıköy, İstanbul": [],
+ "Suadiye Tren İstasyonu Parkı, Suadiye, Kadıköy, İstanbul": [],
+ "Suadiye Tren İstasyonu Parkı, Kadıköy, İstanbul": [],
+ "Hacı Mustafa Tarman Anadolu Lisesi Bahçesi, Suadiye, Kadıköy, İstanbul": [],
+ "Hacı Mustafa Tarman Anadolu Lisesi, Kadıköy, İstanbul": [],
+ "Mehmet Karamancı İlkokulu Bahçesi, Suadiye, Kadıköy, İstanbul": [],
+ "Mehmet Karamancı İlkokulu, Kadıköy, İstanbul": [
+  {
+   "place_id": 59400395,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 719984818,
+   "lat": "40.9598411",
+   "lon": "29.0892956",
+   "category": "amenity",
+   "type": "school",
+   "place_rank": 30,
+   "importance": 8.147783627064954e-05,
+   "addresstype": "amenity",
+   "name": "Mehmet Karamancı İlkokulu",
+   "display_name": "Mehmet Karamancı İlkokulu, Hazan Sokağı, Ayşekadın, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34740, Türkiye",
+   "boundingbox": [
+    "40.9595410",
+    "40.9602318",
+    "29.0888868",
+    "29.0897250"
+   ]
+  }
+ ],
+ "Suadiye Camii Avlusu, Suadiye, Kadıköy, İstanbul": [],
+ "Suadiye Camii, Kadıköy, İstanbul": [
+  {
+   "place_id": 59386962,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 549595422,
+   "lat": "40.9623910",
+   "lon": "29.0795173",
+   "category": "amenity",
+   "type": "place_of_worship",
+   "place_rank": 30,
+   "importance": 0.205345191009919,
+   "addresstype": "amenity",
+   "name": "Suadiye Camii",
+   "display_name": "Suadiye Camii, Feride Alt Geçidi, Şaşkınbakkal, İstanbul, Kadıköy, İstanbul, Marmara Bölgesi, 34740, Türkiye",
+   "boundingbox": [
+    "40.9622786",
+    "40.9625034",
+    "29.0793508",
+    "29.0796838"
+   ]
+  }
+ ],
+ "23 Nisan Parkı , Zühtüpaşa, Kadıköy, İstanbul": [
+  {
+   "place_id": 59248835,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 900043245,
+   "lat": "40.9890597",
+   "lon": "29.0384757",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "23 nisan çocuk parkı",
+   "display_name": "23 nisan çocuk parkı, Ziverbey, Zühtüpaşa Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9887991",
+    "40.9893844",
+    "29.0380936",
+    "29.0389247"
+   ]
+  }
+ ],
+ "Çamlık Parkı, Kadıköy, İstanbul": [
+  {
+   "place_id": 59531856,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 590191308,
+   "lat": "40.9897581",
+   "lon": "29.0679409",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Çamlık Parkı",
+   "display_name": "Çamlık Parkı, Merdivenköy Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9891275",
+    "40.9901843",
+    "29.0671220",
+    "29.0688626"
+   ]
+  },
+  {
+   "place_id": 59562549,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 156956799,
+   "lat": "40.9735417",
+   "lon": "29.0516367",
+   "category": "leisure",
+   "type": "park",
+   "place_rank": 24,
+   "importance": 0.08008147783627066,
+   "addresstype": "park",
+   "name": "Çamlık Parkı",
+   "display_name": "Çamlık Parkı, Kalamış, Fenerbahçe Mahallesi, Kadıköy, İstanbul, Marmara Bölgesi, Türkiye",
+   "boundingbox": [
+    "40.9729827",
+    "40.9741918",
+    "29.0505798",
+    "29.0519957"
+   ]
+  }
+ ]
+}

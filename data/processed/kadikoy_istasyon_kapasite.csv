@@ -1,0 +1,8 @@
+﻿ad,İlçe,Statü,ekip,ekip_siniri,mahalle_sayisi,kadikoy_mahalle,cok_agir,agir,talep_bina,can_kaybi,bina_basina_ekip,bitirme_saat,kritik_surede_oran,talep_eksik_olabilir,yangin_araci,kurtarma_araci,nobetci_personel
+Eminönü İtfaiye İstasyonu,Fatih,Müfreze Amirliği,2.53,personel,11,0,181,336,246.9,23,97.7,781.0,0.09,True,3.01,1.29,12.64
+Ünalan İtfaiye İstasyonu,Üsküdar,Müfreze Amirliği,2.53,personel,13,0,79,272,139.1,53,55.0,440.0,0.16,False,3.01,1.29,12.64
+Kadıköy İtfaiye İstasyonu,Kadıköy,Grup Amirliği,5.06,personel,12,11,147,348,219.3,120,43.4,347.0,0.21,False,6.01,2.58,25.28
+Erenköy İtfaiye İstasyonu,Kadıköy,Müfreze Amirliği,2.53,personel,10,9,67,162,100.8,88,39.9,319.0,0.23,False,3.01,1.29,12.64
+Zeynep Kamil İtfaiye İstasyonu,Üsküdar,Müfreze Amirliği,2.53,personel,9,1,36,109,59.65,33,23.6,189.0,0.38,False,3.01,1.29,12.64
+Ataşehir İtfaiye İstasyonu,Ataşehir,Grup Amirliği,5.06,personel,4,0,44,148,76.6,36,15.1,121.0,0.59,True,6.01,2.58,25.28
+Üsküdar İtfaiye İstasyonu,Üsküdar,Grup Amirliği,5.06,personel,5,0,33,73,47.95,27,9.5,76.0,0.95,False,6.01,2.58,25.28

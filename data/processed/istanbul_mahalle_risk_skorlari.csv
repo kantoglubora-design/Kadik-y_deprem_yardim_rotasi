@@ -1,0 +1,960 @@
+ilce,mahalle,temiz_ilce_adi,temiz_mahalle_adi,uavt,ham_risk_skoru,ilce_ici_goreceli_risk,can_kaybi_tahmini,cok_agir_hasarli_bina,poligon_eslesme,poligon_var_mi
+ADALAR,BURGAZADA,Adalar,Burgazada,40139,809,0.0,8,54,global-tekil,True
+ADALAR,HEYBEL�ADA,Adalar,Heybeliada,40142,1477,0.8608,25,101,global-tekil,True
+ADALAR,KINALIADA,Adalar,Kınalıada,40143,815,0.0077,5,53,global-tekil,True
+ADALAR,MADEN,Adalar,Maden,40140,1585,1.0,22,104,yok,False
+ADALAR,N�ZAM,Adalar,Nizam,40141,1469,0.8505,16,101,global-tekil,True
+ARNAVUTK�Y,ADNAN MENDERES,Arnavutk�Y,Adnan Menderes,40490,34,0.1611,0,1,global-tekil,True
+ARNAVUTK�Y,ANADOLU,Arnavutk�Y,Anadolu,99359,155,0.9732,0,2,yok,False
+ARNAVUTK�Y,ARNAVUTK�Y MERKEZ,Arnavutk�Y,Arnavutköy Merkez,40478,73,0.4228,0,1,global-tekil,True
+ARNAVUTK�Y,ATAT�RK,Arnavutk�Y,Atat�Rk,40482,71,0.4094,0,1,yok,False
+ARNAVUTK�Y,BAKLALI,Arnavutk�Y,Baklalı,191981,42,0.2148,0,1,global-tekil,True
+ARNAVUTK�Y,BALABAN,Arnavutköy,Balaban,191983,10,0.0,0,0,tam,True
+ARNAVUTK�Y,BO�AZK�Y �ST�KLAL,Arnavutk�Y,Boğazköy İstiklal,40483,145,0.906,0,2,global-tekil,True
+ARNAVUTK�Y,BOLLUCA,Arnavutk�Y,Bolluca,40487,68,0.3893,0,1,global-tekil,True
+ARNAVUTK�Y,BOYALIK,Arnavutk�Y,Boyalık,191985,37,0.1812,0,1,global-tekil,True
+ARNAVUTK�Y,��L�NG�R,Arnavutk�Y,Çilingir,40494,47,0.2483,0,1,global-tekil,True
+ARNAVUTK�Y,DEL�KL�KAYA,Arnavutk�Y,Deliklikaya,40910,75,0.4362,0,1,global-tekil,True
+ARNAVUTK�Y,DURSUNK�Y,Arnavutk�Y,Dursunköy,40911,37,0.1812,0,1,global-tekil,True
+ARNAVUTK�Y,DURUSU,Arnavutk�Y,Durusu,40915,16,0.0403,0,0,global-tekil,True
+ARNAVUTK�Y,FAT�H,Arnavutk�Y,Fat�H,40495,37,0.1812,0,1,yok,False
+ARNAVUTK�Y,HACIMA�LI,Arnavutk�Y,Hacımaşlı,191975,25,0.1007,0,0,global-tekil,True
+ARNAVUTK�Y,HADIMK�Y,Arnavutk�Y,Hadımköy,40913,88,0.5235,0,1,global-tekil,True
+ARNAVUTK�Y,HARA��I,Arnavutk�Y,Haraççı,40489,126,0.7785,0,2,global-tekil,True
+ARNAVUTK�Y,HASTANE,Arnavutköy,Hastane,40912,67,0.3826,0,1,tam,True
+ARNAVUTK�Y,H�CRET,Arnavutk�Y,Hicret,40486,33,0.1544,0,0,global-tekil,True
+ARNAVUTK�Y,�MRAHOR,Arnavutk�Y,İmrahor,40481,159,1.0,0,3,global-tekil,True
+ARNAVUTK�Y,�SLAMBEY,Arnavutk�Y,�Slambey,40479,129,0.7987,0,2,yok,False
+ARNAVUTK�Y,KARABURUN,Arnavutk�Y,Karaburun,191987,41,0.2081,0,0,global-tekil,True
+ARNAVUTK�Y,KARLIBAYIR,Arnavutk�Y,Karlıbayır,40488,95,0.5705,0,2,global-tekil,True
+ARNAVUTK�Y,MARE�AL FEVZ� �AKMAK,Arnavutk�Y,Mareşal Fevzi Çakmak,40493,72,0.4161,0,1,global-tekil,True
+ARNAVUTK�Y,MAV�G�L,Arnavutk�Y,Mavigöl,40485,75,0.4362,0,1,global-tekil,True
+ARNAVUTK�Y,MEHMET AK�F ERSOY,Arnavutk�Y,Mehmet Ak�F Ersoy,40491,42,0.2148,0,1,yok,False
+ARNAVUTK�Y,MUSTAFA KEMAL PA�A,Arnavutk�Y,Mustafa Kemal Pa�A,99358,78,0.4564,0,1,yok,False
+ARNAVUTK�Y,NENEHATUN,Arnavutk�Y,Nenehatun,99357,62,0.349,0,1,yok,False
+ARNAVUTK�Y,�MERL�,Arnavutköy,Ömerli,40906,74,0.4295,0,1,tam,True
+ARNAVUTK�Y,SAZLIBOSNA,Arnavutk�Y,Sazlıbosna,40907,41,0.2081,0,0,global-tekil,True
+ARNAVUTK�Y,TA�OLUK,Arnavutk�Y,Taşoluk,40492,66,0.3758,0,1,global-tekil,True
+ARNAVUTK�Y,TAYAKADIN,Arnavutk�Y,Tayakadın,191977,105,0.6376,0,3,global-tekil,True
+ARNAVUTK�Y,TERKOS,Arnavutk�Y,Terkos,40914,35,0.1678,0,1,global-tekil,True
+ARNAVUTK�Y,YASSI�REN,Arnavutköy,Yassıören,191989,15,0.0336,0,0,tam,True
+ARNAVUTK�Y,YAVUZ SEL�M,Arnavutk�Y,Yavuz Sel�M,40480,99,0.5973,0,2,yok,False
+ARNAVUTK�Y,YEN�K�Y,Arnavutk�Y,Yen�K�Y,191979,58,0.3221,0,1,yok,False
+ARNAVUTK�Y,YE��LBAYIR,Arnavutköy,Yeşilbayır,40908,43,0.2215,0,1,tam,True
+ARNAVUTK�Y,YUNUS EMRE,Arnavutk�Y,Yunus Emre,40484,122,0.7517,0,1,yok,False
+ATA�EH�R,A�IKVEYSEL,Ataşehir,Aşık Veysel,98687,196,0.2083,4,5,tam,True
+ATA�EH�R,ATAT�RK,Ataşehir,Atatürk,99749,130,0.1319,2,2,tam,True
+ATA�EH�R,BARBAROS,Ataşehir,Barbaros,40527,509,0.5706,11,14,tam,True
+ATA�EH�R,ESATPA�A,Ataşehir,Esatpaşa,40793,235,0.2535,3,5,tam,True
+ATA�EH�R,FERHATPA�A,Ataşehir,Ferhatpaşa,40577,285,0.3113,0,4,tam,True
+ATA�EH�R,FETIH,Ataşehir,Fetih,40795,44,0.0324,1,1,bulanik(0.80),True
+ATA�EH�R,��ERENK�Y,Ata�Eh�R,İçerenköy,40530,880,1.0,19,23,global-tekil,True
+ATA�EH�R,�N�N�,Ata�Eh�R,�N�N�,40534,192,0.2037,2,4,yok,False
+ATA�EH�R,KAYI�DA�I,Ata�Eh�R,Kayışdağı,40533,583,0.6562,7,10,global-tekil,True
+ATA�EH�R,K���KBAKKALK�Y,Ata�Eh�R,Küçükbakkalköy,40531,430,0.4792,11,13,global-tekil,True
+ATA�EH�R,MEVLANA,Ata�Eh�R,Mevlana,99516,102,0.0995,2,1,yok,False
+ATA�EH�R,M�MAR S�NAN,Ata�Eh�R,M�Mar S�Nan,99519,133,0.1354,1,2,yok,False
+ATA�EH�R,MUSTAFA KEMAL,Ataşehir,Mustafa Kemal,40740,291,0.3183,6,8,tam,True
+ATA�EH�R,�RNEK,Ataşehir,Örnek,40816,345,0.3808,7,9,tam,True
+ATA�EH�R,YEN� �AMLICA,Ataşehir,Yeni Çamlıca,40746,259,0.2812,3,5,tam,True
+ATA�EH�R,YEN�SAHRA,Ata�Eh�R,Yenisahra,40526,476,0.5324,10,17,global-tekil,True
+ATA�EH�R,YEN��EH�R,Ataşehir,Yenişehir,99517,16,0.0,0,0,tam,True
+AVCILAR,AMBARLI,Avcılar,Ambarlı,40146,1142,0.268,67,26,tam,True
+AVCILAR,C�HANG�R,Avcılar,Cihangir,40148,1778,0.5385,87,37,tam,True
+AVCILAR,DEN�ZK��KLER,Avcılar,Denizköşkler,40147,1432,0.3913,74,33,tam,True
+AVCILAR,F�RUZK�Y,Avcılar,Firuzköy,40152,1292,0.3318,18,19,tam,True
+AVCILAR,G�M��PALA,Avcılar,Gümüşpala,40151,1214,0.2986,63,27,tam,True
+AVCILAR,MERKEZ,Avcılar,Merkez,40145,733,0.094,44,17,tam,True
+AVCILAR,MUSTAFA KEMALPA�A,Avcılar,Mustafa Kemal Paşa,40150,1008,0.211,47,21,tam,True
+AVCILAR,TAHTAKALE,Avcılar,Tahtakale,40154,512,0.0,3,5,tam,True
+AVCILAR,�N�VERS�TE,Avcılar,Üniversite,40149,611,0.0421,19,12,tam,True
+AVCILAR,YE��LKENT,Avcılar,Yeşilkent,40153,2863,1.0,43,36,tam,True
+BA�CILAR,100. YIL,Bağcılar,100. Yıl,40176,311,0.0,7,6,tam,True
+BA�CILAR,BA�LAR,Bağcılar,Bağlar,40155,882,0.4153,33,36,tam,True
+BA�CILAR,BARBAROS,Ba�Cilar,Barbaros,40157,889,0.4204,50,36,yok,False
+BA�CILAR,�INAR,Bağcılar,Çınar,40163,1208,0.6524,82,45,tam,True
+BA�CILAR,DEM�RKAPI,Ba�Cilar,Demirkapı,40171,1360,0.7629,71,43,global-tekil,True
+BA�CILAR,EVREN,Ba�Cilar,Evren,40169,1655,0.9775,70,54,yok,False
+BA�CILAR,FAT�H,Bağcılar,Fatih,40172,820,0.3702,40,25,tam,True
+BA�CILAR,FEVZ� �AKMAK,Bağcılar,Fevzi Çakmak,40173,831,0.3782,44,27,tam,True
+BA�CILAR,G�ZTEPE,Bağcılar,Göztepe,40175,647,0.2444,25,19,tam,True
+BA�CILAR,G�NE�L�,Ba�Cilar,Güneşli,40168,1392,0.7862,71,47,global-tekil,True
+BA�CILAR,H�RR�YET,Ba�Cilar,H�Rr�Yet,40156,1185,0.6356,65,49,yok,False
+BA�CILAR,�N�N�,Bağcılar,İnönü,40159,1100,0.5738,64,46,tam,True
+BA�CILAR,KAZIM KARABEK�R,Bağcılar,Kazımkarabekir,40158,1156,0.6145,66,46,tam,True
+BA�CILAR,KEMALPA�A,Ba�Cilar,Kemalpa�A,40174,664,0.2567,30,20,yok,False
+BA�CILAR,K�RAZLI,Ba�Cilar,Kirazlı,40166,1442,0.8225,76,51,global-tekil,True
+BA�CILAR,MAHMUTBEY,Ba�Cilar,Mahmutbey,40170,1509,0.8713,39,47,global-tekil,True
+BA�CILAR,MERKEZ,Ba�Cilar,Merkez,40162,741,0.3127,52,26,yok,False
+BA�CILAR,SANCAKTEPE,Bağcılar,Sancaktepe,40164,629,0.2313,35,23,tam,True
+BA�CILAR,YAVUZ SEL�M,Bağcılar,Yavuzselim,40165,860,0.3993,47,30,tam,True
+BA�CILAR,YEN�G�N,Bağcılar,Yenigün,40161,681,0.2691,54,24,tam,True
+BA�CILAR,YEN�MAHALLE,Bağcılar,Yenimahalle,40167,907,0.4335,48,29,tam,True
+BA�CILAR,YILDIZTEPE,Bağcılar,Yıldıztepe,40160,1686,1.0,110,67,tam,True
+BAH�EL�EVLER,BAH�EL�EVLER,Bah�El�Evler,Bah�El�Evler,40177,2178,0.6236,185,81,yok,False
+BAH�EL�EVLER,CUMHUR�YET,Bahçelievler,Cumhuriyet,40181,1296,0.1618,97,47,tam,True
+BAH�EL�EVLER,�OBAN�E�ME,Bahçelievler,Çobançeşme,40184,1507,0.2723,83,62,tam,True
+BAH�EL�EVLER,FEVZ� �AKMAK,Bah�El�Evler,Fevz� �Akmak,40185,987,0.0,70,37,yok,False
+BAH�EL�EVLER,H�RR�YET,Bah�El�Evler,H�Rr�Yet,40187,1611,0.3267,128,56,yok,False
+BAH�EL�EVLER,KOCAS�NAN MERKEZ,Bah�El�Evler,Kocas�Nan Merkez,40182,2088,0.5764,148,71,yok,False
+BAH�EL�EVLER,S�YAVU�PA�A,Bah�El�Evler,Siyavuşpaşa,40179,2402,0.7408,220,88,global-tekil,True
+BAH�EL�EVLER,SO�ANLI,Bahçelievler,Soğanlı,40180,2156,0.612,189,74,tam,True
+BAH�EL�EVLER,��R�NEVLER,Bah�El�Evler,Şirinevler,40178,2675,0.8838,230,105,global-tekil,True
+BAH�EL�EVLER,YEN�BOSNA MERKEZ,Bah�El�Evler,Yenibosna Merkez,40183,1690,0.3681,71,74,global-tekil,True
+BAH�EL�EVLER,ZAFER,Bahçelievler,Zafer,40186,2897,1.0,212,101,tam,True
+BAKIRK�Y,ATAK�Y 1. KISIM,Bakırköy,Ataköy 1. Kısım,40202,138,0.0,12,6,tam,True
+BAKIRK�Y,ATAK�Y 2-5-6. KISIM,Bakırköy,Ataköy 2-5-6. Kısım,40194,546,0.1317,68,16,tam,True
+BAKIRK�Y,ATAK�Y 3-4-11. KISIM,Bakırköy,Ataköy 3-4-11. Kısım,40201,452,0.1014,43,18,tam,True
+BAKIRK�Y,ATAK�Y 7-8-9-10. KISIM,Bakırköy,Ataköy 7-8-9-10. Kısım,40196,619,0.1553,63,16,tam,True
+BAKIRK�Y,BASINK�Y,Bakırköy,Basınköy,40200,962,0.2661,47,62,tam,True
+BAKIRK�Y,CEV�ZL�K,Bakırköy,Cevizlik,40192,678,0.1744,29,39,tam,True
+BAKIRK�Y,KARTALTEPE,Bakırköy,Kartaltepe,40197,1947,0.5841,166,82,tam,True
+BAKIRK�Y,OSMAN�YE,Bakırköy,Osmaniye,40188,1119,0.3168,87,44,tam,True
+BAKIRK�Y,SAKIZA�ACI,Bakırköy,Sakızağacı,40191,622,0.1563,41,34,tam,True
+BAKIRK�Y,�ENL�KK�Y,Bakırköy,Şenlik,40199,2345,0.7126,122,110,bulanik(0.80),True
+BAKIRK�Y,YEN�MAHALLE,Bakırköy,Yenimahalle,40190,628,0.1582,42,34,tam,True
+BAKIRK�Y,YE��LK�Y,Bakırköy,Yeşilköy,40189,3235,1.0,161,201,tam,True
+BAKIRK�Y,YE��LYURT,Bakırköy,Yeşilyurt,40195,484,0.1117,35,25,tam,True
+BAKIRK�Y,ZEYT�NL�K,Bakırköy,Zeytinlik,40193,554,0.1343,27,30,tam,True
+BAKIRK�Y,ZUHURATBABA,Bakırköy,Zuhuratbaba,40198,1341,0.3884,103,65,tam,True
+BA�AK�EH�R,ALTIN�EH�R,Başakşehir,Altınşehir,40598,405,0.2681,8,10,tam,True
+BA�AK�EH�R,BAH�E�EH�R 1. KISIM,Başakşehir,Bahçeşehir 1. Kısım,40871,435,0.2901,1,5,tam,True
+BA�AK�EH�R,BAH�E�EH�R 2. KISIM,Başakşehir,Bahçeşehir 2. Kısım,40872,606,0.4154,16,11,tam,True
+BA�AK�EH�R,BA�AK,Başakşehir,Başak,40357,99,0.044,1,1,tam,True
+BA�AK�EH�R,BA�AK�EH�R,Ba�Ak�Eh�R,Başakşehir,40581,39,0.0,1,1,global-tekil,True
+BA�AK�EH�R,G�VERC�NTEPE,Başakşehir,Güvercintepe,40597,1127,0.7971,21,26,tam,True
+BA�AK�EH�R,KAYABA�I,Başakşehir,Kayabaşı,40583,171,0.0967,2,4,tam,True
+BA�AK�EH�R,�AH�NTEPE,Başakşehir,Şahintepe,40584,1170,0.8286,11,29,tam,True
+BA�AK�EH�R,�AMLAR,Ba�Ak�Eh�R,Şamlar,191991,61,0.0161,0,1,global-tekil,True
+BA�AK�EH�R,Z�YA G�KALP,Başakşehir,Ziya Gökalp,40585,1404,1.0,10,27,tam,True
+BAYRAMPA�A,ALTINTEPS�,Bayrampa�A,Altıntepsi,40207,1460,0.5995,60,68,global-tekil,True
+BAYRAMPA�A,CEVATPA�A,Bayrampaşa,Cevatpaşa,40203,466,0.0,18,18,tam,True
+BAYRAMPA�A,�SMET PA�A,Bayrampaşa,İsmetpaşa,40209,923,0.2756,41,50,tam,True
+BAYRAMPA�A,KARTALTEPE,Bayrampaşa,Kartaltepe,40211,1501,0.6242,67,68,tam,True
+BAYRAMPA�A,KOCATEPE,Bayrampaşa,Kocatepe,40212,652,0.1122,30,26,tam,True
+BAYRAMPA�A,MURATPA�A,Bayrampa�A,Muratpaşa,40213,2124,1.0,93,116,global-tekil,True
+BAYRAMPA�A,ORTAMAHALLE,Bayrampaşa,Ortamahalle,40204,1083,0.3721,40,57,tam,True
+BAYRAMPA�A,TERAZ�DERE,Bayrampaşa,Terazidere,40206,981,0.3106,34,52,tam,True
+BAYRAMPA�A,VATAN,Bayrampaşa,Vatan,40205,699,0.1405,22,36,tam,True
+BAYRAMPA�A,YEN�DO�AN,Bayrampaşa,Yenidoğan,40208,1115,0.3914,46,57,tam,True
+BAYRAMPA�A,YILDIRIM,Bayrampa�A,Yıldırım,40210,1657,0.7183,69,66,global-tekil,True
+BE��KTA�,ABBASA�A,Be��Kta�,Abbasağa,40219,62,0.1812,1,2,global-tekil,True
+BE��KTA�,AKAT,Be��Kta�,Akat,40234,123,0.3937,1,3,global-tekil,True
+BE��KTA�,ARNAVUTK�Y,Be��Kta�,Arnavutköy,40231,77,0.2334,0,1,global-tekil,True
+BE��KTA�,BALMUMCU,Beşiktaş,Balmumcu,40223,37,0.0941,0,1,tam,True
+BE��KTA�,BEBEK,Beşiktaş,Bebek,40232,72,0.216,0,2,tam,True
+BE��KTA�,C�HANN�MA,Beşiktaş,Cihannüma,40217,78,0.2369,2,3,tam,True
+BE��KTA�,D�K�L�TA�,Be��Kta�,Dikilitaş,40221,55,0.1568,2,2,global-tekil,True
+BE��KTA�,ET�LER,Be��Kta�,Etiler,40233,60,0.1742,0,1,global-tekil,True
+BE��KTA�,GAYRETTEPE,Be��Kta�,Gayrettepe,40222,35,0.0871,1,1,global-tekil,True
+BE��KTA�,KONAKLAR,Beşiktaş,Konaklar,40236,44,0.1185,0,1,tam,True
+BE��KTA�,KURU�E�ME,Beşiktaş,Kuruçeşme,40228,60,0.1742,0,1,tam,True
+BE��KTA�,K�LT�R,Beşiktaş,Kültür,40229,23,0.0453,0,0,tam,True
+BE��KTA�,LEVAZIM,Be��Kta�,Levazım,40226,10,0.0,0,0,global-tekil,True
+BE��KTA�,LEVENT,Be��Kta�,Levent,40235,127,0.4077,0,2,global-tekil,True
+BE��KTA�,MEC�D�YE,Beşiktaş,Mecidiye,40224,297,1.0,6,11,tam,True
+BE��KTA�,MURAD�YE,Be��Kta�,Muradiye,40216,27,0.0592,1,1,global-tekil,True
+BE��KTA�,N�SBET�YE,Beşiktaş,Nispetiye,40230,31,0.0732,0,1,bulanik(0.89),True
+BE��KTA�,ORTAK�Y,Be��Kta�,Ortak�Y,40225,194,0.6411,2,7,yok,False
+BE��KTA�,S�NANPA�A,Be��Kta�,Sinanpaşa,40215,177,0.5819,4,8,global-tekil,True
+BE��KTA�,T�RKAL�,Beşiktaş,Türkali,40218,148,0.4808,4,6,tam,True
+BE��KTA�,ULUS,Be��Kta�,Ulus,40227,36,0.0906,0,1,yok,False
+BE��KTA�,V��NEZADE,Beşiktaş,Vişnezade,40214,118,0.3763,1,5,tam,True
+BE��KTA�,YILDIZ,Beşiktaş,Yıldız,40220,109,0.3449,1,4,tam,True
+BEYKOZ,ACARLAR,Beykoz,Acarlar,40250,117,0.209,0,1,global-tekil,True
+BEYKOZ,AKBABA,Beykoz,Akbaba,191701,24,0.0273,0,0,global-tekil,True
+BEYKOZ,AL�BAHADIR,Beykoz,Alibahadır,191703,24,0.0273,0,1,global-tekil,True
+BEYKOZ,ANADOLU FENER�,Beykoz,Anadolu Feneri,191705,21,0.0215,0,0,global-tekil,True
+BEYKOZ,ANADOLU H�SARI,Beykoz,Anadolu Hisarı,40243,109,0.1934,0,3,tam,True
+BEYKOZ,ANADOLU KAVA�I,Beykoz,Anadolu Kavağı,40256,29,0.0371,0,1,global-tekil,True
+BEYKOZ,BAKLACI,Beykoz,Baklacı,40257,92,0.1602,0,1,tam,True
+BEYKOZ,BOZHANE,Beykoz,Bozhane,191725,26,0.0312,0,1,global-tekil,True
+BEYKOZ,CUMHUR�YET,Beykoz,Cumhur�Yet,191727,47,0.0723,0,1,yok,False
+BEYKOZ,�AMLIBAH�E,Beykoz,Çamlıbahçe,40253,260,0.4883,4,10,tam,True
+BEYKOZ,�ENGELDERE,Beykoz,Çengeldere,40258,83,0.1426,0,1,global-tekil,True
+BEYKOZ,��FTL�K,Beykoz,Çiftlik,40259,86,0.1484,0,1,global-tekil,True
+BEYKOZ,���DEM,Beykoz,Çiğdem,40240,81,0.1387,0,1,tam,True
+BEYKOZ,�UBUKLU,Beykoz,Çubuklu,40241,338,0.6406,3,9,tam,True
+BEYKOZ,DERESEK�,Beykoz,Dereseki,191709,25,0.0293,0,0,global-tekil,True
+BEYKOZ,ELMALI,Beykoz,Elmalı,191711,50,0.0781,0,1,global-tekil,True
+BEYKOZ,FAT�H,Beykoz,Fat�H,40260,43,0.0645,0,0,yok,False
+BEYKOZ,G�KSU,Beykoz,Göksu,40244,150,0.2734,1,5,tam,True
+BEYKOZ,G�LL�,Beykoz,Göllü,191729,10,0.0,0,0,global-tekil,True
+BEYKOZ,G�RELE,Beykoz,Görele,191713,48,0.0742,0,1,global-tekil,True
+BEYKOZ,G�ZTEPE,Beykoz,Göztepe,40246,156,0.2852,1,4,tam,True
+BEYKOZ,G�M��SUYU,Beykoz,Gümüşsuyu,40237,319,0.6035,1,9,tam,True
+BEYKOZ,�NC�RK�Y,Beykoz,İncirköy,40238,234,0.4375,1,5,tam,True
+BEYKOZ,�SHAKLI,Beykoz,İshaklı,191731,42,0.0625,0,1,global-tekil,True
+BEYKOZ,KANLICA,Beykoz,Kanlıca,40242,61,0.0996,0,1,global-tekil,True
+BEYKOZ,KAVACIK,Beykoz,Kavacık,40247,241,0.4512,2,7,tam,True
+BEYKOZ,KAYNARCA,Beykoz,Kaynarca,191715,11,0.002,0,0,yok,False
+BEYKOZ,KILI�LI,Beykoz,Kılıçlı,191733,14,0.0078,0,0,global-tekil,True
+BEYKOZ,MAHMUT�EVKETPA�A,Beykoz,Mahmut�Evketpa�A,191723,50,0.0781,0,1,yok,False
+BEYKOZ,MERKEZ,Beykoz,Merkez,40251,39,0.0566,0,0,tam,True
+BEYKOZ,ORTA�E�ME,Beykoz,Ortaçeşme,40254,148,0.2695,2,4,tam,True
+BEYKOZ,���MCE,Beykoz,Öğümce,191735,31,0.041,0,1,global-tekil,True
+BEYKOZ,�RNEKK�Y,Beykoz,Örnekköy,191721,57,0.0918,0,1,global-tekil,True
+BEYKOZ,PA�ABAH�E,Beykoz,Çamlıbahçe,40239,126,0.2266,1,4,bulanik(0.74),True
+BEYKOZ,PA�AMANDIRA,Beykoz,Paşamandıra,191737,52,0.082,0,2,global-tekil,True
+BEYKOZ,POLONEZK�Y,Beykoz,Polonezköy,191717,58,0.0938,0,2,global-tekil,True
+BEYKOZ,POYRAZK�Y,Beykoz,Poyrazköy,16634,32,0.043,0,1,global-tekil,True
+BEYKOZ,R�VA,Beykoz,Riva,191707,46,0.0703,0,0,global-tekil,True
+BEYKOZ,R�ZGARLIBAH�E,Beykoz,Rüzgarlıbahçe,40248,167,0.3066,1,4,tam,True
+BEYKOZ,SO�UKSU,Beykoz,Soğuksu,40249,50,0.0781,0,0,tam,True
+BEYKOZ,TOKATK�Y,Beykoz,Tokatköy,40255,249,0.4668,3,7,global-tekil,True
+BEYKOZ,YALIK�Y,Beykoz,Yalıköy,40252,175,0.3223,2,7,tam,True
+BEYKOZ,YAVUZ SEL�M,Beykoz,Yavuz Sel�M,40261,101,0.1777,0,1,yok,False
+BEYKOZ,YEN� MAHALLE,Beykoz,Yeni Mahalle,40245,522,1.0,3,13,tam,True
+BEYKOZ,ZERZAVAT�I,Beykoz,Zerzavatçı,191739,18,0.0156,0,0,global-tekil,True
+BEYL�KD�Z�,ADNAN KAHVEC�,Beylikdüzü,Adnan Kahveci,40869,1179,0.4952,106,27,tam,True
+BEYL�KD�Z�,BARI�,Beylikdüzü,Barış,40875,711,0.2592,84,12,tam,True
+BEYL�KD�Z�,B�Y�K�EH�R,Beylikdüzü,Büyükşehir,40877,197,0.0,25,3,tam,True
+BEYL�KD�Z�,CUMHUR�YET,Beylikdüzü,Cumhuriyet,40874,286,0.0449,36,6,tam,True
+BEYL�KD�Z�,DEREA�ZI,Beylikdüzü,Dereağzı,40870,1587,0.701,24,66,tam,True
+BEYL�KD�Z�,G�RPINAR,Beylikdüzü,Gürpınar,40867,1116,0.4634,37,39,tam,True
+BEYL�KD�Z�,KAVAKLI,Beylikdüzü,Kavaklı,40873,1130,0.4705,50,40,tam,True
+BEYL�KD�Z�,MARMARA,Beyl�Kd�Z�,Marmara,40893,861,0.3348,56,25,global-tekil,True
+BEYL�KD�Z�,SAH�L,Beylikdüzü,Sahil,40876,526,0.1659,12,25,tam,True
+BEYL�KD�Z�,YAKUPLU,Beyl�Kd�Z�,Yakuplu,40894,2180,1.0,97,78,global-tekil,True
+BEYO�LU,ARAP CAM�,Beyo�Lu,Arap Cami,40299,241,0.3954,0,17,global-tekil,True
+BEYO�LU,ASMALI MESC�T,Beyo�Lu,Asmalı Mescit,40281,41,0.0408,0,2,global-tekil,True
+BEYO�LU,BEDRETT�N,Beyo�Lu,Bedrettin,40300,64,0.0816,1,3,global-tekil,True
+BEYO�LU,BEREKETZADE,Beyo�Lu,Bereketzade,40298,78,0.1064,0,4,global-tekil,True
+BEYO�LU,BOSTAN,Beyo�Lu,Bostan,40291,224,0.3652,7,11,global-tekil,True
+BEYO�LU,B�LB�L,Beyo�Lu,Bülbül,40292,127,0.1933,1,4,global-tekil,True
+BEYO�LU,CAM��KEB�R,Beyo�Lu,Camiikebir,40301,446,0.7589,14,28,global-tekil,True
+BEYO�LU,C�HANG�R,Beyo�Lu,C�Hang�R,40275,49,0.055,0,2,yok,False
+BEYO�LU,�ATMA MESC�T,Beyo�Lu,Çatma Mescit,40283,56,0.0674,1,2,global-tekil,True
+BEYO�LU,�UKUR,Beyo�Lu,Çukur,40293,73,0.0975,1,3,global-tekil,True
+BEYO�LU,EMEKYEMEZ,Beyo�Lu,Emekyemez,40269,175,0.2784,0,11,global-tekil,True
+BEYO�LU,EVL�YA �ELEB�,Tuzla,Evliya Çelebi,40282,18,0.0,0,1,global-tekil,True
+BEYO�LU,FET�HTEPE,Beyo�Lu,Fetihtepe,40262,288,0.4787,6,8,global-tekil,True
+BEYO�LU,F�RUZA�A,Beyo�Lu,Firuzağa,40276,83,0.1152,1,3,global-tekil,True
+BEYO�LU,G�M��SUYU,Beyo�Lu,G�M��Suyu,40278,42,0.0426,0,2,yok,False
+BEYO�LU,HACIAHMET,Beyo�Lu,Hacıahmet,40280,361,0.6082,10,16,global-tekil,True
+BEYO�LU,HACIM�M�,Beyo�Lu,Hacımimi,40285,201,0.3245,2,17,global-tekil,True
+BEYO�LU,HALICIO�LU,Beyo�Lu,Halıcıoğlu,40304,247,0.406,12,11,global-tekil,True
+BEYO�LU,H�SEY�NA�A,Beyo�Lu,Hüseyinağa,40272,34,0.0284,0,1,global-tekil,True
+BEYO�LU,�ST�KLAL,Beyo�Lu,�St�Klal,40279,564,0.9681,10,29,yok,False
+BEYO�LU,KADI MEHMET EFEND�,Beyo�Lu,Kadı Mehmet Efendi,40267,155,0.2429,7,7,global-tekil,True
+BEYO�LU,KALYONCU KULLU�U,Beyo�Lu,Kalyoncu Kulluğu,40270,96,0.1383,2,4,global-tekil,True
+BEYO�LU,KAMER HATUN,Beyo�Lu,Kamer Hatun,40271,43,0.0443,1,1,global-tekil,True
+BEYO�LU,KAPTANPA�A,Beyo�Lu,Kaptanpa�A,40264,330,0.5532,12,10,yok,False
+BEYO�LU,KAT�PMUSTAFA �ELEB�,Beyo�Lu,Katip Mustafa Çelebi,40274,36,0.0319,0,1,global-tekil,True
+BEYO�LU,KE�EC� P�R�,Beyo�Lu,Keçeci Piri,40302,403,0.6826,10,18,global-tekil,True
+BEYO�LU,KEMANKE� KARAMUSTAFAPA�A,Beyo�Lu,Kemankeş Karamustafa Paşa,40297,258,0.4255,2,23,global-tekil,True
+BEYO�LU,KILI�AL� PA�A,Beyo�Lu,Kılıçali Paşa,40296,46,0.0496,0,2,global-tekil,True
+BEYO�LU,KOCATEPE,Beyoğlu,Kocatepe,40277,84,0.117,1,3,tam,True
+BEYO�LU,KULAKSIZ,Beyo�Lu,Kulaksız,40266,245,0.4025,12,12,global-tekil,True
+BEYO�LU,KULO�LU,Beyo�Lu,Kuloğlu,40288,47,0.0514,0,2,global-tekil,True
+BEYO�LU,K���K P�YALE,Beyo�Lu,Küçük Piyale,40268,303,0.5053,11,16,global-tekil,True
+BEYO�LU,M�EYYETZADE,Beyo�Lu,M�Eyyetzade,40286,45,0.0479,0,2,yok,False
+BEYO�LU,�MER AVN�,Beyo�Lu,Ömer Avni,40294,71,0.094,1,4,global-tekil,True
+BEYO�LU,�RNEKTEPE,Beyo�Lu,Örnektepe,40305,464,0.7908,15,22,global-tekil,True
+BEYO�LU,P�R�PA�A,Beyo�Lu,Piri Paşa,40303,582,1.0,21,26,global-tekil,True
+BEYO�LU,P�YALEPA�A,Beyo�Lu,Piyalepaşa,40263,327,0.5479,9,9,global-tekil,True
+BEYO�LU,P�RTELA� HASAN EFEND�,Beyo�Lu,Pürtelaş Hasan Efendi,40295,76,0.1028,1,4,global-tekil,True
+BEYO�LU,SURUR� MEHMET EFEND�,Beyo�Lu,Sururi Mehmet Efendi,40289,273,0.4521,9,15,global-tekil,True
+BEYO�LU,S�TL�CE,Beyo�Lu,Sütlüce,40306,433,0.7358,21,22,global-tekil,True
+BEYO�LU,�AHKULU,Beyo�Lu,Şahkulu,40284,46,0.0496,0,2,global-tekil,True
+BEYO�LU,�EH�T MUHTAR,Beyo�Lu,Şehit Muhtar,40273,72,0.0957,0,3,global-tekil,True
+BEYO�LU,TOMTOM,Beyo�Lu,Tomtom,40287,65,0.0833,1,2,global-tekil,True
+BEYO�LU,YAHYA KAHYA,Beyo�Lu,Yahya Kahya,40290,331,0.555,12,20,global-tekil,True
+BEYO�LU,YEN��EH�R,Beyo�Lu,Yen��Eh�R,40265,137,0.211,3,5,yok,False
+B�Y�K�EKMECE,19 MAYIS,Büyükçekmece,19 Mayıs,40850,364,0.1897,13,13,tam,True
+B�Y�K�EKMECE,AHMED�YE,Büyükçekmece,Ahmediye,40891,133,0.0,1,5,tam,True
+B�Y�K�EKMECE,ALKENT 2000,Büyükçekmece,Alkent 2000,40844,479,0.2841,1,12,tam,True
+B�Y�K�EKMECE,ATAT�RK,Büyükçekmece,Atatürk,40845,754,0.5099,28,24,tam,True
+B�Y�K�EKMECE,BAH�EL�EVLER,Büyükçekmece,Bahçelievler,40882,878,0.6117,0,24,tam,True
+B�Y�K�EKMECE,CELAL�YE,Büyükçekmece,Celaliye,40928,584,0.3703,0,7,tam,True
+B�Y�K�EKMECE,CUMHUR�YET,Büyükçekmece,Cumhuriyet,40846,422,0.2373,9,11,tam,True
+B�Y�K�EKMECE,�AKMAKLI,Büyükçekmece,Çakmaklı,99334,248,0.0944,7,9,tam,True
+B�Y�K�EKMECE,D�ZDAR�YE,Büyükçekmece,Dizdariye,40847,454,0.2635,20,22,tam,True
+B�Y�K�EKMECE,EK�NOBA,B�Y�K�Ekmece,Ekinoba,40886,304,0.1404,14,8,global-tekil,True
+B�Y�K�EKMECE,FAT�H,Büyükçekmece,Fatih,40848,817,0.5616,31,29,tam,True
+B�Y�K�EKMECE,G�ZELCE,Büyükçekmece,Güzelce,40883,1351,1.0,6,41,tam,True
+B�Y�K�EKMECE,H�RR�YET,Büyükçekmece,Hürriyet,40889,873,0.6076,22,28,tam,True
+B�Y�K�EKMECE,KAM�LOBA,Büyükçekmece,Kamiloba,40929,505,0.3054,0,6,tam,True
+B�Y�K�EKMECE,KARAA�A�,Büyükçekmece,Karaağaç,40849,356,0.1831,0,5,tam,True
+B�Y�K�EKMECE,KUMBURGAZ,B�Y�K�Ekmece,Kumburgaz,40884,666,0.4376,3,20,global-tekil,True
+B�Y�K�EKMECE,M�MAR S�NAN MERKEZ,Büyükçekmece,Mimar Sinan Merkez,40887,891,0.6223,21,42,tam,True
+B�Y�K�EKMECE,M�MAROBA,Büyükçekmece,Mimaroba,140376,398,0.2176,22,10,tam,True
+B�Y�K�EKMECE,MURAT �E�ME,Büyükçekmece,Murat Çeşme,40888,564,0.3539,15,15,tam,True
+B�Y�K�EKMECE,PINARTEPE,Büyükçekmece,Pınartepe,40868,794,0.5427,25,22,tam,True
+B�Y�K�EKMECE,S�NANOBA,B�Y�K�Ekmece,Sinanoba,140374,697,0.4631,22,20,global-tekil,True
+B�Y�K�EKMECE,T�RKOBA,Büyükçekmece,Türkoba,40892,973,0.6897,3,23,tam,True
+B�Y�K�EKMECE,ULUS,Büyükçekmece,Ulus,40890,897,0.6273,25,33,tam,True
+B�Y�K�EKMECE,YEN�MAHALLE,B�Y�K�Ekmece,Yen�Mahalle,40885,321,0.1544,0,10,yok,False
+�ATALCA,AKALAN,Çatalca,Akalan,191781,34,0.0852,0,1,tam,True
+�ATALCA,ATAT�RK,Çatalca,Atatürk,40903,13,0.0326,0,0,tam,True
+�ATALCA,AYDINLAR,Çatalca,Aydınlar,191783,12,0.0301,0,0,tam,True
+�ATALCA,BAH�AY��,Çatalca,Bahşayış,40902,24,0.0602,0,0,bulanik(0.88),True
+�ATALCA,BA�AK,Çatalca,Başak,191821,5,0.0125,0,0,tam,True
+�ATALCA,BELGRAT,Çatalca,Belgrat,191823,5,0.0125,0,0,tam,True
+�ATALCA,CELEPK�Y,Çatalca,Celepköy,191825,3,0.0075,0,0,tam,True
+�ATALCA,�AKIL,Çatalca,Çakıl,40899,399,1.0,0,10,tam,True
+�ATALCA,�ANAK�A,Çatalca,Çanakça,191785,71,0.1779,0,1,tam,True
+�ATALCA,��FTL�KK�Y,Çatalca,Çiftlikköy Merkez,40917,23,0.0576,0,0,bulanik(0.77),True
+�ATALCA,DA�YEN�CE,Çatalca,Dağyenice,191787,28,0.0702,0,1,tam,True
+�ATALCA,ELBASAN,Çatalca,Elbasan,191789,83,0.208,0,2,tam,True
+�ATALCA,FAT�H,Çatalca,Fatih,40904,12,0.0301,0,0,tam,True
+�ATALCA,FERHATPA�A,Çatalca,Ferhatpaşa,40897,392,0.9825,3,8,tam,True
+�ATALCA,G�K�EAL�,Çatalca,Gökçeali,191791,62,0.1554,0,1,tam,True
+�ATALCA,G�M��PINAR,Çatalca,Gümüşpınar,191793,11,0.0276,0,0,tam,True
+�ATALCA,HALLA�LI,Çatalca,Hallaçlı,191795,73,0.183,0,3,tam,True
+�ATALCA,H�SARBEYL�,Çatalca,Hisarbeyli,191827,3,0.0075,0,0,tam,True
+�ATALCA,�HSAN�YE,Çatalca,İhsaniye,191797,69,0.1729,0,2,tam,True
+�ATALCA,�NCE��Z,Çatalca,İnceğiz,191799,67,0.1679,0,1,tam,True
+�ATALCA,�ZZETT�N,Çatalca,İzzettin,40900,81,0.203,0,1,tam,True
+�ATALCA,KABAK�A,Çatalca,Kabakça,191801,147,0.3684,0,5,tam,True
+�ATALCA,KALE���,Çatalca,Kaleiçi,40898,380,0.9524,1,9,tam,True
+�ATALCA,KALFA,Çatalca,Kalfa,191803,14,0.0351,0,0,tam,True
+�ATALCA,KARACAK�Y MERKEZ,Çatalca,Karacaköy Merkez,40916,33,0.0827,0,0,tam,True
+�ATALCA,KARAMANDERE,Çatalca,Karamandere,191829,10,0.0251,0,0,tam,True
+�ATALCA,KESTANEL�K,Çatalca,Kestanelik,191805,63,0.1579,0,1,tam,True
+�ATALCA,KIZILCAAL�,Çatalca,Kızılcaali,191807,11,0.0276,0,0,tam,True
+�ATALCA,MURATBEY MERKEZ,Çatalca,Muratbey Merkez,40905,123,0.3083,0,1,tam,True
+�ATALCA,NAKKA�,Çatalca,Nakkaş,40909,71,0.1779,0,2,tam,True
+�ATALCA,OKLALI,Çatalca,Oklalı,191809,35,0.0877,0,1,tam,True
+�ATALCA,ORMANLI,Çatalca,Ormanlı,191831,16,0.0401,0,0,tam,True
+�ATALCA,OVAYEN�CE,Çatalca,Ovayenice,40901,320,0.802,0,11,tam,True
+�ATALCA,�RC�NL�,Çatalca,Örcünlü,191811,24,0.0602,0,0,tam,True
+�ATALCA,�RENC�K,Çatalca,Örencik,191813,14,0.0351,0,0,tam,True
+�ATALCA,SUBA�I,Çatalca,Subaşı,191815,79,0.198,0,2,tam,True
+�ATALCA,YALIK�Y,Çatalca,Yalıköy,191833,15,0.0376,0,0,tam,True
+�ATALCA,YAYLACIK,Çatalca,Yaylacık,191817,0,0.0,0,0,tam,True
+�ATALCA,YAZLIK,Çatalca,Yazlık,191819,6,0.015,0,0,tam,True
+�EKMEK�Y,ALEMDA�,Çekmeköy,Alemdağ,40749,81,0.4014,0,1,tam,True
+�EKMEK�Y,AYDINLAR,Çekmeköy,Aydınlar,40766,72,0.338,0,1,tam,True
+�EKMEK�Y,CUMHUR�YET,Çekmeköy,Cumhuriyet,40769,55,0.2183,0,1,tam,True
+�EKMEK�Y,�AMLIK,Çekmeköy,Çamlık,40753,31,0.0493,0,0,tam,True
+�EKMEK�Y,�ATALME�E,Çekmeköy,Çatalmeşe,40750,91,0.4718,0,1,tam,True
+�EKMEK�Y,EK��O�LU,Çekmeköy,Ekşioğlu,40751,84,0.4225,0,1,tam,True
+�EKMEK�Y,G�NG�REN,Çekmeköy,Güngören,40768,31,0.0493,0,0,tam,True
+�EKMEK�Y,HAM�D�YE,Çekmeköy,Hamidiye,40754,62,0.2676,0,1,tam,True
+�EKMEK�Y,H�SEY�NL�,Çekmeköy,Hüseyinli,191993,35,0.0775,0,1,tam,True
+�EKMEK�Y,K�RAZLIDERE,Çekmeköy,Kirazlıdere,40770,27,0.0211,0,0,tam,True
+�EKMEK�Y,KO�ULLU,Çekmeköy,Koçullu,191995,46,0.1549,0,1,tam,True
+�EKMEK�Y,MEHMET AK�F,Çekmeköy,Mehmet Akif,40755,91,0.4718,0,1,tam,True
+�EKMEK�Y,MERKEZ,Çekmeköy,Merkez,40756,156,0.9296,0,1,tam,True
+�EKMEK�Y,M�MAR S�NAN,Çekmeköy,Mimar Sinan,40757,95,0.5,0,1,tam,True
+�EKMEK�Y,N��ANTEPE,Çekmeköy,Nişantepe,40752,60,0.2535,0,0,tam,True
+�EKMEK�Y,�MERL�,Çekmeköy,Ömerli,40758,166,1.0,1,3,tam,True
+�EKMEK�Y,RE�AD�YE,Çekmeköy,Reşadiye,191997,76,0.3662,0,0,tam,True
+�EKMEK�Y,SIRAPINAR,Çekmeköy,Sırapınar,191999,38,0.0986,0,1,tam,True
+�EKMEK�Y,SO�UKPINAR,Çekmeköy,Soğukpınar,40767,37,0.0915,0,0,tam,True
+�EKMEK�Y,SULTAN��FTL���,Çekmeköy,Sultançiftliği,40764,48,0.169,0,1,tam,True
+�EKMEK�Y,TA�DELEN,Çekmeköy,Taşdelen,40765,24,0.0,0,0,tam,True
+ESENLER,B�RL�K,Esenler,Birlik,40348,534,0.3008,23,17,tam,True
+ESENLER,��FTE HAVUZLAR,Esenler,Çiftehavuzlar,40340,240,0.0467,11,12,tam,True
+ESENLER,DAVUTPA�A,Esenler,Davutpaşa,40342,694,0.4391,37,28,tam,True
+ESENLER,FAT�H,Esenler,Fatih,40350,1170,0.8505,72,41,tam,True
+ESENLER,FEVZ� �AKMAK,Esenler,Fevzi Çakmak,40345,887,0.6059,62,32,tam,True
+ESENLER,HAVAALANI,Esenler,Havaalanı,40354,504,0.2748,20,15,tam,True
+ESENLER,KAZIM KARABEK�R,Esenler,Kazım Karabekir,40346,765,0.5004,51,26,tam,True
+ESENLER,KEMER,Esenler,Kemer,40352,796,0.5272,42,31,tam,True
+ESENLER,MENDERES,Esenler,Menderes,40347,948,0.6586,70,35,tam,True
+ESENLER,M�MAR S�NAN,Esenler,Mimar Sinan,40341,563,0.3258,36,23,tam,True
+ESENLER,NAMIK KEMAL,Esenler,Namık Kemal,40344,634,0.3872,33,27,tam,True
+ESENLER,N�NE HATUN,Esenler,Nenehatun,40343,1343,1.0,102,49,bulanik(0.89),True
+ESENLER,ORU�RE�S,Esenler,Oruçreis,40355,391,0.1772,11,8,tam,True
+ESENLER,TUNA,Esenler,Tuna,40351,950,0.6603,47,32,tam,True
+ESENLER,TURGUT RE�S,Esenler,Turgut Reis,40353,327,0.1219,11,7,tam,True
+ESENLER,YAVUZ SEL�M,Esenler,Yavuz Selim,40349,186,0.0,10,8,tam,True
+ESENYURT,AK�ABURGAZ,Esenyurt,Akçaburgaz,40880,440,0.3397,8,9,tam,True
+ESENYURT,AKEVLER,Esenyurt,Gökevler,181498,83,0.0,6,2,bulanik(0.80),True
+ESENYURT,AK�EMSEDD�N,Esenyurt,Akşemseddin,181504,337,0.2417,12,11,global-tekil,True
+ESENYURT,ARDI�LI,Esenyurt,Ardıçlı,40861,332,0.2369,9,9,global-tekil,True
+ESENYURT,A�IK VEYSEL,Esenyurt,A�Ik Veysel,181518,162,0.0752,13,5,yok,False
+ESENYURT,ATAT�RK,Esenyurt,Atatürk,40881,435,0.3349,12,12,tam,True
+ESENYURT,BA�LAR�E�ME,Esenyurt,Bağlarçeşme,40855,747,0.6318,38,20,global-tekil,True
+ESENYURT,BALIKYOLU,Esenyurt,Balıkyolu,181510,737,0.6223,29,19,global-tekil,True
+ESENYURT,BARBAROS HAYRETT�N PA�A,Esenyurt,Barbaros Hayrett�N Pa�A,181488,239,0.1484,26,5,yok,False
+ESENYURT,BATTALGAZ�,Esenyurt,Battalgaz�,181526,388,0.2902,15,10,yok,False
+ESENYURT,CUMHUR�YET,Esenyurt,Cumhur�Yet,40865,102,0.0181,14,2,yok,False
+ESENYURT,�INAR,Esenyurt,�Inar,181514,545,0.4396,26,14,yok,False
+ESENYURT,ESENKENT,Esenyurt,Esenkent,40862,210,0.1208,8,5,yok,False
+ESENYURT,FAT�H,Esenyurt,Fat�H,40851,647,0.5366,37,20,yok,False
+ESENYURT,G�KEVLER,Esenyurt,Gökevler,181490,108,0.0238,12,2,tam,True
+ESENYURT,G�ZELYURT,Esenyurt,Güzelyurt,40895,317,0.2226,19,9,global-tekil,True
+ESENYURT,H�RR�YET,Esenyurt,H�Rr�Yet,181482,633,0.5233,28,17,yok,False
+ESENYURT,�NC�RTEPE,Esenyurt,İncirtepe,40852,762,0.6461,38,23,global-tekil,True
+ESENYURT,�N�N�,Esenyurt,�N�N�,40853,596,0.4881,31,16,yok,False
+ESENYURT,�ST�KLAL,Esenyurt,�St�Klal,40879,472,0.3701,17,12,yok,False
+ESENYURT,KOZA,Esenyurt,Koza,181522,132,0.0466,4,4,global-tekil,True
+ESENYURT,MEHMET AK�F ERSOY,Esenyurt,Mehmet Ak�F Ersoy,181494,326,0.2312,23,7,yok,False
+ESENYURT,MEHTER�E�ME,Esenyurt,Mehterçeşme,40854,658,0.5471,42,16,global-tekil,True
+ESENYURT,MEVLANA,Esenyurt,Mevlana,181492,182,0.0942,22,4,yok,False
+ESENYURT,NAMIK KEMAL,Esenyurt,Namik Kemal,40856,852,0.7317,40,33,yok,False
+ESENYURT,NEC�P FAZIL KISAK�REK,Esenyurt,Necip Fazıl Kısakürek,181484,521,0.4167,22,14,global-tekil,True
+ESENYURT,ORHAN GAZ�,Esenyurt,Orhangazi,40863,223,0.1332,6,6,tam,True
+ESENYURT,OSMANGAZ�,Esenyurt,Osmangazi,181480,1134,1.0,25,29,tam,True
+ESENYURT,�RNEK,Esenyurt,�Rnek,40857,579,0.4719,22,16,yok,False
+ESENYURT,PINAR,Esenyurt,Pinar,40864,891,0.7688,47,24,yok,False
+ESENYURT,P�R� RE�S,Esenyurt,Piri Reis,181486,115,0.0304,13,2,global-tekil,True
+ESENYURT,SAADETDERE,Esenyurt,Saadetdere,40858,888,0.7659,45,33,global-tekil,True
+ESENYURT,SELAHADD�N EYYUB�,Esenyurt,Selahaddin Eyyubi,181516,494,0.3911,17,12,global-tekil,True
+ESENYURT,SULTAN�YE,Esenyurt,Sultaniye,181508,392,0.294,22,11,global-tekil,True
+ESENYURT,S�LEYMAN�YE,Esenyurt,S�Leyman�Ye,181512,648,0.5376,32,17,yok,False
+ESENYURT,�EH�TLER,Esenyurt,Şehitler,181524,451,0.3501,17,11,global-tekil,True
+ESENYURT,TALATPA�A,Esenyurt,Talatpa�A,40859,625,0.5157,34,16,yok,False
+ESENYURT,TURGUT �ZAL,Esenyurt,Turgut Özal,181502,580,0.4729,34,19,global-tekil,True
+ESENYURT,��EVLER,Esenyurt,Gökevler,181496,518,0.4139,30,13,bulanik(0.80),True
+ESENYURT,YEN�KENT,Esenyurt,Yenikent,40860,554,0.4481,27,16,global-tekil,True
+ESENYURT,YE��LKENT,Esenyurt,Ye��Lkent,40866,540,0.4348,36,13,yok,False
+ESENYURT,YUNUS EMRE,Esenyurt,Yunus Emre,181506,629,0.5195,28,18,yok,False
+ESENYURT,ZAFER,Esenyurt,Zafer,181500,258,0.1665,17,7,yok,False
+EY�P,A�A�LI,Eyüpsultan,Ağaçlı,191741,36,0.0359,0,1,global-tekil,True
+EY�P,AKPINAR,Ey�P,Akpinar,191743,76,0.0957,0,4,yok,False
+EY�P,AK�EMSETT�N,Ey�P,Ak�Emsett�N,40358,192,0.2691,3,4,yok,False
+EY�P,AL�BEYK�Y,Eyüpsultan,Alibeyköy,40359,471,0.6861,9,19,global-tekil,True
+EY�P,�IR�IR,Eyüpsultan,Çırçır,40360,264,0.3767,2,7,global-tekil,True
+EY�P,��FTALAN,Eyüpsultan,Çiftalan,191745,20,0.012,0,1,global-tekil,True
+EY�P,DEFTERDAR,Eyüpsultan,Defterdar,40361,575,0.8416,15,29,global-tekil,True
+EY�P,D��MEC�LER,Eyüpsultan,Düğmeciler,40362,420,0.6099,14,14,global-tekil,True
+EY�P,EMN�YETTEPE,Eyüpsultan,Emniyettepe,40363,248,0.3528,5,10,global-tekil,True
+EY�P,ESENTEPE,Ey�P,Esentepe,40364,292,0.4185,5,10,yok,False
+EY�P,G�KT�RK MERKEZ,Eyüpsultan,Göktürk Merkez,40379,603,0.8834,6,15,global-tekil,True
+EY�P,G�ZELTEPE,Ey�P,G�Zeltepe,40366,449,0.6532,9,16,yok,False
+EY�P,I�IKLAR,Eyüpsultan,Işıklar,191747,41,0.0433,0,1,global-tekil,True
+EY�P,�HSAN�YE,Ey�P,�Hsan�Ye,191749,12,0.0,0,0,yok,False
+EY�P,�SLAMBEY,Ey�P,�Slambey,40367,566,0.8281,16,22,yok,False
+EY�P,KARADOLAP,Eyüpsultan,Karadolap,40368,393,0.5695,5,12,global-tekil,True
+EY�P,MERKEZ,Ey�P,Merkez,40365,525,0.7668,15,26,yok,False
+EY�P,M�MAR S�NAN,Ey�P,M�Mar S�Nan,40369,189,0.2646,1,5,yok,False
+EY�P,M�THATPA�A,Eyüpsultan,Mithatpaşa,40370,354,0.5112,2,11,global-tekil,True
+EY�P,N��ANCI,Eyüpsultan,Nişancı,40371,681,1.0,18,24,global-tekil,True
+EY�P,ODAYER�,Eyüpsultan,Odayeri,191751,17,0.0075,0,0,global-tekil,True
+EY�P,P�R�N���,Eyüpsultan,Pirinççi,191753,116,0.1555,0,3,global-tekil,True
+EY�P,RAM� CUMA,Eyüpsultan,Rami Cuma,40372,292,0.4185,11,10,global-tekil,True
+EY�P,RAM� YEN�,Ey�P,Ram� Yen�,40373,380,0.5501,11,15,yok,False
+EY�P,SAKARYA,Eyüpsultan,Sakarya,40374,206,0.29,3,6,global-tekil,True
+EY�P,S�LAHTARA�A,Eyüpsultan,Silahtarağa,40375,176,0.2451,3,5,global-tekil,True
+EY�P,TOP�ULAR,Eyüpsultan,Topçular,40376,595,0.8714,9,26,global-tekil,True
+EY�P,YE��LPINAR,Eyüpsultan,Yeşilpınar,40378,168,0.2332,6,4,global-tekil,True
+FAT�H,AKSARAY,Fatih,Aksaray,99127,1264,0.5804,40,81,tam,True
+FAT�H,AK�EMSETT�N,Fatih,Akşemsettin,99137,1211,0.5545,67,64,tam,True
+FAT�H,ALEMDAR,Fatih,Alemdar,40307,181,0.0513,0,10,tam,True
+FAT�H,AL� KU��U,Fatih,Ali Kuşçu,99141,859,0.3825,42,49,tam,True
+FAT�H,AT�KAL�,Fatih,Atikali,99140,877,0.3913,52,45,tam,True
+FAT�H,AYVANSARAY,Fatih,Ayvansaray,99146,1934,0.9077,56,111,tam,True
+FAT�H,BALABANA�A,Fatih,Balabanağa,40308,101,0.0122,0,7,tam,True
+FAT�H,BALAT,Fatih,Balat,99145,1391,0.6424,51,78,tam,True
+FAT�H,BEYAZIT,Fatih,Beyazıt,40309,266,0.0928,0,19,tam,True
+FAT�H,B�NB�RD�REK,Fatih,Binbirdirek,40310,198,0.0596,3,12,tam,True
+FAT�H,CANKURTARAN,Fatih,Cankurtaran,40311,436,0.1759,4,25,tam,True
+FAT�H,CERRAHPA�A,Fatih,Cerrahpaşa,99128,842,0.3742,41,50,tam,True
+FAT�H,C�BAL�,Fatih,Cibali,99143,774,0.341,23,42,tam,True
+FAT�H,DEM�RTA�,Fatih,Demirtaş,40312,246,0.083,1,18,tam,True
+FAT�H,DERV�� AL�,Fatih,Derviş Ali,40422,1160,0.5296,49,60,tam,True
+FAT�H,EM�N S�NAN,Fatih,Emin Sinan,40313,219,0.0699,3,13,tam,True
+FAT�H,HACI KADIN,Fatih,Hacı Kadın,40314,160,0.041,2,9,tam,True
+FAT�H,HASEK� SULTAN,Fatih,Haseki Sultan,99129,837,0.3718,45,47,tam,True
+FAT�H,HIRKA-� �ER�F,Fatih,Hırka-i Şerif,99138,1464,0.6781,83,78,tam,True
+FAT�H,HOBYAR,Fatih,Hobyar,40315,171,0.0464,0,11,tam,True
+FAT�H,HOCA GIYASETT�N,Fatih,Hoca Gıyasettin,40316,210,0.0655,3,12,tam,True
+FAT�H,HOCAPA�A,Fatih,Hocapaşa,40317,199,0.0601,0,13,tam,True
+FAT�H,�SKENDERPA�A,Fatih,İskenderpaşa,40397,765,0.3366,33,41,tam,True
+FAT�H,KALENDERHANE,Fatih,Kalenderhane,40319,76,0.0,1,4,tam,True
+FAT�H,KARAG�MR�K,Fatih,Karagümrük,99139,787,0.3473,41,42,tam,True
+FAT�H,KAT�P KASIM,Fatih,Katip Kasım,40320,423,0.1695,7,29,tam,True
+FAT�H,KEMALPA�A,Fatih,Kemalpaşa,40318,152,0.0371,1,9,tam,True
+FAT�H,KOCA MUSTAFAPA�A,Fatih,Koca Mustafapaşa,40390,2123,1.0,120,128,tam,True
+FAT�H,K���K AYASOFYA,Fatih,Küçük Ayasofya,40321,466,0.1905,7,27,tam,True
+FAT�H,MERCAN,Fatih,Mercan,40322,211,0.066,0,12,tam,True
+FAT�H,MES�HPA�A,Fatih,Mesihpaşa,40323,115,0.0191,1,7,tam,True
+FAT�H,MEVLANAKAPI,Fatih,Mevlanakapı,99134,1442,0.6673,84,80,tam,True
+FAT�H,M�MAR HAYRETT�N,Fatih,Mimar Hayrettin,40324,445,0.1803,5,29,tam,True
+FAT�H,M�MAR KEMALETT�N,Fatih,Mimar Kemalettin,40325,307,0.1128,2,21,tam,True
+FAT�H,MOLLA FENAR�,Fatih,Molla Fenari,40326,300,0.1094,0,20,tam,True
+FAT�H,MOLLA G�RAN�,Fatih,Molla Gürani,99136,945,0.4245,48,52,tam,True
+FAT�H,MOLLA H�SREV,Fatih,Molla Hüsrev,40327,116,0.0195,2,6,tam,True
+FAT�H,MUHS�NE HATUN,Fatih,Muhsine Hatun,40328,304,0.1114,6,19,tam,True
+FAT�H,N��ANCA,Fatih,Nişanca,40329,484,0.1993,12,29,tam,True
+FAT�H,R�STEMPA�A,Fatih,Rüstempaşa,40330,98,0.0107,0,6,tam,True
+FAT�H,SARA� �SHAK,Fatih,Saraç İshak,40331,206,0.0635,3,13,tam,True
+FAT�H,SARIDEM�R,Fatih,Sarıdemir,40332,167,0.0445,0,15,tam,True
+FAT�H,SEYY�D �MER,Fatih,Seyyid Ömer,40387,1461,0.6766,91,77,tam,True
+FAT�H,S�L�VR�KAPI,Fatih,Silivrikapı,99132,1028,0.4651,66,53,tam,True
+FAT�H,SULTAN AHMET,Fatih,Sultan Ahmet,40333,288,0.1036,4,17,tam,True
+FAT�H,SURUR�,Fatih,Sururi,40334,158,0.0401,0,10,tam,True
+FAT�H,S�LEYMAN�YE,Fatih,Süleymaniye,40335,169,0.0454,1,9,tam,True
+FAT�H,S�MB�L EFEND�,Fatih,Sümbül Efendi,99131,1029,0.4656,63,56,tam,True
+FAT�H,�EHREM�N�,Fatih,Şehremini,99133,1306,0.6009,76,68,tam,True
+FAT�H,�EHSUVAR BEY,Fatih,Şehsuvar Bey,40336,369,0.1431,6,23,tam,True
+FAT�H,TAHTAKALE,Fatih,Tahtakale,40337,165,0.0435,0,10,tam,True
+FAT�H,TAYA HATUN,Fatih,Taya Hatun,40338,186,0.0537,0,12,tam,True
+FAT�H,TOPKAPI,Fatih,Topkapı,99135,998,0.4504,46,61,tam,True
+FAT�H,YAVUZ S�NAN,Fatih,Yavuz Sinan,40339,145,0.0337,2,9,tam,True
+FAT�H,YAVUZ SULTAN SEL�M,Fatih,Yavuz Sultan Selim,99144,1031,0.4665,39,54,tam,True
+FAT�H,YED�KULE,Fatih,Yedikule,99130,2103,0.9902,118,137,tam,True
+FAT�H,ZEYREK,Fatih,Zeyrek,99142,821,0.3639,34,44,tam,True
+GAZ�OSMANPA�A,BA�LARBA�I,Gaziosmanpaşa,Bağlarbaşı,40454,296,0.5192,10,8,tam,True
+GAZ�OSMANPA�A,BARBAROS HAYRETT�N PA�A,Gaziosmanpaşa,Barbaros Hayrettin Paşa,40459,356,0.6404,12,9,tam,True
+GAZ�OSMANPA�A,FEVZ� �AKMAK,Gaziosmanpaşa,Fevzi Çakmak,40457,171,0.2667,6,5,tam,True
+GAZ�OSMANPA�A,H�RR�YET,Gaziosmanpaşa,Hürriyet,40458,324,0.5758,13,10,tam,True
+GAZ�OSMANPA�A,KARADEN�Z,Gaziosmanpaşa,Karadeniz,40464,378,0.6848,15,9,tam,True
+GAZ�OSMANPA�A,KARAYOLLARI,Gaziosmanpaşa,Karayolları,40463,252,0.4303,5,5,tam,True
+GAZ�OSMANPA�A,KARLITEPE,Gaziosmanpaşa,Karlıtepe,40451,174,0.2727,4,4,tam,True
+GAZ�OSMANPA�A,KAZIM KARABEK�R,Gaziosmanpaşa,Kazımkarabekir,40461,185,0.2949,7,4,tam,True
+GAZ�OSMANPA�A,MERKEZ,Gaziosmanpaşa,Merkez,40455,534,1.0,15,18,tam,True
+GAZ�OSMANPA�A,MEVLANA,Gaziosmanpaşa,Mevlana,40462,39,0.0,1,1,tam,True
+GAZ�OSMANPA�A,PAZAR���,Gaziosmanpaşa,Pazariçi,40450,276,0.4788,6,8,tam,True
+GAZ�OSMANPA�A,SARIG�L,Gaziosmanpaşa,Sarıgöl,40453,492,0.9152,12,15,tam,True
+GAZ�OSMANPA�A,�EMS�PA�A,Gaziosmanpaşa,Şemsipaşa,40456,166,0.2566,6,4,tam,True
+GAZ�OSMANPA�A,YEN� MAHALLE,Gaziosmanpaşa,Yeni Mahalle,40460,396,0.7212,14,11,tam,True
+GAZ�OSMANPA�A,YEN�DO�AN,Gaziosmanpaşa,Yenidoğan,40452,267,0.4606,5,7,tam,True
+GAZ�OSMANPA�A,YILDIZTABYA,Gaziosmanpaşa,Yıldıztabya,40449,395,0.7192,9,11,tam,True
+G�NG�REN,ABDURRAHMAN NAF�Z G�RMAN,Güngören,Abdurrahman Nafiz Gürman,40504,665,0.0827,67,22,tam,True
+G�NG�REN,AKINCILAR,G�Ng�Ren,Akıncılar,40497,609,0.0,54,21,global-tekil,True
+G�NG�REN,GEN�OSMAN,Güngören,Gençosman,40498,869,0.384,66,27,tam,True
+G�NG�REN,G�NE�TEPE,Güngören,Güneştepe,40499,1243,0.9365,102,40,tam,True
+G�NG�REN,G�VEN,Güngören,Güven,40500,672,0.0931,63,24,tam,True
+G�NG�REN,HAZNEDAR,Güngören,Haznedar,40501,800,0.2821,72,30,tam,True
+G�NG�REN,MARE�AL �AKMAK,Güngören,Mareşal Çakmak,40502,929,0.4727,81,32,tam,True
+G�NG�REN,MEHMET NES�H �ZMEN,Güngören,Mehmet Nesih Özmen,40506,747,0.2038,41,34,tam,True
+G�NG�REN,MERKEZ,G�Ng�Ren,Merkez,40496,1286,1.0,112,44,yok,False
+G�NG�REN,SANAY�,Güngören,Sanayi,40503,897,0.4254,44,38,tam,True
+G�NG�REN,TOZKOPARAN,G�Ng�Ren,Tozkoparan,40505,661,0.0768,52,30,global-tekil,True
+KADIK�Y,19 MAYIS,Kadik�Y,19 Mayis,40528,103,0.0072,5,3,yok,False
+KADIK�Y,ACIBADEM,Kadıköy,Acıbadem,40509,269,0.4072,12,9,tam,True
+KADIK�Y,BOSTANCI,Kadik�Y,Bostancı,40523,243,0.3446,11,8,global-tekil,True
+KADIK�Y,CADDEBOSTAN,Kadik�Y,Caddebostan,40521,173,0.1759,6,6,global-tekil,True
+KADIK�Y,CAFERA�A,Kadik�Y,Caferağa,40512,443,0.8265,13,17,global-tekil,True
+KADIK�Y,DUMLUPINAR,Kadıköy,Dumlupınar,40518,354,0.612,11,12,tam,True
+KADIK�Y,E��T�M,Kadik�Y,Eğitim,40516,515,1.0,15,18,global-tekil,True
+KADIK�Y,ERENK�Y,Kadıköy,Merdivenköy,40524,149,0.1181,8,5,bulanik(0.78),True
+KADIK�Y,FENERBAH�E,Kadik�Y,Fenerbahçe,40514,166,0.159,4,5,global-tekil,True
+KADIK�Y,FENERYOLU,Kadıköy,Feneryolu,40515,125,0.0602,6,4,tam,True
+KADIK�Y,F�K�RTEPE,Kadıköy,Fikirtepe,40517,454,0.853,10,17,tam,True
+KADIK�Y,G�ZTEPE,Kadıköy,Göztepe,40520,167,0.1614,7,6,tam,True
+KADIK�Y,HASANPA�A,Kadıköy,Hasanpaşa,40510,454,0.853,16,18,tam,True
+KADIK�Y,KO�UYOLU,Kadıköy,Koşuyolu,40508,219,0.2867,2,6,tam,True
+KADIK�Y,KOZYATA�I,Kadıköy,Kozyatağı,40529,100,0.0,5,3,tam,True
+KADIK�Y,MERD�VENK�Y,Kadıköy,Merdivenköy,40519,470,0.8916,17,17,tam,True
+KADIK�Y,OSMANA�A,Kadik�Y,Osmanağa,40511,380,0.6747,10,16,global-tekil,True
+KADIK�Y,RAS�MPA�A,Kadıköy,Rasimpaşa,40507,444,0.8289,12,18,tam,True
+KADIK�Y,SAHRAYICED�T,Kadik�Y,Sahrayıcedit,40525,119,0.0458,6,4,global-tekil,True
+KADIK�Y,SUAD�YE,Kadıköy,Suadiye,40522,149,0.1181,5,5,tam,True
+KADIK�Y,Z�HT�PA�A,Kadıköy,Zühtüpaşa,40513,227,0.306,9,11,tam,True
+KA�ITHANE,�A�LAYAN,Ka�Ithane,Çağlayan,40535,243,0.6029,5,6,global-tekil,True
+KA�ITHANE,�EL�KTEPE,Ka�Ithane,Çeliktepe,40536,164,0.3771,4,4,global-tekil,True
+KA�ITHANE,EMN�YET EVLER�,Kağıthane,Emniyetevleri,40537,32,0.0,1,1,tam,True
+KA�ITHANE,G�LTEPE,Ka�Ithane,G�Ltepe,40538,87,0.1571,2,2,yok,False
+KA�ITHANE,G�RSEL,Kağıthane,Gürsel,40539,265,0.6657,6,8,tam,True
+KA�ITHANE,HAM�D�YE,Kağıthane,Hamidiye,40541,126,0.2686,3,3,tam,True
+KA�ITHANE,HARMANTEPE,Kağıthane,Harmantepe,40540,138,0.3029,2,3,tam,True
+KA�ITHANE,H�RR�YET,Ka�Ithane,H�Rr�Yet,40542,165,0.38,4,4,yok,False
+KA�ITHANE,MEHMET AK�F ERSOY,Kağıthane,Mehmet Akif Ersoy,40544,267,0.6714,8,10,tam,True
+KA�ITHANE,MERKEZ,Kağıthane,Merkez,40543,344,0.8914,9,11,tam,True
+KA�ITHANE,NURTEPE,Kağıthane,Nurtepe,40545,274,0.6914,8,9,tam,True
+KA�ITHANE,ORTABAYIR,Kağıthane,Ortabayır,40546,118,0.2457,3,3,tam,True
+KA�ITHANE,SEYRANTEPE,Ka�Ithane,Seyrantepe,40548,118,0.2457,1,3,global-tekil,True
+KA�ITHANE,SULTAN SEL�M,Kağıthane,Sultan Selim,40547,128,0.2743,3,3,tam,True
+KA�ITHANE,��R�NTEPE,Ka�Ithane,Şirintepe,40549,102,0.2,3,2,global-tekil,True
+KA�ITHANE,TALATPA�A,Kağıthane,Talatpaşa,40550,382,1.0,12,12,tam,True
+KA�ITHANE,TELS�ZLER,Kağıthane,Telsizler,40551,74,0.12,2,2,tam,True
+KA�ITHANE,YAHYA KEMAL,Kağıthane,Yahya Kemal,40552,247,0.6143,7,6,tam,True
+KA�ITHANE,YE��LCE,Kağıthane,Yeşilce,40553,74,0.12,1,2,tam,True
+KARTAL,ATALAR,Kartal,Atalar,40554,280,0.2401,12,8,global-tekil,True
+KARTAL,CEV�ZL�,Kartal,Cev�Zl�,40555,294,0.2623,9,8,yok,False
+KARTAL,CUMHUR�YET,Kartal,Cumhuriyet,40556,234,0.1669,2,5,tam,True
+KARTAL,�AVU�O�LU,Kartal,Çavuşoğlu,40558,352,0.3545,7,12,global-tekil,True
+KARTAL,ESENTEPE,Kartal,Esentepe,40559,366,0.3768,5,9,tam,True
+KARTAL,G�M��PINAR,Kartal,Gümüşpınar,40560,258,0.2051,7,6,tam,True
+KARTAL,H�RR�YET,Kartal,Hürriyet,40561,758,1.0,13,19,tam,True
+KARTAL,KARLIKTEPE,Kartal,Karlıktepe,40562,381,0.4006,11,12,global-tekil,True
+KARTAL,KORDONBOYU,Kartal,Kordonboyu,40563,267,0.2194,10,10,global-tekil,True
+KARTAL,ORHANTEPE,Kartal,Orhantepe,40564,673,0.8649,18,22,global-tekil,True
+KARTAL,ORTA,Kartal,Orta,40565,129,0.0,3,3,global-tekil,True
+KARTAL,PETROL ��,Kartal,Petrol-İş,40566,243,0.1812,11,7,global-tekil,True
+KARTAL,SO�ANLIK YEN�,Kartal,Soğanlık Yeni Mahalle,40567,250,0.1924,6,6,bulanik(0.77),True
+KARTAL,TOPSELV�,Kartal,Topselv�,40568,334,0.3259,8,10,yok,False
+KARTAL,U�UR MUMCU,Kartal,Uğur Mumcu,40569,165,0.0572,16,4,tam,True
+KARTAL,YAKACIK �ARSI,Kartal,Yakacık Çarşı,40557,408,0.4436,5,13,bulanik(0.92),True
+KARTAL,YAKACIK YEN�,Kartal,Yakacık Yeni Mahalle,40570,319,0.3021,7,9,bulanik(0.76),True
+KARTAL,YALI,Kartal,Yalı,40571,348,0.3482,11,13,tam,True
+KARTAL,YUKARI,Kartal,Yukari,40572,172,0.0684,6,6,yok,False
+KARTAL,YUNUS,Kartal,Yunus,40573,506,0.5994,9,17,global-tekil,True
+K���K�EKMECE,ATAKENT,K���K�Ekmece,Atakent,40582,345,0.0718,24,8,yok,False
+K���K�EKMECE,ATAT�RK,Küçükçekmece,Atatürk,40591,1097,0.3623,41,32,tam,True
+K���K�EKMECE,BE�YOL,Küçükçekmece,Beşyol,40603,159,0.0,5,7,tam,True
+K���K�EKMECE,CENNET,Küçükçekmece,Cennet,40607,1709,0.5987,126,88,tam,True
+K���K�EKMECE,CUMHUR�YET,Küçükçekmece,Cumhuriyet,40601,2429,0.8768,148,109,tam,True
+K���K�EKMECE,FAT�H,Küçükçekmece,Fatih,40606,876,0.2769,54,54,tam,True
+K���K�EKMECE,FEVZ� �AKMAK,Küçükçekmece,Fevzi Çakmak,40596,1723,0.6041,89,84,tam,True
+K���K�EKMECE,G�LTEPE,K���K�Ekmece,G�Ltepe,40589,1287,0.4357,68,52,yok,False
+K���K�EKMECE,HALKALI MERKEZ,Küçükçekmece,Halkalı Merkez,40590,1886,0.6671,92,57,tam,True
+K���K�EKMECE,�N�N�,Küçükçekmece,İnönü,40592,2748,1.0,143,95,tam,True
+K���K�EKMECE,�STASYON,Küçükçekmece,İstasyon,40605,1214,0.4075,46,46,tam,True
+K���K�EKMECE,KANARYA,K���K�Ekmece,Kanarya,40604,2691,0.978,144,116,global-tekil,True
+K���K�EKMECE,KARTALTEPE,Küçükçekmece,Kartaltepe,40588,1157,0.3855,52,62,tam,True
+K���K�EKMECE,KEMALPA�A,Küçükçekmece,Kemalpaşa,40594,770,0.236,44,34,tam,True
+K���K�EKMECE,MEHMET AK�F,Küçükçekmece,Mehmet Akif,40586,909,0.2897,33,21,tam,True
+K���K�EKMECE,S���TL� �E�ME,Küçükçekmece,Söğütlü Çeşme,40587,1961,0.696,89,82,tam,True
+K���K�EKMECE,SULTAN MURAT,Küçükçekmece,Sultan Murat,40595,920,0.2939,47,42,tam,True
+K���K�EKMECE,TEVF�KBEY,Küçükçekmece,Tevfikbey,40593,1909,0.6759,103,87,tam,True
+K���K�EKMECE,YARIMBURGAZ,Küçükçekmece,Yarımburgaz,40599,398,0.0923,3,11,tam,True
+K���K�EKMECE,YEN� MAHALLE,Küçükçekmece,Yeni Mahalle,40600,1304,0.4423,71,67,tam,True
+K���K�EKMECE,YE��LOVA,Küçükçekmece,Yeşilova,40602,1869,0.6605,93,86,tam,True
+MALTEPE,ALTAY�E�ME,Maltepe,Altayçeşme,40612,204,0.1357,9,6,global-tekil,True
+MALTEPE,ALTINTEPE,Maltepe,Altıntepe,40613,322,0.2868,18,10,global-tekil,True
+MALTEPE,AYDINEVLER,Maltepe,Aydınevler,40617,160,0.0794,2,4,tam,True
+MALTEPE,BA�LARBA�I,Maltepe,Ba�Larba�I,40615,765,0.854,35,26,yok,False
+MALTEPE,BA�IB�Y�K,Maltepe,Başıbüyük,40625,616,0.6633,10,19,global-tekil,True
+MALTEPE,B�Y�KBAKKALK�Y,Maltepe,Büyükbakkalköy,40624,143,0.0576,0,3,tam,True
+MALTEPE,CEV�ZL�,Maltepe,Cev�Zl�,40614,808,0.9091,30,27,yok,False
+MALTEPE,�INAR,Maltepe,�Inar,40608,143,0.0576,6,4,yok,False
+MALTEPE,ESENKENT,Maltepe,Esenkent,40620,678,0.7426,18,22,yok,False
+MALTEPE,FEYZULLAH,Maltepe,Feyzullah,40610,386,0.3688,20,14,global-tekil,True
+MALTEPE,FINDIKLI,Maltepe,Fındıklı,40619,208,0.1408,4,4,global-tekil,True
+MALTEPE,G�RNE,Maltepe,Girne,40618,98,0.0,2,2,global-tekil,True
+MALTEPE,G�LENSU,Maltepe,Gülensu,40622,879,1.0,14,28,global-tekil,True
+MALTEPE,G�LSUYU,Maltepe,Gülsuyu,40621,657,0.7157,12,20,global-tekil,True
+MALTEPE,�DEALTEPE,Maltepe,İdealtepe,40609,171,0.0935,7,4,global-tekil,True
+MALTEPE,K���KYALI MERKEZ,Maltepe,Küçükyalı Merkez,40611,214,0.1485,9,6,global-tekil,True
+MALTEPE,YALI,Maltepe,Yali,40616,583,0.621,20,25,yok,False
+MALTEPE,Z�MR�TEVLER,Maltepe,Zümrütevler,40623,541,0.5672,18,13,global-tekil,True
+PEND�K,AHMET YESEV�,Pendik,Ahmet Yesevi,40632,405,0.3912,6,7,tam,True
+PEND�K,BAH�EL�EVLER,Pendik,Bahçelievler,40628,257,0.2435,6,7,tam,True
+PEND�K,BALLICA,Pend�K,Ballıca,191755,41,0.0279,0,1,global-tekil,True
+PEND�K,BATI,Pendik,Batı,40633,263,0.2495,8,8,tam,True
+PEND�K,�AM�E�ME,Pend�K,Çamçeşme,40649,298,0.2844,8,7,global-tekil,True
+PEND�K,�AMLIK,Pendik,Çamlık,40656,188,0.1747,1,3,tam,True
+PEND�K,�INARDERE,Pendik,Çınardere,40644,386,0.3723,8,11,tam,True
+PEND�K,DO�U,Pendik,Doğu,40627,294,0.2804,10,9,tam,True
+PEND�K,DUMLUPINAR,Pendik,Dumlupınar,40626,583,0.5689,11,17,tam,True
+PEND�K,EM�RL�,Pend�K,Emirli,191757,18,0.005,0,0,global-tekil,True
+PEND�K,ERTU�RUL GAZ�,Pendik,Ertuğrul Gazi,40635,877,0.8623,7,29,tam,True
+PEND�K,ESENLER,Pendik,Esenler,40638,178,0.1647,2,3,tam,True
+PEND�K,ESENYALI,Pend�K,Esenyalı,40643,162,0.1487,7,5,global-tekil,True
+PEND�K,FAT�H,Pendik,Fatih,40647,292,0.2784,6,6,tam,True
+PEND�K,FEVZ� �AKMAK,Pendik,Fevzi Çakmak,40629,320,0.3064,7,7,tam,True
+PEND�K,G��BEYL�,Pend�K,Göçbeyli,191759,67,0.0539,0,1,global-tekil,True
+PEND�K,G�LL� BA�LAR,Pendik,Güllü Bağlar,40640,215,0.2016,1,4,tam,True
+PEND�K,G�ZELYALI,Pendik,Güzelyalı,40634,296,0.2824,10,8,tam,True
+PEND�K,HARMANDERE,Pend�K,Harmandere,40636,148,0.1347,4,5,global-tekil,True
+PEND�K,KAVAKPINAR,Pendik,Kavakpınar,40646,1015,1.0,19,21,tam,True
+PEND�K,KAYNARCA,Pendik,Kaynarca,40631,464,0.4501,14,12,tam,True
+PEND�K,KURNA,Pend�K,Kurna,191761,82,0.0689,0,2,yok,False
+PEND�K,KURTDO�MU�,Pend�K,Kurtdoğmuş,191763,13,0.0,0,0,global-tekil,True
+PEND�K,KURTK�Y,Pend�K,Kurtköy,40654,166,0.1527,0,3,global-tekil,True
+PEND�K,ORHANGAZ�,Pendik,Orhangazi,40650,393,0.3792,9,8,tam,True
+PEND�K,ORTA,Pend�K,Orta,40645,236,0.2226,5,8,global-tekil,True
+PEND�K,RAMAZANO�LU,Pendik,Ramazanoğlu,40639,402,0.3882,1,11,tam,True
+PEND�K,SANAY�,Pendik,Sanayi,40651,256,0.2425,3,6,tam,True
+PEND�K,SAPAN BA�LARI,Pendik,Sapanbağları,40637,296,0.2824,8,10,tam,True
+PEND�K,S�L�NTEPE,Pendik,Sülüntepe,40655,405,0.3912,4,8,tam,True
+PEND�K,�EYHL�,Pend�K,Şeyhli,40630,273,0.2595,4,7,global-tekil,True
+PEND�K,VEL�BABA,Pendik,Velibaba,40642,480,0.4661,5,10,tam,True
+PEND�K,YAYALAR,Pendik,Yayalar,40641,200,0.1866,1,5,tam,True
+PEND�K,YEN�,Pend�K,Yen�,40652,474,0.4601,14,16,yok,False
+PEND�K,YEN��EH�R,Pend�K,Yen��Eh�R,40653,193,0.1796,2,3,yok,False
+PEND�K,YE��LBA�LAR,Pendik,Yeşilbağlar,40648,183,0.1697,4,6,tam,True
+SANCAKTEPE,ABDURRAHMANGAZ�,Sancaktepe,Abdurrahmangaz�,40579,305,0.3279,3,5,yok,False
+SANCAKTEPE,AKPINAR,Sancaktepe,Akpinar,40575,550,0.6612,11,14,yok,False
+SANCAKTEPE,ATAT�RK,Sancaktepe,Atat�Rk,98781,91,0.0367,0,1,yok,False
+SANCAKTEPE,EMEK,Sancaktepe,Emek,40759,241,0.2408,3,4,tam,True
+SANCAKTEPE,EY�P SULTAN,Sancaktepe,Eyüp Sultan,40578,251,0.2544,1,5,tam,True
+SANCAKTEPE,FAT�H,Sancaktepe,Fatih,40576,366,0.4109,4,7,tam,True
+SANCAKTEPE,H�LAL,Sancaktepe,Hilal,40776,79,0.0204,0,1,global-tekil,True
+SANCAKTEPE,�N�N�,Sancaktepe,�N�N�,40760,64,0.0,0,1,yok,False
+SANCAKTEPE,KEMAL T�RKLER,Sancaktepe,Kemal Türkler,40761,88,0.0327,0,1,global-tekil,True
+SANCAKTEPE,MECL�S,Sancaktepe,Meclis,40762,91,0.0367,1,1,tam,True
+SANCAKTEPE,MERVE,Sancaktepe,Merve,40775,140,0.1034,0,2,global-tekil,True
+SANCAKTEPE,MEVLANA,Sancaktepe,Mevlana,40773,148,0.1143,1,2,yok,False
+SANCAKTEPE,OSMANGAZ�,Sancaktepe,Osmangaz�,40580,799,1.0,11,19,yok,False
+SANCAKTEPE,PA�AK�Y,Sancaktepe,Paşaköy,192001,82,0.0245,0,1,global-tekil,True
+SANCAKTEPE,SAFA,Sancaktepe,Safa,40771,140,0.1034,1,2,global-tekil,True
+SANCAKTEPE,SARIGAZ�,Sancaktepe,Sarıgazi,40763,196,0.1796,3,4,global-tekil,True
+SANCAKTEPE,VEYSEL KARAN�,Sancaktepe,Veysel Karani,40574,471,0.5537,8,10,global-tekil,True
+SANCAKTEPE,YEN�DO�AN,Sancaktepe,Yen�Do�An,40774,85,0.0286,0,1,yok,False
+SANCAKTEPE,YUNUS EMRE,Sancaktepe,Yunus Emre,40772,176,0.1524,1,3,yok,False
+SARIYER,AYAZA�A,Sariyer,Ayazağa,40686,251,0.6352,2,5,global-tekil,True
+SARIYER,BAH�EK�Y KEMER,Sariyer,Bahçeköy Kemer,40684,15,0.0157,0,0,global-tekil,True
+SARIYER,BAH�EK�Y MERKEZ,Sariyer,Bahçeköy Merkez,40682,14,0.0131,0,0,global-tekil,True
+SARIYER,BAH�EK�Y YEN�,Sariyer,Bah�Ek�Y Yen�,40683,16,0.0184,0,0,yok,False
+SARIYER,BALTAL�MANI,Sarıyer,Baltalimanı,40657,122,0.2966,0,3,tam,True
+SARIYER,B�Y�KDERE,Sariyer,Büyükdere,40658,227,0.5722,2,7,global-tekil,True
+SARIYER,CUMHUR�YET,Sariyer,Cumhur�Yet,40659,104,0.2493,0,2,yok,False
+SARIYER,�AMLITEPE,Sariyer,Çamlıtepe,40660,43,0.0892,0,1,global-tekil,True
+SARIYER,�AYIRBA�I,Sarıyer,Çayırbaşı,40661,252,0.6378,5,12,tam,True
+SARIYER,DAR���AFAKA,Sariyer,Darüşşafaka,40662,28,0.0499,0,1,global-tekil,True
+SARIYER,DEM�RC�K�Y,Sariyer,Demirciköy,191765,44,0.0919,0,1,global-tekil,True
+SARIYER,EM�RGAN,Sarıyer,Emirgan,40663,52,0.1129,0,1,tam,True
+SARIYER,FAT�H SULTAN MEHMET,Sarıyer,Fatih Sultan Mehmet,40664,222,0.5591,0,3,tam,True
+SARIYER,FERAHEVLER,Sariyer,Ferahevler,40665,77,0.1785,0,1,global-tekil,True
+SARIYER,GAR�P�E,Sariyer,Garipçe,191767,9,0.0,0,0,global-tekil,True
+SARIYER,G�M��DERE,Sariyer,Gümüşdere,191769,56,0.1234,0,1,global-tekil,True
+SARIYER,HUZUR,Sarıyer,Huzur,40700,42,0.0866,0,1,tam,True
+SARIYER,�ST�NYE,Sarıyer,İstinye,40666,315,0.8031,8,11,tam,True
+SARIYER,KAZIM KARABEK�R PA�A,Sarıyer,Kazım Karabekir Paşa,40667,113,0.273,0,2,tam,True
+SARIYER,KISIRKAYA,Sariyer,Kısırkaya,191771,18,0.0236,0,0,global-tekil,True
+SARIYER,K�RE�BURNU,Sarıyer,Kireçburnu,40668,37,0.0735,0,1,tam,True
+SARIYER,KOCATA�,Sarıyer,Kocataş,40669,68,0.1549,0,1,tam,True
+SARIYER,KUMK�Y (K�LYOS),Sariyer,Kumk�Y (K�Lyos),191773,79,0.1837,0,1,yok,False
+SARIYER,MADEN,Sariyer,Maden,40670,174,0.4331,1,4,yok,False
+SARIYER,MASLAK,Sarıyer,Maslak,40704,72,0.1654,1,1,tam,True
+SARIYER,PINAR,Sarıyer,Pınar,40672,99,0.2362,1,2,tam,True
+SARIYER,POL�GON,Sarıyer,Poligon,40673,41,0.084,0,1,tam,True
+SARIYER,PTT EVLER�,Sarıyer,PTT Evleri,40674,106,0.2546,2,4,tam,True
+SARIYER,RE��TPA�A,Sarıyer,Reşitpaşa,40675,200,0.5013,1,4,tam,True
+SARIYER,RUMEL� H�SARI,Sariyer,Rumeli Hisarı,40676,122,0.2966,0,3,global-tekil,True
+SARIYER,RUMEL� KAVA�I,Sariyer,Rumeli Kavağı,40677,95,0.2257,0,3,global-tekil,True
+SARIYER,RUMEL�FENER�,Sariyer,Rumeli Feneri,191775,41,0.084,0,1,global-tekil,True
+SARIYER,SARIYER MERKEZ,Sariyer,Sariyer Merkez,40671,390,1.0,8,15,yok,False
+SARIYER,TARABYA,Sarıyer,Tarabya,40678,63,0.1417,0,0,tam,True
+SARIYER,USKUMRUK�Y,Sariyer,Uskumruköy,191777,163,0.4042,0,1,global-tekil,True
+SARIYER,YEN�,Sarıyer,Yeniköy,40679,123,0.2992,2,5,bulanik(0.73),True
+SARIYER,YEN�K�Y,Sarıyer,Yeniköy,40680,130,0.3176,0,2,tam,True
+SARIYER,ZEKER�YAK�Y,Sariyer,Zekeriyaköy,191779,131,0.3202,0,1,global-tekil,True
+S�L�VR�,AK�REN,Silivri,Akören,191835,150,0.0726,0,4,tam,True
+S�L�VR�,AL�BEY,S�L�Vr�,Alibey,40920,285,0.1486,7,8,global-tekil,True
+S�L�VR�,AL�PA�A,Silivri,Selimpaşa,40927,252,0.1301,0,8,bulanik(0.75),True
+S�L�VR�,BALABAN,Silivri,Balaban,40930,950,0.5231,0,32,tam,True
+S�L�VR�,BEK�RL�,Silivri,Bekirli,191845,57,0.0203,0,3,tam,True
+S�L�VR�,BEYC�LER,Silivri,Beyciler,191847,110,0.0501,0,4,tam,True
+S�L�VR�,B�Y�K �AVU�LU,Silivri,Büyükçavuşlu,40941,215,0.1092,0,9,tam,True
+S�L�VR�,B�Y�K KILI�LI,Silivri,Büyükkılıçlı,16775,142,0.0681,0,4,tam,True
+S�L�VR�,B�Y�K S�NEKL�,Silivri,Büyüksinekli,16771,58,0.0208,0,3,tam,True
+S�L�VR�,CUMHUR�YET,S�L�Vr�,Cumhur�Yet,40922,1034,0.5704,6,34,yok,False
+S�L�VR�,�AYIRDERE,Silivri,Çayırdere,191851,199,0.1002,0,12,tam,True
+S�L�VR�,�ELT�K,Silivri,Çeltik,191837,249,0.1284,0,8,tam,True
+S�L�VR�,DANAMANDIRA,Silivri,Danamandıra,191853,46,0.0141,0,2,tam,True
+S�L�VR�,FAT�H,S�L�Vr�,Fat�H,40918,254,0.1312,6,9,yok,False
+S�L�VR�,FENER,Silivri,Fener,16765,355,0.1881,0,13,tam,True
+S�L�VR�,FEVZ�PA�A,Silivri,Fevzipaşa,40933,248,0.1278,1,7,tam,True
+S�L�VR�,GAZ�TEPE,S�L�Vr�,Gazitepe,40925,217,0.1104,0,7,global-tekil,True
+S�L�VR�,G�M��YAKA,S�L�Vr�,G�M��Yaka,40935,1524,0.8463,1,45,yok,False
+S�L�VR�,H�RR�YET,S�L�Vr�,H�Rr�Yet,40937,162,0.0794,0,1,yok,False
+S�L�VR�,�SMETPA�A,Silivri,İsmetpaşa,40934,242,0.1244,1,7,tam,True
+S�L�VR�,KADIK�Y,Silivri,Kadıköy,40939,295,0.1543,1,12,tam,True
+S�L�VR�,KAVAKLI,S�L�Vr�,Kavakli,40936,181,0.0901,0,2,yok,False
+S�L�VR�,KURFALLI,Silivri,Kurfallı,191855,84,0.0355,0,3,tam,True
+S�L�VR�,K���K KILI�LI,Silivri,Büyükkılıçlı,40924,57,0.0203,0,2,bulanik(0.83),True
+S�L�VR�,K���K S�NEKL�,Silivri,Küçüksinekli,16779,21,0.0,0,1,tam,True
+S�L�VR�,M�MAR S�NAN,S�L�Vr�,M�Mar S�Nan,40923,1169,0.6464,9,37,yok,False
+S�L�VR�,ORTAK�Y,Silivri,Ortaköy,40938,617,0.3356,1,20,tam,True
+S�L�VR�,P�R� MEHMET PA�A,S�L�Vr�,Piri Mehmet Paşa,40919,288,0.1503,6,11,global-tekil,True
+S�L�VR�,SANCAKTEPE,Silivri,Sancaktepe,40931,693,0.3784,1,23,tam,True
+S�L�VR�,SAYALAR,S�L�Vr�,Sayalar,191859,78,0.0321,0,4,global-tekil,True
+S�L�VR�,SEL�MPA�A,Silivri,Selimpaşa,40940,1458,0.8091,5,31,tam,True
+S�L�VR�,SEM�ZKUMLAR,S�L�Vr�,Semizkumlar,40926,1797,1.0,3,52,global-tekil,True
+S�L�VR�,SEYMEN,Silivri,Seymen,191841,159,0.0777,0,5,tam,True
+S�L�VR�,YEN�,S�L�Vr�,Yen�,40921,584,0.317,10,17,yok,False
+S�L�VR�,YOL�ATI,S�L�Vr�,Yolçatı,40932,112,0.0512,0,4,global-tekil,True
+SULTANBEYL�,ABDURRAHMANGAZ�,Sultanbeyl�,Abdurrahmangaz�,40949,704,1.0,11,14,yok,False
+SULTANBEYL�,AD�L,Sultanbeyl�,Adil,40943,140,0.0,0,2,global-tekil,True
+SULTANBEYL�,AHMET YESEV�,Sultanbeyl�,Ahmet Yesev�,40942,489,0.6188,6,8,yok,False
+SULTANBEYL�,AK�EMSETT�N,Sultanbeyl�,Ak�Emsett�N,40956,295,0.2748,2,4,yok,False
+SULTANBEYL�,BATTALGAZ�,Sultanbeyl�,Battalgaz�,40944,598,0.8121,4,9,yok,False
+SULTANBEYL�,FAT�H,Sultanbeyl�,Fat�H,40951,425,0.5053,5,6,yok,False
+SULTANBEYL�,HAM�D�YE,Sultanbeyl�,Ham�D�Ye,40952,678,0.9539,10,12,yok,False
+SULTANBEYL�,HASANPA�A,Sultanbeyl�,Hasanpa�A,40948,369,0.406,4,6,yok,False
+SULTANBEYL�,MEC�D�YE,Sultanbeyl�,Mec�D�Ye,40945,434,0.5213,4,7,yok,False
+SULTANBEYL�,MEHMET AK�F,Sultanbeyl�,Mehmet Ak�F,40950,640,0.8865,10,12,yok,False
+SULTANBEYL�,M�MAR S�NAN,Sultanbeyl�,M�Mar S�Nan,40946,268,0.227,0,3,yok,False
+SULTANBEYL�,NEC�P FAZIL,Sultanbeyl�,Nec�P Fazil,40954,498,0.6348,5,8,yok,False
+SULTANBEYL�,ORHANGAZ�,Sultanbeyl�,Orhangaz�,40955,404,0.4681,6,7,yok,False
+SULTANBEYL�,TURGUT RE�S,Sultanbeyl�,Turgut Re�S,40947,254,0.2021,1,3,yok,False
+SULTANBEYL�,YAVUZ SEL�M,Sultanbeyl�,Yavuz Sel�M,40953,498,0.6348,5,8,yok,False
+SULTANGAZ�,50. YIL,Sultangazi,50. Yıl,40471,484,1.0,14,10,tam,True
+SULTANGAZ�,75. YIL,Sultangazi,75. Yıl,40467,80,0.1062,2,2,tam,True
+SULTANGAZ�,CEBEC�,Sultangazi,Cebeci,40474,399,0.8119,5,7,tam,True
+SULTANGAZ�,CUMHUR�YET,Sultangazi,Cumhuriyet,40465,40,0.0177,1,1,tam,True
+SULTANGAZ�,ESENTEPE,Sultangazi,Esentepe,40470,248,0.4779,3,4,tam,True
+SULTANGAZ�,ESK� HAB�PLER,Sultangazi,Eski Habipler,40356,59,0.0597,0,1,tam,True
+SULTANGAZ�,GAZ�,Sultangazi,Gazi,40469,247,0.4757,6,6,tam,True
+SULTANGAZ�,HAB�BLER,Sultangazi,Habipler,40477,160,0.2832,0,3,bulanik(0.88),True
+SULTANGAZ�,�SMETPA�A,Sultangazi,İsmetpaşa,40475,218,0.4115,5,4,tam,True
+SULTANGAZ�,MALKO�O�LU,Sultangazi,Malkoçoğlu,40476,32,0.0,0,0,tam,True
+SULTANGAZ�,SULTAN��FTL���,Sultangazi,Sultançiftliği,40472,166,0.2965,4,3,tam,True
+SULTANGAZ�,U�UR MUMCU,Sultangazi,Uğurmumcu,40473,368,0.7434,11,8,tam,True
+SULTANGAZ�,YAYLA,Sultangazi,Yayla,40377,118,0.1903,0,2,tam,True
+SULTANGAZ�,YUNUS EMRE,Sultangazi,Yunus Emre,40466,124,0.2035,3,2,tam,True
+SULTANGAZ�,Z�BEYDE HANIM,Sultangazi,Zübeyde Hanım,40468,325,0.6482,3,8,tam,True
+��LE,A�A�DERE,Şile,Ağaçdere,191927,8,0.0759,0,0,tam,True
+��LE,A�VA MERKEZ,��Le,Ağva Merkez,40961,55,0.6709,0,1,global-tekil,True
+��LE,AHMETL�,��Le,Ahmetli,191861,64,0.7848,0,2,global-tekil,True
+��LE,AK�AKESE,��Le,Akçakese,191863,18,0.2025,0,0,global-tekil,True
+��LE,ALACALI,��Le,Alacalı,191947,18,0.2025,0,0,global-tekil,True
+��LE,AVCIKORU,��Le,Avcıkoru,191949,9,0.0886,0,0,global-tekil,True
+��LE,BAL�BEY,Çayırbaşı,Balibey,40960,59,0.7215,0,0,global-tekil,True
+��LE,BI�KIDERE,��Le,Bıçkıdere,191951,27,0.3165,0,1,global-tekil,True
+��LE,BOZGOCA,��Le,Bozgoca,16785,3,0.0127,0,0,global-tekil,True
+��LE,BUCAKLI,��Le,Bucaklı,191897,13,0.1392,0,0,global-tekil,True
+��LE,�ATAKLI,Şile,Çataklı,191899,14,0.1519,0,1,tam,True
+��LE,�AVU�,��Le,Çavuş,40959,81,1.0,0,1,global-tekil,True
+��LE,�AYIRBA�I,��Le,�Ayirba�I,191867,23,0.2658,0,0,yok,False
+��LE,�ELEB�,��Le,Çelebi,191901,4,0.0253,0,0,global-tekil,True
+��LE,�ENG�LL�,Şile,Çengilli,191929,13,0.1392,0,0,tam,True
+��LE,DARLIK,��Le,Darlık,191869,7,0.0633,0,0,global-tekil,True
+��LE,DE��RMEN�AYIRI,Şile,Değirmen Çayırı,191931,48,0.5823,0,1,tam,True
+��LE,DO�ANCILI,��Le,Doğancılı,191953,19,0.2152,0,0,global-tekil,True
+��LE,ERENLER,��Le,Erenler,191871,2,0.0,0,0,global-tekil,True
+��LE,ESENCEL�,��Le,Esenceli,191955,6,0.0506,0,0,global-tekil,True
+��LE,GEREDEL�,��Le,Geredeli,191903,40,0.481,0,1,global-tekil,True
+��LE,G��E,��Le,Göçe,191905,23,0.2658,0,1,global-tekil,True
+��LE,G�KMA�LI,��Le,Gökmaşlı,16807,11,0.1139,0,0,global-tekil,True
+��LE,G�KSU,��Le,G�Ksu,191909,25,0.2911,0,1,yok,False
+��LE,HACI KASIM,��Le,Hacı Kasım,40958,7,0.0633,0,0,global-tekil,True
+��LE,HACILLI,Şile,Hacıllı,191911,14,0.1519,0,0,tam,True
+��LE,HASANLI,��Le,Hasanlı,191933,19,0.2152,0,1,global-tekil,True
+��LE,�MRENDERE,��Le,İmrendere,191873,21,0.2405,0,0,global-tekil,True
+��LE,�MRENL�,��Le,İmrenli,191875,20,0.2278,0,0,global-tekil,True
+��LE,�SAK�Y,��Le,İsaköy,191913,17,0.1899,0,1,global-tekil,True
+��LE,KABAKOZ,��Le,Kabakoz,191877,39,0.4684,0,1,global-tekil,True
+��LE,KADIK�Y,��Le,Kadik�Y,191915,2,0.0,0,0,yok,False
+��LE,KALEM,��Le,Kalem,191917,12,0.1266,0,0,global-tekil,True
+��LE,KARABEYL�,��Le,Karabeyli,191879,9,0.0886,0,0,global-tekil,True
+��LE,KARACAK�Y,��Le,Karacaköy,191881,10,0.1013,0,0,global-tekil,True
+��LE,KARAK�RAZ,��Le,Karakiraz,191957,10,0.1013,0,0,global-tekil,True
+��LE,KARAMANDERE,��Le,Karamandere,191883,9,0.0886,0,0,yok,False
+��LE,KERVANSARAY,��Le,Kervansaray,191959,10,0.1013,0,0,global-tekil,True
+��LE,KIZILCA,��Le,Kizilca,191885,29,0.3418,0,1,yok,False
+��LE,KORUCU,��Le,Korucu,191887,7,0.0633,0,0,global-tekil,True
+��LE,K�M�RL�K,��Le,Kömürlük,191961,2,0.0,0,0,global-tekil,True
+��LE,KUMBABA,��Le,Kumbaba,40957,71,0.8734,0,1,global-tekil,True
+��LE,KURFALLI,��Le,Kurfalli,191919,12,0.1266,0,0,yok,False
+��LE,KURNA,��Le,Kurna,191963,5,0.038,0,0,yok,False
+��LE,ME�RUT�YET,��Le,Me�Rut�Yet,191889,15,0.1646,0,0,yok,False
+��LE,ORU�O�LU,Şile,Oruçoğlu,191965,29,0.3418,0,1,tam,True
+��LE,OSMANK�Y,��Le,Osmanköy,191935,18,0.2025,0,1,global-tekil,True
+��LE,OVACIK,��Le,Ovacık,191891,7,0.0633,0,0,global-tekil,True
+��LE,SAH�LK�Y,��Le,Sahilköy,191967,32,0.3797,0,0,global-tekil,True
+��LE,SATMAZLI,��Le,Satmazlı,191893,20,0.2278,0,1,global-tekil,True
+��LE,SOFULAR,��Le,Sofular,191969,5,0.038,0,0,global-tekil,True
+��LE,SO�ULLU,��Le,Soğullu,191921,19,0.2152,0,1,global-tekil,True
+��LE,SORTULLU,��Le,Sortullu,191937,6,0.0506,0,0,global-tekil,True
+��LE,�UAY�PL�,��Le,Şuayipli,191923,7,0.0633,0,0,global-tekil,True
+��LE,TEKE,��Le,Teke,16816,29,0.3418,0,1,global-tekil,True
+��LE,ULUPEL�T,��Le,Ulupelit,191971,20,0.2278,0,1,global-tekil,True
+��LE,�VEZL�,��Le,Üvezli,191973,4,0.0253,0,0,global-tekil,True
+��LE,YAKA,Şile,Yaka,191939,18,0.2025,0,1,tam,True
+��LE,YAYLALI,��Le,Yaylalı,191941,6,0.0506,0,0,global-tekil,True
+��LE,YAZIMANAYIR,��Le,Yazımanayır,191943,13,0.1392,0,0,global-tekil,True
+��LE,YEN�K�Y,��Le,Yen�K�Y,191895,10,0.1013,0,0,yok,False
+��LE,YE��LVAD�,��Le,Yeşilvadi,191945,7,0.0633,0,0,global-tekil,True
+���L�,19 MAYIS,Şişli,19 Mayıs,40685,57,0.2426,2,2,tam,True
+���L�,BOZKURT,Şişli,Bozkurt,40687,80,0.3564,2,3,tam,True
+���L�,CUMHUR�YET,Şişli,Cumhuriyet,40688,51,0.2129,2,2,tam,True
+���L�,DUATEPE,Şişli,Duatepe,40689,47,0.1931,1,2,tam,True
+���L�,ERGENEKON,Şişli,Ergenekon,40690,47,0.1931,1,1,tam,True
+���L�,ESENTEPE,Şişli,Esentepe,40691,62,0.2673,0,2,tam,True
+���L�,ESK��EH�R,Şişli,Eskişehir,40692,142,0.6634,3,4,tam,True
+���L�,FER�K�Y,Şişli,Feriköy,40693,85,0.3812,3,3,tam,True
+���L�,FULYA,Şişli,Fulya,40694,64,0.2772,3,2,tam,True
+���L�,G�LBAHAR,Şişli,Gülbahar,40695,81,0.3614,3,2,tam,True
+���L�,HALASKARGAZ�,Şişli,Halaskargazi,40698,28,0.099,0,1,tam,True
+���L�,HAL�DE ED�P ADIVAR,Şişli,Halide Edip Adıvar,40696,69,0.302,2,2,tam,True
+���L�,HAL�L RIFAT PA�A,Şişli,Halil Rıfat Paşa,40697,46,0.1881,1,1,tam,True
+���L�,HARB�YE,Şişli,Harbiye,40699,28,0.099,0,1,tam,True
+���L�,�N�N�,Şişli,İnönü,40711,99,0.4505,1,3,tam,True
+���L�,�ZZET PA�A,Şişli,İzzetpaşa,40712,66,0.2871,2,2,tam,True
+���L�,KAPTANPA�A,Şişli,Kaptanpaşa,40701,8,0.0,0,0,tam,True
+���L�,KU�TEPE,Şişli,Kuştepe,40702,210,1.0,4,5,tam,True
+���L�,MAHMUT �EVKET PA�A,Şişli,Mahmut Şevket Paşa,40703,144,0.6733,5,4,tam,True
+���L�,MEC�D�YEK�Y,Şişli,Mecidiyeköy,40705,98,0.4455,4,3,tam,True
+���L�,MERKEZ,Şişli,Merkez,40706,115,0.5297,3,4,tam,True
+���L�,ME�RUT�YET,Şişli,Meşrutiyet,40707,145,0.6782,4,7,tam,True
+���L�,PA�A,Şişli,Paşa,40708,196,0.9307,4,5,tam,True
+���L�,TE�V�K�YE,Şişli,Teşvikiye,40709,70,0.3069,2,3,tam,True
+���L�,YAYLA,Şişli,Yayla,40710,138,0.6436,3,4,tam,True
+TUZLA,AKFIRAT,Tuzla,Akfırat,40725,102,0.0309,0,1,global-tekil,True
+TUZLA,ANADOLU,Tuzla,Anadolu,40730,35,0.0,0,0,yok,False
+TUZLA,AYDINLI,Tuzla,Aydınlı,40720,1623,0.7321,22,41,tam,True
+TUZLA,AYDINTEPE,Tuzla,Aydıntepe,40717,409,0.1724,12,11,tam,True
+TUZLA,CAM�,Tuzla,Cami,40724,628,0.2734,11,26,global-tekil,True
+TUZLA,EVL�YA �ELEB�,Tuzla,Evliya Çelebi,40718,571,0.2471,9,19,tam,True
+TUZLA,FAT�H,Tuzla,Fat�H,40731,51,0.0074,0,1,yok,False
+TUZLA,��MELER,Tuzla,İçmeler,40716,418,0.1766,8,14,global-tekil,True
+TUZLA,�STASYON,Tuzla,�Stasyon,40723,935,0.4149,29,46,yok,False
+TUZLA,MESC�T,Tuzla,Mescit,40732,229,0.0894,1,5,global-tekil,True
+TUZLA,M�MAR S�NAN,Tuzla,Mimar Sinan,40721,1776,0.8027,57,77,tam,True
+TUZLA,ORHANLI,Tuzla,Orhanlı,40728,601,0.2609,1,12,global-tekil,True
+TUZLA,ORTA,Tuzla,Orta,40729,227,0.0885,1,3,global-tekil,True
+TUZLA,POSTANE,Tuzla,Postane,40719,1595,0.7192,17,56,global-tekil,True
+TUZLA,��FA,Tuzla,Şifa,40722,2204,1.0,81,103,tam,True
+TUZLA,TEPE�REN,Tuzla,Tepeören,40726,466,0.1987,0,8,global-tekil,True
+TUZLA,YAYLA,Tuzla,Yayla,40715,674,0.2946,19,23,yok,False
+�MRAN�YE,ADEM YAVUZ,Ümraniye,Adem Yavuz,98684,239,0.4176,2,5,tam,True
+�MRAN�YE,ALTIN�EH�R,Ümraniye,Altınşehir,98685,198,0.3391,3,3,tam,True
+�MRAN�YE,ARMA�ANEVLER,Ümraniye,Armağanevler,98686,127,0.2031,1,2,tam,True
+�MRAN�YE,A�A�I DUDULLU,Ümraniye,Aşağı Dudullu,40742,259,0.4559,2,5,tam,True
+�MRAN�YE,ATAKENT,Ümraniye,Atakent,40748,79,0.1111,0,1,tam,True
+�MRAN�YE,ATAT�RK,Ümraniye,Atatürk,40735,107,0.1648,2,2,tam,True
+�MRAN�YE,CEM�L MER��,Ümraniye,Cemil Meriç,98688,543,1.0,7,14,tam,True
+�MRAN�YE,�AKMAK,Ümraniye,Çakmak,40738,71,0.0958,0,1,tam,True
+�MRAN�YE,�AMLIK,Ümraniye,Çamlık,98689,37,0.0307,0,0,tam,True
+�MRAN�YE,DUMLUPINAR,Ümraniye,Dumlupınar,98690,270,0.477,0,5,tam,True
+�MRAN�YE,ELMALIKENT,Ümraniye,Elmalıkent,98691,213,0.3678,0,3,tam,True
+�MRAN�YE,ESENEVLER,Ümraniye,Esenevler,98692,50,0.0556,0,1,tam,True
+�MRAN�YE,ESENKENT,Ümraniye,Esenkent,98709,238,0.4157,0,3,tam,True
+�MRAN�YE,ESEN�EH�R,Ümraniye,Esenşehir,40747,275,0.4866,4,5,tam,True
+�MRAN�YE,FAT�H SULTAN MEHMET,Ümraniye,Fatih Sultan Mehmet,98693,21,0.0,0,0,tam,True
+�MRAN�YE,HEK�MBA�I,Ümraniye,Hekimbaşı,40744,173,0.2912,0,3,tam,True
+�MRAN�YE,HUZUR,Ümraniye,Huzur,98694,158,0.2625,0,2,tam,True
+�MRAN�YE,IHLAMURKUYU,Ümraniye,Ihlamurkuyu,40745,264,0.4655,3,6,tam,True
+�MRAN�YE,�NKILAP,Ümraniye,İnkılap,40737,262,0.4617,1,4,tam,True
+�MRAN�YE,�ST�KLAL,Ümraniye,İstiklal,40739,103,0.1571,1,2,tam,True
+�MRAN�YE,KAZIM KARABEK�R,Ümraniye,Kazım Karabekir,40743,284,0.5038,2,5,tam,True
+�MRAN�YE,MADENLER,Ümraniye,Madenler,98695,82,0.1169,0,1,tam,True
+�MRAN�YE,MEHMET AK�F,Ümraniye,Mehmet Akif,98696,25,0.0077,0,0,tam,True
+�MRAN�YE,NAMIK KEMAL,Ümraniye,Namık Kemal,40736,102,0.1552,1,2,tam,True
+�MRAN�YE,NEC�P FAZIL,Ümraniye,Necip Fazıl,98699,443,0.8084,8,9,tam,True
+�MRAN�YE,PARSELLER,Ümraniye,Parseller,98700,195,0.3333,1,3,tam,True
+�MRAN�YE,SARAY,Ümraniye,Saray,98701,37,0.0307,0,1,tam,True
+�MRAN�YE,S�TE,Ümraniye,Site,98702,178,0.3008,2,4,tam,True
+�MRAN�YE,�ER�FAL�,Ümraniye,Şerifali,98703,67,0.0881,0,1,tam,True
+�MRAN�YE,TANTAV�,Ümraniye,Tantavi,98704,37,0.0307,0,1,tam,True
+�MRAN�YE,TATLISU,Ümraniye,Tatlısu,98705,33,0.023,0,0,tam,True
+�MRAN�YE,TEPE�ST�,Ümraniye,Tepeüstü,98706,77,0.1073,1,1,tam,True
+�MRAN�YE,TOPA�ACI,Ümraniye,Topağacı,98707,302,0.5383,0,5,tam,True
+�MRAN�YE,YAMANEVLER,Ümraniye,Yamanevler,98708,66,0.0862,0,1,tam,True
+�MRAN�YE,YUKARI DUDULLU,Ümraniye,Yukarı Dudullu,40741,243,0.4253,1,4,tam,True
+�SK�DAR,ACIBADEM,Üsküdar,Acıbadem,40778,74,0.0551,2,2,tam,True
+�SK�DAR,AHMED�YE,Üsküdar,Ahmediye,98664,94,0.1287,3,3,tam,True
+�SK�DAR,ALTUN�ZADE,Üsküdar,Altunizade,40781,89,0.1103,1,2,tam,True
+�SK�DAR,AZ�Z MAHMUT H�DAY�,Üsküdar,Aziz Mahmut Hüdayi,98665,189,0.4779,4,7,tam,True
+�SK�DAR,BAH�EL�EVLER,Üsküdar,Bahçelievler,40785,275,0.7941,2,6,tam,True
+�SK�DAR,BARBAROS,Üsküdar,Barbaros,40786,83,0.0882,2,2,tam,True
+�SK�DAR,BEYLERBEY�,Üsküdar,Beylerbeyi,40787,156,0.3566,0,4,tam,True
+�SK�DAR,BULGURLU,Üsküdar,Bulgurlu,40788,75,0.0588,1,1,tam,True
+�SK�DAR,BURHAN�YE,Üsküdar,Burhaniye,40789,204,0.5331,1,4,tam,True
+�SK�DAR,CUMHUR�YET,Üsküdar,Cumhuriyet,40790,130,0.261,2,3,tam,True
+�SK�DAR,�ENGELK�Y,Üsküdar,Çengelköy,98666,281,0.8162,2,7,tam,True
+�SK�DAR,FERAH,Üsküdar,Ferah,40794,267,0.7647,5,6,tam,True
+�SK�DAR,G�ZELTEPE,Üsküdar,Güzeltepe,40797,159,0.3676,1,3,tam,True
+�SK�DAR,�CAD�YE,Üsküdar,İcadiye,40802,206,0.5404,5,6,tam,True
+�SK�DAR,KAND�LL�,Üsküdar,Kandilli,40806,69,0.0368,0,1,tam,True
+�SK�DAR,KISIKLI,Üsküdar,Kısıklı,40809,205,0.5368,2,4,tam,True
+�SK�DAR,K�RAZLITEPE,Üsküdar,Kirazlıtepe,40808,269,0.7721,3,6,tam,True
+�SK�DAR,KULEL�,Üsküdar,Kuleli,40810,59,0.0,0,1,tam,True
+�SK�DAR,KUZGUNCUK,Üsküdar,Kuzguncuk,40811,178,0.4375,1,4,tam,True
+�SK�DAR,K���K�AMLICA,Üsküdar,Küçük Çamlıca,98667,249,0.6985,0,5,tam,True
+�SK�DAR,K���KSU,Üsküdar,Küçüksu,40812,156,0.3566,1,3,tam,True
+�SK�DAR,K�PL�CE,Üsküdar,Küplüce,40813,223,0.6029,2,5,tam,True
+�SK�DAR,MEHMET AK�F ERSOY,Üsküdar,Mehmet Akif Ersoy,40814,269,0.7721,3,5,tam,True
+�SK�DAR,M�MAR S�NAN,Üsküdar,Mimar Sinan,98668,315,0.9412,11,12,tam,True
+�SK�DAR,MURATRE�S,Üsküdar,Muratreis,40815,146,0.3199,6,4,tam,True
+�SK�DAR,SALACAK,Üsküdar,Salacak,40804,111,0.1912,3,4,tam,True
+�SK�DAR,SELAM� AL�,Üsküdar,Selami Ali,40819,112,0.1949,4,3,tam,True
+�SK�DAR,SEL�M�YE,Üsküdar,Selimiye,40820,163,0.3824,3,6,tam,True
+�SK�DAR,SULTANTEPE,Üsküdar,Sultantepe,98669,181,0.4485,6,7,tam,True
+�SK�DAR,�NALAN,Üsküdar,Ünalan,40827,312,0.9301,7,8,tam,True
+�SK�DAR,VAL�DE-� AT�K,Üsküdar,Valide-i Atik,40828,176,0.4301,7,5,tam,True
+�SK�DAR,YAVUZT�RK,Üsküdar,Yavuztürk,40830,331,1.0,2,5,tam,True
+�SK�DAR,ZEYNEP KAM�L,Üsküdar,Zeynep Kamil,98670,73,0.0515,3,2,tam,True
+ZEYT�NBURNU,BE�TELS�Z,Zeytinburnu,Beştelsiz,40838,1073,0.5636,56,43,tam,True
+ZEYT�NBURNU,�IRPICI,Zeytinburnu,Çırpıcı,40837,1232,0.7013,77,49,tam,True
+ZEYT�NBURNU,G�KALP,Zeytinburnu,Gökalp,40834,788,0.3169,45,31,tam,True
+ZEYT�NBURNU,KAZLI�E�ME,Zeytinburnu,Kazlıçeşme,40840,423,0.0009,13,25,tam,True
+ZEYT�NBURNU,MALTEPE,Zeytinburnu,Maltepe,40843,1076,0.5662,15,62,tam,True
+ZEYT�NBURNU,MERKEZEFEND�,Zeytinburnu,Merkezefendi,40842,707,0.2468,39,29,tam,True
+ZEYT�NBURNU,NUR�PA�A,Zeytinburnu,Nuripaşa,40832,1025,0.5221,66,39,tam,True
+ZEYT�NBURNU,SEY�TN�ZAM,Zeytinburnu,Seyitnizam,40841,1042,0.5368,51,37,tam,True
+ZEYT�NBURNU,S�MER,Zeytinburnu,Sümer,40831,1158,0.6372,87,41,tam,True
+ZEYT�NBURNU,TELS�Z,Zeytinburnu,Beştelsiz,40839,1577,1.0,84,72,bulanik(0.80),True
+ZEYT�NBURNU,VEL�EFEND�,Zeytinburnu,Veliefendi,40836,1035,0.5307,66,39,tam,True
+ZEYT�NBURNU,YEN�DO�AN,Zeytinburnu,Yenidoğan,40833,422,0.0,24,17,tam,True
+ZEYT�NBURNU,YE��LTEPE,Zeytinburnu,Yeşiltepe,40835,696,0.2372,45,26,tam,True
