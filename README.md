@@ -503,7 +503,7 @@ Kritik yollar, itfaiyelerden en hızlı rota ağacında en çok noktaya hizmet e
 ## 📜 Lisans
 
 MIT — ayrıntılar için [LICENSE](LICENSE). Veriler kendi lisanslarına tabidir (İBB Açık Veri Lisansı, ODbL/OpenStreetMap).
-
+Streamlit linki:http://127.0.0.1:8501/
 ---
 
 ## 🇬🇧 English summary
