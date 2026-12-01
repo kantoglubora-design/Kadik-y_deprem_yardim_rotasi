@@ -500,10 +500,12 @@ Kritik yollar, itfaiyelerden en hızlı rota ağacında en çok noktaya hizmet e
 - Tsunami bina kırılganlığını kaynaktaki tablolarla doğrulamak; bina konumlarını (OSM bina izleri) kullanmak; Üsküdar ve Maltepe kıyılarını İBB'nin ilçe kitapçıklarıyla kalibre etmek
 - Yöntemi diğer ilçelere genişletmek (`01` zaten tüm İstanbul'u kapsıyor)
 
+## Streamlit linki:http://127.0.0.1:8501/
+
 ## 📜 Lisans
 
 MIT — ayrıntılar için [LICENSE](LICENSE). Veriler kendi lisanslarına tabidir (İBB Açık Veri Lisansı, ODbL/OpenStreetMap).
-Streamlit linki:http://127.0.0.1:8501/
+
 ---
 
 ## 🇬🇧 English summary
