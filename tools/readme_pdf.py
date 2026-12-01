@@ -50,6 +50,9 @@ a { color: #0969da; text-decoration: none; word-break: break-word; }
 hr { border: 0; border-top: 1px solid #d0d7de; margin: 18px 0; }
 li { margin: 2px 0; }
 li > p { margin: 4px 0; }
+img { max-width: 100%; height: auto; display: block; margin: 8px auto; page-break-inside: avoid;
+      border: 1px solid #d0d7de; border-radius: 4px; }
+p > em:only-child { display: block; text-align: center; color: #57606a; font-size: 9pt; }
 """
 
 
@@ -88,6 +91,7 @@ def main():
     govde = markdown.markdown(md, extensions=["tables", "fenced_code", "sane_lists"])
     HTML.parent.mkdir(exist_ok=True)
     HTML.write_text(f"""<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<base href="{PROJE.as_uri()}/">
 <title>İstanbul Deprem Yardım Rota Analizi — Kadıköy</title><style>{CSS}</style></head>
 <body>{govde}</body></html>""", encoding="utf-8")
     subprocess.run([tarayici_bul(), "--headless=new", "--disable-gpu",

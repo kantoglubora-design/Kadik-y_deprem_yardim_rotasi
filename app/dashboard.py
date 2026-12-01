@@ -48,8 +48,8 @@ SENARYOLAR = {
 KAPASITE_AD = {
     "nobetci": "Yalnız nöbetçi vardiya",
     "izinli_cagrisi": "İzinli personel çağrılır (+6 sa)",
-    "dis_takviye": "Dış takviye gelir (AFAD / il dışı, +24 sa)",
-    "deniz_takviye": "Dış takviye denizden (iskeleler)",
+    "dis_takviye": "Dış takviye (AFAD, +24 sa)",
+    "deniz_takviye": "Dış takviye denizden",
 }
 POLITIKA_AD = {"en_yakin": "En yakın bina önce",
                "en_agir_once": "En ağır hasarlı bina önce"}
@@ -680,7 +680,7 @@ if BOLUM == SEKMELER[4]:
                                       "ulasilamaz_p": "Ulaşılamama olasılığı"}.get)
         ga = {"ort_sure_dk": "ort_sure", "cvar95_dk": "cvar95", "ulasilamaz_p": "ulasilamaz"}[olc]
         d = y3[y3["hedef"] == hedef]
-        taban_g = alt.Chart(d).encode(x=alt.X("N:O", title="Tekrar sayısı (N)"))
+        taban_g = alt.Chart(d).encode(x=alt.X("N:O", title="Tekrar sayısı (N)", axis=alt.Axis(labelAngle=0)))
         g = taban_g.mark_errorbar(ticks=True, color="#4c78a8").encode(
             y=alt.Y(f"{ga}_ga_alt:Q", title="%95 güven aralığı", scale=alt.Scale(zero=False)),
             y2=f"{ga}_ga_ust:Q") + taban_g.mark_point(filled=True, size=80, color="#d62728").encode(
@@ -743,8 +743,11 @@ if BOLUM == SEKMELER[5]:
     d["Kapasite"] = d["kapasite"].map(KAPASITE_AD)
     d["Politika"] = d["politika"].map(POLITIKA_AD)
     b = f"kadikoy_{metrik}"
-    taban_g = alt.Chart(d).encode(y=alt.Y("Kapasite:N", sort=list(KAPASITE_AD.values()), title=None),
-                                  yOffset="Politika:N")
+    kisa_pol = {"en_agir_once": "en ağır önce", "en_yakin": "en yakın önce"}
+    d["Senaryo"] = d["Kapasite"] + " · " + d["politika"].map(kisa_pol)
+    sira = [f"{KAPASITE_AD[k]} · {kisa_pol[p]}" for k in KAPASITE_AD for p in kisa_pol]
+    taban_g = alt.Chart(d).encode(y=alt.Y("Senaryo:N", sort=sira, title=None,
+))
     g = taban_g.mark_bar().encode(
         x=alt.X(f"{b}_ort:Q", title="Ulaşılan bina oranı", axis=alt.Axis(format="%"),
                 scale=alt.Scale(domain=[0, 1])),
@@ -753,7 +756,8 @@ if BOLUM == SEKMELER[5]:
                  alt.Tooltip(f"{b}_p05:Q", format=".1%", title="%5"),
                  alt.Tooltip(f"{b}_p95:Q", format=".1%", title="%95")]) + \
         taban_g.mark_rule(color="black").encode(x=f"{b}_p05:Q", x2=f"{b}_p95:Q")
-    st.altair_chart(g.properties(height=340), width="stretch")
+    st.altair_chart(g.properties(height=340, padding={"left": 60, "top": 5, "right": 5, "bottom": 5})
+                    .configure_axisY(labelLimit=400), width="stretch")
     nb, iz = ozet_satiri("nobetci", "en_agir_once"), ozet_satiri()
     di = ozet_satiri("dis_takviye", "en_agir_once")
     if nb is not None and iz is not None and di is not None:
@@ -779,6 +783,8 @@ if BOLUM == SEKMELER[5]:
                        "cok_agir_medyan": st.column_config.NumberColumn("Medyan ilk ulaşma (sa)",
                                                                         format="%.0f"),
                        "cok_agir_hasarli_bina_sayisi": "Çok ağır bina",
+                       **{KAPASITE_AD[k]: st.column_config.NumberColumn(KAPASITE_AD[k] + " (sa)", format="%.0f")
+                          for k in ("izinli_cagrisi", "dis_takviye", "deniz_takviye")},
                        "istasyon": "Sorumlu istasyon", "mahalle": "Mahalle"})
 
     st.markdown("---")
@@ -801,12 +807,12 @@ if BOLUM == SEKMELER[5]:
     hs["72 sa içinde biten pay"] = (72 / hs["Bitirme (saat)"]).clip(upper=1)
     hs["İstasyon"] = hs["ad"].str.replace(" İtfaiye İstasyonu", "")
     gh = alt.Chart(hs).mark_bar().encode(
-        x=alt.X("Bitirme (saat):Q"), y=alt.Y("İstasyon:N", sort="-x", title=None),
+        x=alt.X("Bitirme (saat):Q", title="Bitirme (saat)"), y=alt.Y("İstasyon:N", sort="-x", title=None),
         color=alt.condition("datum['Bitirme (saat)'] > 72", alt.value("#d62728"), alt.value("#2ca02c")),
         tooltip=["İstasyon", alt.Tooltip("Ekip:Q", format=".1f"),
                  alt.Tooltip("Talep (bina):Q", format=".0f"),
                  alt.Tooltip("Bitirme (saat):Q", format=".0f")])
-    kural = alt.Chart(pd.DataFrame({"x": [72]})).mark_rule(strokeDash=[4, 4]).encode(x="x:Q")
+    kural = alt.Chart(pd.DataFrame({"x": [72]})).mark_rule(strokeDash=[4, 4]).encode(x=alt.X("x:Q", title="Bitirme (saat)"))
     st.altair_chart((gh + kural).properties(height=260), width="stretch")
     toplam = (hs["Talep (bina)"] * kurt).sum() / (hs["Ekip"].sum()) * 24 / calis
     st.markdown(f"Tüm istasyonlar birlikte çalışsa bile tüm talebin bitmesi yaklaşık "

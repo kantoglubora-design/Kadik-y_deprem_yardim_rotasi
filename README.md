@@ -4,6 +4,14 @@
 
 > 🇬🇧 *A post-earthquake accessibility, capacity and dispatch model for Kadıköy (Istanbul): real OSM road network, İBB earthquake-scenario damage estimates, official assembly areas and emergency facilities, per-street closure probabilities, Monte Carlo and event-based simulation, tsunami scenarios, a sourced parameter table with sensitivity analysis. See [English summary](#-english-summary).*
 
+**📦 GitHub:** [github.com/kantoglubora-design/Kadik-y_deprem_yardim_rotasi](https://github.com/kantoglubora-design/Kadik-y_deprem_yardim_rotasi)
+
+```bash
+git clone https://github.com/kantoglubora-design/Kadik-y_deprem_yardim_rotasi.git
+```
+
+![Karar destek paneli — genel bakış](docs/img/dashboard_genel_bakis.png)
+
 ---
 
 ## 🎯 Problem
@@ -137,6 +145,8 @@ src/
   eski/                             # ilk sürüm (Zeytinburnu) scriptleri
 app/dashboard.py                    # Streamlit karar destek paneli
 tools/readme_pdf.py                 # README → docs/README.pdf
+tools/readme_grafikleri.py          # README sonuç grafikleri → docs/img/sonuc_*.png
+tools/dashboard_ekran_goruntusu.py  # panel ekran görüntüleri → docs/img/dashboard_*.png
 data/
   parametreler.csv  ← tüm model parametreleri, kaynakları, düşük/orta/yüksek
   raw/        ibb_deprem_senaryosu.csv, ibb/, osm/, dem/, kaymakamlık PDF'i
@@ -181,6 +191,10 @@ python src/10_model_dogrulama.py             # 19 koşu, 6 paralel, ~30-40 dk
 # Kapanma modelini değiştirmek (doğrulama senaryoları): yok | model | rastgele | kumelenmis | kritik
 $env:DEPREM_KAPANMA_MODELI = "kritik"; python src/03_kadikoy_rota_analizi.py
 
+# README görselleri: sonuç grafikleri ve (panel açıkken) ekran görüntüleri -> docs/img/
+python tools/readme_grafikleri.py
+python tools/dashboard_ekran_goruntusu.py    # pip install playwright; kurulu Edge'i kullanır
+
 # Yalnızca yol ağını farklı genişlikte yeniden indirmek için:
 python src/00_veri_indir.py --sadece-yol --tampon 4500
 ```
@@ -206,13 +220,39 @@ python -m streamlit run app/dashboard.py     # tarayıcıda http://localhost:850
 | 👷 Ekip dağıtımı | 4 kapasite × 2 öncelik kuralı (ortalama ve %5–%95 aralığı), mahalle bazında ilk ulaşma süreleri ve **"ya olursa?" hesaplayıcısı**: ekip sayısı, bina başı kurtarma süresi, günlük çalışma saati ve kurtarma payları değiştirilerek istasyon bitirme süreleri anında yeniden hesaplanır |
 | 📚 Varsayımlar ve doğrulama | Parametre tablosu (kaynak türüne göre filtre), duyarlılık tornado grafiği, doğrulama grafiği, senaryo karşılaştırması ve gerçek depremlerle karşılaştırma |
 
+### Ekran görüntüleri
+
+**Harita** — LSY tsunami senaryosu: yollar kapanma olasılığına göre renkli, mavi alan taşkın bölgesi, yeşil noktalar toplanma alanları, kırmızı işaretler itfaiye istasyonları.
+
+![Harita: yol kapanma olasılığı ve tsunami alanı](docs/img/dashboard_harita_tsunami.png)
+
+**Rota karşılaştırması** — Fikirtepe'de bir toplanma alanı, risk ağırlığı 600 sn: güvenilir rota 0.5 dk daha uzun, tamamen açık kalma olasılığı %52 → %63.
+
+![En kısa ve en güvenilir rota](docs/img/dashboard_rota_karsilastirma.png)
+
+**Ekip dağıtımı** — 4 kapasite × 2 öncelik kuralı ve mahalle bazında ilk ulaşma süreleri.
+
+![Ekip dağıtım senaryoları](docs/img/dashboard_ekip_dagitimi.png)
+
+**"Ya olursa?" hesaplayıcısı** — kaydırıcılarla ekip sayısı, kurtarma süresi ve çalışma saati değiştirilir; istasyon bitirme süreleri anında güncellenir.
+
+![Ya olursa hesaplayıcısı](docs/img/dashboard_ya_olursa.png)
+
+**Monte Carlo** — tekrar sayısına göre %95 güven aralığı ve 5.000 tekrarlık kurtarma dağılımı (kırmızı: en kötü %5).
+
+![Monte Carlo sonuçları](docs/img/dashboard_monte_carlo.png)
+
 Canlı hesaplanan yalnızca iki şey vardır: rota karşılaştırması (scipy Dijkstra, 500 senaryo ~1 sn) ve "ya olursa?" hesaplayıcısı (statik kapasite formülü; yol ve sıra etkisini içermez). Diğer bütün sayılar `src/` betiklerinin çıktısıdır; betikler yeniden çalıştırılınca panel yeni sonuçları otomatik gösterir.
 
 ## 🔍 Bulgular
 
 Aşağıdaki sonuçlar parametrelerin **orta** değerleriyle elde edildi (`data/parametreler.csv`). Önceki sürüme göre en büyük değişiklik ekiplerin günde 18 saat çalışması ve veriden alınan bina cephe aralığı. Bu yüzden kapanmalar azaldı, kapasite sonuçları kötüleşti.
 
+![Mahalle özeti: risk, itfaiye erişimi, 72 saatte kurtarma](docs/img/sonuc_mahalle_ozeti.png)
+
 ### Yol ağı ve erişilebilirlik (1.000 senaryo)
+
+![Toplanma alanlarına itfaiye erişim süresi](docs/img/sonuc_toplanma_erisim.png)
 
 - **Kadıköy'ün en riskli mahalleleri**: Fikirtepe, Zühtüpaşa, Dumlupınar, Hasanpaşa, Eğitim. İstanbul genelinde ilçe orta sıralarda (mahalleler 959 içinde 191.–554.). Bu sıralama risk ağırlıklarına duyarlı değil (aşağıda).
 - Senaryo başına yol parçalarının ortalama **%3.5'i** kapanıyor; kapanma olasılığı %30'u aşan 49 parça var (çoğu Kadıköy merkezinin dar sokakları).
@@ -226,6 +266,8 @@ Aşağıdaki sonuçlar parametrelerin **orta** değerleriyle elde edildi (`data/
 - **Asıl darboğaz yol değil, kapasite.** Kadıköy İtfaiyesi (grup amirliği, tahmini 5 ekip) sorumluluk bölgesinde ~219 kurtarma gerektiren binayla karşı karşıya: hepsine bir kez ulaşmak **~347 saat (~14 gün)** sürüyor, ilk 72 saatte yalnızca **%21'ine** ulaşılabiliyor. Erenköy (tahmini 2.5 ekip, 101 bina): ~319 saat, 72 saatte %23.
 
 ### Dağıtım simülasyonu (100 tekrar)
+
+![Zamana göre ulaşılan bina oranı: kapasite × öncelik kuralı](examples/kadikoy_dagitim_egrileri.png)
 
 Kadıköy'deki çok ağır hasarlı binaların ilk 72 saatte ilk ekibin ulaştığı payı:
 
@@ -246,6 +288,8 @@ Kadıköy'deki çok ağır hasarlı binaların ilk 72 saatte ilk ekibin ulaştı
   Değeri olan **Bostancı iskelesi**: istasyonların en zayıf kapsadığı bölgeye doğrudan giriş sağlıyor. Kara yolu tıkandığında deniz İstanbul için temel alternatif olarak görülüyor ([Ozkapici vd. 2016](https://link.springer.com/article/10.1007/s11069-016-2318-9)); 2023'te yaralı tahliyesi ve yüzer hastane olarak gemiler kullanıldı. Ancak liman ve iskele arka alanlarındaki zemin oturmaları erişimi kısıtladı ([ASCE saha raporu](https://doi.org/10.1061/AOMJAH.AOENG-0028)).
 
 ### Tsunami
+
+![Tsunami senaryolarında 72 saatte ulaşılan çok ağır hasarlı bina oranı](docs/img/sonuc_tsunami_karsilastirma.png)
 
 - **Su basma alanı ve yol ağı**: tsunami yaklaşık 1.6–2.3 km²'yi su altında bırakıyor. Bu alanda 22–34 km yol var; derinlikle ağırlıklandırınca 13–26 km'nin kapanması bekleniyor. Bunun 3–4 km'si 1. derece acil ulaşım yolu.
 - **Kıyıda itfaiye erişimi belirgin düşüyor**: ≤10 dk ulaşma olasılığı tsunami yok → PIN → LSY:
@@ -284,6 +328,8 @@ Kadıköy'deki çok ağır hasarlı binaların ilk 72 saatte ilk ekibin ulaştı
 
 Her parametre sırayla düşük ve yüksek değerine çekildi (diğerleri orta; 30 tekrar, ortak rastgele sayılar). Ayrıca tüm parametreler birlikte kötümser ve iyimser uca çekildi. Grafik: [`examples/duyarlilik_tornado.png`](examples/duyarlilik_tornado.png), tablo: `data/processed/duyarlilik/duyarlilik_ozet.csv`.
 
+![Duyarlılık analizi (tornado)](examples/duyarlilik_tornado.png)
+
 **Çok ağır hasarlılara 72 saatte ulaşma** (izinli personel + en ağır önce; orta %84; tümü kötümser %17, tümü iyimser %100):
 
 | Parametre | Kaynak türü | Düşük değerde | Yüksek değerde |
@@ -304,6 +350,8 @@ Her parametre sırayla düşük ve yüksek değerine çekildi (diğerleri orta; 
 ### Monte Carlo yakınsaması
 
 Tek bir 5.000'lik zincirden N = 300 / 500 / 1.000 / 2.000 / 5.000 için ilk N senaryo değerlendirildi. Ayrıca 5.000 senaryo N büyüklüğünde ayrık gruplara bölünerek tahminin gerçekte ne kadar oynadığı ölçüldü. Grafik: [`examples/monte_carlo_yakinsama.png`](examples/monte_carlo_yakinsama.png), tablolar: `data/processed/monte_carlo/`.
+
+![Monte Carlo yakınsaması](examples/monte_carlo_yakinsama.png)
 
 **Yol erişilebilirliği** (itfaiyeden 138 toplanma alanına):
 
@@ -339,6 +387,8 @@ Tek bir 5.000'lik zincirden N = 300 / 500 / 1.000 / 2.000 / 5.000 için ilk N se
 ## ✅ Model doğrulaması
 
 Kadıköy için deprem sonrası gözlenmiş yol kapanması ya da kurtarma verisi yok; doğrudan "tahmin vs gerçek" karşılaştırması mümkün değil. Model değerlendirme literatüründeki ayrıma göre üç tamamlayıcı kontrol yapıldı (`src/10_model_dogrulama.py`, grafik [`examples/model_dogrulama.png`](examples/model_dogrulama.png), tablolar `data/processed/dogrulama/`):
+
+![Model doğrulaması: stres testleri, senaryolar, gerçek olaylar](examples/model_dogrulama.png)
 - **A, stres testleri:** model değişikliklere beklenen yönde ve makul büyüklükte tepki veriyor mu?
 - **B, senaryo karşılaştırması:** aynı depremde kapanma mekanizması ne kadar fark yaratıyor?
 - **C, örüntü kontrolü** ([Grimm vd. 2005](https://doi.org/10.1126/science.1116681)): model başka depremlerde gözlenen örüntüleri, o yerin hasar düzeyi verildiğinde üretebiliyor mu?
@@ -460,7 +510,7 @@ MIT — ayrıntılar için [LICENSE](LICENSE). Veriler kendi lisanslarına tabid
 
 A post-earthquake accessibility, capacity and dispatch model for Kadıköy, Istanbul. It combines the real OSM road network, İBB's 7.5 Mw earthquake-scenario damage estimates joined with building-stock data, İBB fire stations, hospitals and official first-degree emergency roads, and the district's 153 official assembly areas (geocoded and verified). Every street gets a closure probability. A 1,000-scenario Monte Carlo estimates fire-station and hospital access times to every assembly area, and an event-based dispatch simulation follows teams from building to building over ten days. Tsunami scenarios (calibrated to İBB–METU tables) add flooded roads, unusable piers and extra collapsed buildings.
 
-All 25 physical and behavioural parameters live in one table with source type (data / literature / assumption), source links and low / medium / high values. A one-at-a-time sensitivity analysis and a Monte Carlo convergence study (N = 300 … 5,000) are included. A Streamlit decision-support dashboard (`app/dashboard.py`) presents scenario and neighbourhood selection, a road-closure map, shortest-vs-most-reliable route comparison with a live Monte Carlo check, accessibility tables, Monte Carlo results and team-dispatch scenarios with a what-if calculator.
+All 25 physical and behavioural parameters live in one table with source type (data / literature / assumption), source links and low / medium / high values. A one-at-a-time sensitivity analysis and a Monte Carlo convergence study (N = 300 … 5,000) are included. A Streamlit decision-support dashboard (`app/dashboard.py`) presents scenario and neighbourhood selection, a road-closure map, shortest-vs-most-reliable route comparison with a live Monte Carlo check, accessibility tables, Monte Carlo results and team-dispatch scenarios with a what-if calculator. Repository: https://github.com/kantoglubora-design/Kadik-y_deprem_yardim_rotasi
 
 Validation has three parts, since no observed post-earthquake data exist for Kadıköy:
 - **Stress tests:** teams ×2 / ×0.5, rescue time 3 / 9 h, road closure +5 points. All responses go the expected way and are internally consistent.
